@@ -1,0 +1,21 @@
+# IMI 1991, held with AAAI 1991
+# source: https://dblp.org/rec/conf/aaai/1991w (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Intelligent Multimedia Interfaces - Introduction | Mark T. Maybury {Mark T. Maybury Dblpbjxcec}
+Intelligent Multimedia Presentation Systems: Research and Principles | Steven F. Roth {Steven F. Roth Dblpbfxbfaf}; William E. Hefley {William E. Hefley Dblphxbillhefley}
+Planning Multimedia Explanations Using Communicative Acts | Mark T. Maybury {Mark T. Maybury Dblpbjxcec}
+WIP: The Automatic Synthesis of Multimodal Presentations | Elisabeth André {Elisabeth André Dblpaxeandre}; Wolfgang Finkler {Wolfgang Finkler Dblpddxechc}; Winfried Graf {Winfried Graf Dblpjbxehge}; Thomas Rist {Thomas Rist Dblpibxccj}; Anne Schauder {Anne Schauder Dblphbxgfia}; Wolfgang Wahlster {Wolfgang Wahlster Dblpwxwolfgangwahlster}
+The Design of Illustrated Documents as a Planning Task | Elisabeth André {Elisabeth André Dblpaxeandre}; Thomas Rist {Thomas Rist Dblpibxccj}
+Automating the Generation of Coordinated Multimedia Explanations | Steven Feiner {Steven Feiner Dblpfxstevenfeiner}; Kathleen R. McKeown {Kathleen R. McKeown Dblpmxkathleenmckeown}
+Towards Coordinated Temporal Multimedia Presentations | Steven Feiner {Steven Feiner Dblpfxstevenfeiner}; Diane J. Litman {Diane J. Litman Dblplxdianejlitman}; Kathleen R. McKeown {Kathleen R. McKeown Dblpmxkathleenmckeown}; Rebecca J. Passonneau {Rebecca J. Passonneau Dblpaexgjg}
+Multimedia Explanations for Intelligent Training Systems | Bradley A. Goodman {Bradley A. Goodman Dblpaixbbad}
+The Application of Natural Language Models to Intelligent Multimedia | John D. Burger {John D. Burger Dblpicxbagd}; Ralph J. Marshall {Ralph J. Marshall Dblpeaxfhih}
+ALFRESCO: Enjoying the Combination of Natural Language Processing and Hypermedia for Information Exploration | Oliviero Stock {Oliviero Stock Dblpsxolivierostock}
+An Approach to Hypermedia in Diagnostic Systems | Suhayya Abu-Hakima {Suhayya Abu-Hakima Dblpcgxcbbb}; Mike Halasz {Mike Halasz Dblpebxdh}; Sieu Phan {Sieu Phan Dblpbdxefhi}
+Integrating Simultaneous Input from Speech, Gaze, and Hand Gestures | David B. Koons {David B. Koons Dblpjcxbaff}; Carlton J. Sparrell {Carlton J. Sparrell Dblpcaxbbgc}; Kristinn R. Thórisson {Kristinn R. Thórisson Dblptxkrthorisson}
+On the Knowledge Underlying Multimedia Presentations | Yigal Arens {Yigal Arens Dblpaxyigalarens}; Eduard H. Hovy {Eduard H. Hovy Dblpehxcefe}; Mira Vossers {Mira Vossers Dblpfexfhii}
+Using "Live Information" in a Multimedia Framework | Matthew Cornell {Matthew Cornell Dblpcxmatthewcornell}; Beverly Park Woolf {Beverly Park Woolf Dblpwxbeverlyparkwoolf}; Daniel D. Suthers {Daniel D. Suthers Dblpidxfhce}
+A Multilayered Empirical Approach to Multimodality: Towards Mixed Solutions of Natural Language and Graphical Interfaces | Jürgen Krause {Jürgen Krause Dblpffxfhieyb}
+Modeling Issues in Multimedia Car-Driver Interaction | Andrea Bonarini {Andrea Bonarini Dblpeixdfjc}
+@session Organizers |
+@talk Organizing committee | Mark T. Maybury {Mark T. Maybury Dblpbjxcec} [organizer]

@@ -1,0 +1,37 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aftab-hasan-dblpbgaxfjic, dblp: "160/5982"}
+  - {id: name:amulya-yadav-dblpbcbxdfbb, dblp: "121/3511"}
+  - {id: name:ankur-teredesai-dblptxankurteredesai, dblp: "t/AnkurTeredesai"}
+  - {id: name:aravind-s-lakshminarayanan-dblpbhaxfgeb, dblp: "170/5641"}
+  - {id: name:cem-tekin-dblpjixhgfj, dblp: "98/7659"}
+  - {id: name:dympna-o-sullivan-dblpfgxfjhb, dblp: "56/5971"}
+  - {id: name:feifei-li-dblpbbxhhfcyd, dblp: "11/7752-3"}
+  - {id: name:garima-khulbe-dblpbiexegda, dblp: "184/4630"}
+  - {id: name:hongyan-li-dblpgcxfjajyc, dblp: "62/5909-2"}
+  - {id: name:jay-m-tenenbaum-dblpibxghd, dblp: "81/673"}
+  - {id: name:jinbo-zhang-dblpdgxibbj, dblp: "36/8119"}
+  - {id: name:jinsung-yoon-dblpbhdxfeaj, dblp: "173/5409"}
+  - {id: name:leandro-soriano-marcolino-dblpdfxbbcg, dblp: "35/1126"}
+  - {id: name:martin-michalowski-dblpiaxdgfa, dblp: "80/3650"}
+  - {id: name:martine-de-cock-dblphjxecej, dblp: "79/4249"}
+  - {id: name:mihaela-van-der-schaar-dblpsxmihaelavanderschaar, dblp: "s/MihaelavanderSchaar"}
+  - {id: name:milind-tambe-dblpghxcggh, dblp: "67/2667"}
+  - {id: name:padmashree-ravindra-dblpddxhfcc, dblp: "33/7522"}
+  - {id: name:senjuti-basu-roy-dblpjhxddab, dblp: "97/3301"}
+  - {id: name:shanu-sushmita-dblpgexdbgh, dblp: "64/3167"}
+  - {id: name:shenda-hong-dblpbegxicgc, dblp: "146/8262"}
+  - {id: name:stacey-newman-dblpbgaxgacd, dblp: "160/6023"}
+  - {id: name:szymon-wilk-dblphhxedaf, dblp: "77/4305"}
+  - {id: name:wojtek-michalowski-dblpbexebee, dblp: "14/4144"}
+  - {id: name:zhen-qiu-dblpbfxchh, dblp: "15/277"}

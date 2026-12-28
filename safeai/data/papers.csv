@@ -1,0 +1,135 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Temporally Extended Metrics for Markov Decision Processes,Philip Amortila; Marc G. Bellemare; Prakash Panangaden; Doina Precup,,,safeai2019.txt
+1,2019,paper,Attacks on Machine Learning: Lurking Danger for Accountability,Katja Auernhammer; Ramin Tavakoli Kolagari; Markus Zoppelt,,,safeai2019.txt
+1,2019,paper,Requirements Assurance in Machine Learning,Alec Banks; Rob Ashmore,,,safeai2019.txt
+1,2019,paper,Emergence of Addictive Behaviors in Reinforcement Learning Agents,Vahid Behzadan; Roman V. Yampolskiy; Arslan Munir,,,safeai2019.txt
+1,2019,paper,Detecting Backdoor Attacks on Deep Neural Networks by Activation Clustering,Bryant Chen; Wilka Carvalho; Nathalie Baracaldo; Heiko Ludwig; Benjamin Edwards; Taesung Lee; Ian M. Molloy; Biplav Srivastava,,,safeai2019.txt
+1,2019,paper,Safe Temporal Planning for Urban Driving,Bence Cserna; William J. Doyle; Tianyi Gu; Wheeler Ruml,,,safeai2019.txt
+1,2019,paper,Impossibility and Uncertainty Theorems in AI Value Alignment (or why your AGI should not have a utility function),Peter Eckersley,,,safeai2019.txt
+1,2019,paper,Surveying Safety-relevant AI Characteristics,José Hernández-Orallo; Fernando Martínez-Plumed; Shahar Avin; Seán Ó hÉigeartaigh,,,safeai2019.txt
+1,2019,paper,Towards Robust End-to-End Alignment,Lê Nguyên Hoang,,,safeai2019.txt
+1,2019,paper,"How Many Operational Design Domains, Objects, and Events?",Philip Koopman; Frank Fratrik,,,safeai2019.txt
+1,2019,paper,AutoMPC: Efficient Multi-Party Computation for Secure and Privacy-Preserving Cooperative Control of Connected Autonomous Vehicles,Tao Li; Lei Lin; Siyuan Gong,,,safeai2019.txt
+1,2019,paper,DPATCH: An Adversarial Patch Attack on Object Detectors,Xin Liu; Huanrui Yang; Ziwei Liu; Linghao Song; Yiran Chen; Hai Li,,,safeai2019.txt
+1,2019,paper,Robust Motion Planning and Safety Benchmarking in Human Workspaces,Shih-Yun Lo; Shani Alkoby; Peter Stone,,,safeai2019.txt
+1,2019,paper,Monitoring Safety of Autonomous Vehicles with Crash Prediction Networks,Saasha Nair; Sina Shafaei; Stefan Kugele; Mohd Hafeez Osman; Alois C. Knoll,,,safeai2019.txt
+1,2019,paper,Security-preserving Support Vector Machine with Fully Homomorphic Encryption,Saerom Park; Jaewook Lee; Jung Hee Cheon; Juhee Lee; Jaeyun Kim; Junyoung Byun,,,safeai2019.txt
+1,2019,paper,Enter the Matrix: Safely Interruptible Autonomous Systems via Virtualization,Mark O. Riedl; Brent Harrison,,,safeai2019.txt
+1,2019,paper,Towards international standards for evaluating machine learning,Frank Rudzicz; P. Alison Paprica; Marta Janczarski,,,safeai2019.txt
+1,2019,paper,Minimizing the Negative Side Effects of Planning with Reduced Models,Sandhya Saisubramanian; Shlomo Zilberstein,,,safeai2019.txt
+1,2019,paper,"Integrative Biological Simulation, Neuropsychology, and AI Safety",Gopal P. Sarma; Adam Safron; Nick J. Hay,,,safeai2019.txt
+1,2019,paper,Counterfactual Explanations of Machine Learning Predictions: Opportunities and Challenges for AI Safety,Kacper Sokol; Peter A. Flach,,,safeai2019.txt
+1,2019,paper,Bamboo: Ball-Shape Data Augmentation Against Adversarial Attacks from All Directions,Huanrui Yang; Jingchi Zhang; Hsin-Pai Cheng; Wenhan Wang; Yiran Chen; Hai Li,,,safeai2019.txt
+1,2019,paper,Linking Artificial Intelligence Principles,Yi Zeng; Enmeng Lu; Cunqing Huangfu,,,safeai2019.txt
+1,2019,session,Organizers,,,,safeai2019.txt
+1,2019,talk,Organizing committee,Huáscar Espinoza (organizer); Seán Ó hÉigeartaigh (organizer); Xiaowei Huang (organizer); José Hernández-Orallo (organizer); Mauricio Castillo-Effen (organizer),Organizers,,safeai2019.txt
+2,2020,paper,Bio-Inspired Adversarial Attack Against Deep Neural Networks,Bowei Xi; Yujie Chen; Fan Fei; Zhan Tu; Xinyan Deng,,,safeai2020.txt
+2,2020,paper,Adversarial Image Translation: Unrestricted Adversarial Examples in Face Recognition Systems,Kazuya Kakizaki; Kosuke Yoshida,,,safeai2020.txt
+2,2020,paper,Hazard Contribution Modes of Machine Learning Components,Ewen Denney; Ganesh Pai; Colin Smith,,,safeai2020.txt
+2,2020,paper,Assurance Argument Patterns and Processes for Machine Learning in Safety-Related Systems,Chiara Picardi; Colin Paterson; Richard Hawkins; Radu Calinescu; Ibrahim Habli,,,safeai2020.txt
+2,2020,paper,Founding The Domain of AI Forensics,Vahid Behzadan; Ibrahim M. Baggili,,,safeai2020.txt
+2,2020,paper,"Exploring AI Safety in Degrees: Generality, Capability and Control",John Burden; José Hernández-Orallo,,,safeai2020.txt
+2,2020,paper,Fair Enough: Improving Fairness in Budget-Constrained Decision Making Using Confidence Thresholds,Michiel A. Bakker; Humberto Riverón Valdés; Duy Patrick Tu; Krishna P. Gummadi; Kush R. Varshney; Adrian Weller; Alex Pentland,,,safeai2020.txt
+2,2020,paper,A Study on Multimodal and Interactive Explanations for Visual Question Answering,Kamran Alipour; Jürgen P. Schulze; Yi Yao; Avi Ziskind; Giedrius Burachas,,,safeai2020.txt
+2,2020,paper,You Shouldn't Trust Me: Learning Models Which Conceal Unfairness From Multiple Explanation Methods,Botty Dimanov; Umang Bhatt; Mateja Jamnik; Adrian Weller,,,safeai2020.txt
+2,2020,paper,A High Probability Safety Guarantee for Shifted Neural Network Surrogates,Melanie Ducoffe; Sébastien Gerchinovitz; Jayant Sen Gupta,,,safeai2020.txt
+2,2020,paper,Benchmarking Uncertainty Estimation Methods for Deep Learning With Safety-Related Metrics,Maximilian Henne; Adrian Schwaiger; Karsten Roscher; Gereon Weiss,,,safeai2020.txt
+2,2020,paper,PURSS: Towards Perceptual Uncertainty Aware Responsibility Sensitive Safety with ML,Rick Salay; Krzysztof Czarnecki; Maria Soledad Elli; Ignacio J. Alvarez; Sean Sedwards; Jack Weast,,,safeai2020.txt
+2,2020,paper,Simple Continual Learning Strategies for Safer Classifers,Ashish Gaurav; Sachin Vernekar; Jaeyoung Lee; Vahdat Abdelzad; Krzysztof Czarnecki; Sean Sedwards,,,safeai2020.txt
+2,2020,paper,Fair Representation for Safe Artificial Intelligence via Adversarial Learning of Unbiased Information Bottleneck,Jin-Young Kim; Sung-Bae Cho,,,safeai2020.txt
+2,2020,paper,Out-of-Distribution Detection with Likelihoods Assigned by Deep Generative Models Using Multimodal Prior Distributions,Ryo Kamoi; Kei Kobayashi,,,safeai2020.txt
+2,2020,paper,SafeLife 1.0: Exploring Side Effects in Complex Environments,Carroll L. Wainwright; Peter Eckersley,,,safeai2020.txt
+2,2020,paper,(When) Is Truth-telling Favored in AI Debate?,Vojtech Kovarík; Ryan Carey,,,safeai2020.txt
+2,2020,paper,NewsBag: A Benchmark Multimodal Dataset for Fake News Detection,Sarthak Jindal; Raghav Sood; Richa Singh; Mayank Vatsa; Tanmoy Chakraborty,,,safeai2020.txt
+2,2020,paper,Algorithmic Discrimination: Formulation and Exploration in Deep Learning-based Face Biometrics,Ignacio Serna; Aythami Morales; Julian Fiérrez; Manuel Cebrián; Nick Obradovich; Iyad Rahwan,,,safeai2020.txt
+2,2020,paper,Guiding Safe Reinforcement Learning Policies Using Structured Language Constraints,Bharat Prakash; Nicholas R. Waytowich; Ashwinkumar Ganesan; Tim Oates; Tinoosh Mohsenin,,,safeai2020.txt
+2,2020,paper,Practical Solutions for Machine Learning Safety in Autonomous Vehicles,Sina Mohseni; Mandar Pitale; Vasu Singh; Zhangyang Wang,,,safeai2020.txt
+2,2020,paper,Continuous Safe Learning Based on First Principles and Constraints for Autonomous Driving,Lifeng Liu; Yingxuan Zhu; Tim Tingqiu Yuan; Jian Li,,,safeai2020.txt
+2,2020,paper,Recurrent Neural Network Properties and their Verification with Monte Carlo Techniques,Dmitry Vengertsev; Elena Sherman,,,safeai2020.txt
+2,2020,paper,Toward Operational Safety Verification Via Hybrid Automata Mining Using I/O Traces of AI-Enabled CPS,Imane Lamrani; Ayan Banerjee; Sandeep K. S. Gupta,,,safeai2020.txt
+2,2020,session,Organizers,,,,safeai2020.txt
+2,2020,talk,Organizing committee,Huáscar Espinoza (organizer); José Hernández-Orallo (organizer); Xin Cynthia Chen (organizer); Seán Ó hÉigeartaigh (organizer); Xiaowei Huang (organizer); Mauricio Castillo-Effen (organizer); Richard Mallah (organizer); John A. McDermid (organizer),Organizers,,safeai2020.txt
+3,2021,paper,Adversarial Robustness for Face Recognition: How to Introduce Ensemble Diversity among Feature Extractors?,Takuma Amada; Kazuya Kakizaki; Seng Pei Liew; Toshinori Araki; Joseph Keshet; Jun Furukawa,,,safeai2021.txt
+3,2021,paper,Classification Confidence Scores with Point-wise Guarantees,Nivasini Ananthakrishnan; Shai Ben-David; Tosca Lechner,,,safeai2021.txt
+3,2021,paper,The Utility of Neural Network Test Coverage Measures,Rob Ashmore; Alec Banks,,,safeai2021.txt
+3,2021,paper,What criminal and civil law tells us about Safe RL techniques to generate law-abiding behaviour,Hal Ashton,,,safeai2021.txt
+3,2021,paper,Negative Side Effects and AI Agent Indicators: Experiments in SafeLife,John Burden; José Hernández-Orallo; Seán Ó hÉigeartaigh,,,safeai2021.txt
+3,2021,paper,Adversarial Attacks for Tabular Data: Application to Fraud Detection and Imbalanced Data,Francesco Cartella; Orlando Anunciação; Yuki Funabiki; Daisuke Yamaguchi; Toru Akishita; Olivier Elshocht,,,safeai2021.txt
+3,2021,paper,Neural Criticality: Validation of Convolutional Neural Networks,Václav Divis; Marek Hrúz,,,safeai2021.txt
+3,2021,paper,Overestimation Learning with Guarantees,Adrien Gauffriau; François Malgouyres; Melanie Ducoffe,,,safeai2021.txt
+3,2021,paper,Runtime Decision Making Under Uncertainty in Autonomous Vehicles,Vibhu Gautam; Youcef Gheraibia; Rob Alexander; Richard Hawkins,,,safeai2021.txt
+3,2021,paper,Towards an Ontological Framework for Environmental Survey Hazard Analysis of Autonomous Systems,Christopher Harper; Praminda Caleb-Solly,,,safeai2021.txt
+3,2021,paper,DeepFakesON-Phys: DeepFakes Detection based on Heart Rate Estimation,Javier Hernandez-Ortega; Ruben Tolosana; Julian Fiérrez; Aythami Morales,,,safeai2021.txt
+3,2021,paper,Feature Space Singularity for Out-of-Distribution Detection,Haiwen Huang; Zhihan Li; Lulu Wang; Sishuo Chen; Xinyu Zhou; Bin Dong,,,safeai2021.txt
+3,2021,paper,Multi-Modal Generative Adversarial Networks Make Realistic and Diverse but Untrustworthy Predictions When Applied to Ill-posed Problems,John Hyatt; Michael Lee,,,safeai2021.txt
+3,2021,paper,Safety Properties of Inductive Logic Programming,Gavin Leech; Nandi Schoots; Joar Skalse,,,safeai2021.txt
+3,2021,paper,Challenges for Using Impact Regularizers to Avoid Negative Side Effects,David Lindner; Kyle Matoba; Alexander Meulemans,,,safeai2021.txt
+3,2021,paper,Deep CPT-RL: Imparting Human-Like Risk Sensitivity to Artificial Agents,Jared Markowitz; Marie Chau; I-Jeng Wang,,,safeai2021.txt
+3,2021,paper,"An Evaluation of ""Crash Prediction Networks"" (CPN) for Autonomous Driving Scenarios in CARLA Simulator",Saasha Nair; Sina Shafaei; Daniel Auge; Alois C. Knoll,,,safeai2021.txt
+3,2021,paper,A Hybrid-AI Approach for Competence Assessment of Automated Driving functions,Jan-Pieter Paardekooper; Mauro Comi; Corrado Grappiolo; Ron Snijders; Willeke van Vught; Rutger Beekelaar,,,safeai2021.txt
+3,2021,paper,From Black-box to White-box: Examining Confidence Calibration under different Conditions,Franziska Schwaiger; Maximilian Henne; Fabian Küppers; Felippe Schmoeller Roza; Karsten Roscher; Anselm Haselhoff,,,safeai2021.txt
+3,2021,paper,Performance of Bounded-Rational Agents With the Ability to Self-Modify,Jakub Tetek; Marek Sklenka; Tomas Gavenciak,,,safeai2021.txt
+3,2021,paper,Time for AI (Ethics) Maturity Model Is Now,Ville Vakkuri; Marianna Jantunen; Erika Halme; Kai-Kristian Kemell; Anh Nguyen-Duc; Tommi Mikkonen; Pekka Abrahamsson,,,safeai2021.txt
+3,2021,paper,On the Use of Available Testing Methods for Verification & Validation of AI-based Software and Systems,Franz Wotawa,,,safeai2021.txt
+3,2021,paper,AI-Blueprint for Deep Neural Networks,Ernest Wozniak; Henrik J. Putzer; Carmen Cârlan,,,safeai2021.txt
+3,2021,session,Organizers,,,,safeai2021.txt
+3,2021,talk,Organizing committee,Huáscar Espinoza (organizer); John A. McDermid (organizer); Xiaowei Huang (organizer); Mauricio Castillo-Effen (organizer); Xin Cynthia Chen (organizer); José Hernández-Orallo (organizer); Seán Ó hÉigeartaigh (organizer); Richard Mallah (organizer),Organizers,,safeai2021.txt
+4,2022,paper,The Dilemma Between Data Transformations and Adversarial Robustness for Time Series Application Systems,Sheila Alemany; Niki Pissinou,,,safeai2022.txt
+4,2022,paper,Quantifying the Importance of Latent Features in Neural Networks,Amany Alshareef; Nicolas Berthier; Sven Schewe; Xiaowei Huang,,,safeai2022.txt
+4,2022,paper,Defining and Identifying the Legal Culpability of Side Effects using Causal Graphs,Hal Ashton,,,safeai2022.txt
+4,2022,paper,The Problem of Behaviour and Preference Manipulation in AI Systems,Hal Ashton; Matija Franklin,,,safeai2022.txt
+4,2022,paper,Oases of Cooperation: An Empirical Evaluation of Reinforcement Learning in the Iterated Prisoner's Dilemma,Peter Barnett; John Burden,,,safeai2022.txt
+4,2022,paper,The wall of safety for AI: approaches in the Confiance.ai program,Bertrand Braunschweig; Rodolphe Gelin; François Terrier,,,safeai2022.txt
+4,2022,paper,Comparing Vision Transformers and Convolutional Nets for Safety Critical Systems,Michal Filipiuk; Vasu Singh,,,safeai2022.txt
+4,2022,paper,A Study on Mitigating Hard Boundaries of Decision-Tree-based Uncertainty Estimates for AI Models,Pascal Gerber; Lisa Jöckel; Michael Kläs,,,safeai2022.txt
+4,2022,paper,A Practical Overview of Safety Concerns and Mitigation Methods for Visual Deep Learning Algorithms,Saeed Bakhshi Germi; Esa Rahtu,,,safeai2022.txt
+4,2022,paper,A Game-Theoretic Perspective on Risk-Sensitive Reinforcement Learning,Mathieu Godbout; Maxime Heuillet; Sharath Chandra Raparthy; Rupali Bhati; Audrey Durand,,,safeai2022.txt
+4,2022,paper,Do Androids Dream of Electric Fences? Safety-Aware Reinforcement Learning with Latent Shielding,Chloe He; Borja G. León; Francesco Belardinelli,,,safeai2022.txt
+4,2022,paper,A Gray Box Model for Characterizing Driver Behavior,Soyeon Jung; Ransalu Senanayake; Mykel J. Kochenderfer,,,safeai2022.txt
+4,2022,paper,Leveraging Multi-task Learning for Umambiguous and Flexible Deep Neural Network Watermarking,Fangqi Li; Lei Yang; Shilin Wang; Alan Wee-Chung Liew,,,safeai2022.txt
+4,2022,paper,Efficient Adversarial Sequence Generation for RNN with Symbolic Weighted Finite Automata,Mingjun Ma; Dehui Du; Yuanhao Liu; Yanyun Wang; Yiyang Li,,,safeai2022.txt
+4,2022,paper,EnnCore: End-to-End Conceptual Guarding of Neural Architectures,Edoardo Manino; Danilo S. Carvalho; Yi Dong; Julia Rozanova; Xidan Song; Mustafa A. Mustafa; André Freitas; Gavin Brown; Mikel Luján; Xiaowei Huang; Lucas C. Cordeiro,,,safeai2022.txt
+4,2022,paper,Combining Data-Driven and Knowledge-Based AI Paradigms for Engineering AI-Based Safety-Critical Systems,Juliette Mattioli; Gabriel Pedroza; Souhaiel Khalfaoui; Bertrand Leroy,,,safeai2022.txt
+4,2022,paper,Interpretable Local Tree Surrogate Policies,John Mern; Sidhart Krishnan; Anil Yildiz; Kyle Hatch; Mykel J. Kochenderfer,,,safeai2022.txt
+4,2022,paper,Safety Aware Reinforcement Learning by Identifying Comprehensible Constraints in Expert Demonstrations,Leopold Müller; Lars Böcking; Michael Färber,,,safeai2022.txt
+4,2022,paper,Maximum Likelihood Uncertainty Estimation: Robustness to Outliers,Deebul S. Nair; Nico Hochgeschwender; Miguel A. Olivares-Méndez,,,safeai2022.txt
+4,2022,paper,Blackbox Post-Processing for Multiclass Fairness,Preston Putzel; Scott Lee,,,safeai2022.txt
+4,2022,paper,Human-in-the-loop Learning for Safe Exploration through Anomaly Prediction and Intervention,Prajit T. Rajendran; Huáscar Espinoza; Agnès Delaborde; Chokri Mraidha,,,safeai2022.txt
+4,2022,paper,Using Adaptive Stress Testing to Identify Paths to Ethical Dilemmas in Autonomous Systems,Ann-Katrin Reuel; Mark Koren; Anthony Corso; Mykel J. Kochenderfer,,,safeai2022.txt
+4,2022,paper,Reinforcement Learning With Imperfect Safety Constraints,Jin Woo Ro; Gerald Lüttgen; Diedrich Wolter,,,safeai2022.txt
+4,2022,paper,Beyond Test Accuracy: The Effects of Model Compression on CNNs,Adrian Schwaiger; Kristian Schwienbacher; Karsten Roscher,,,safeai2022.txt
+4,2022,paper,IFBiD: Inference-Free Bias Detection,Ignacio Serna; Daniel DeAlcala; Aythami Morales; Julian Fiérrez; Javier Ortega-Garcia,,,safeai2022.txt
+4,2022,paper,Is it all a cluster game? - Exploring Out-of-Distribution Detection based on Clustering in the Embedding Space,Poulami Sinhamahapatra; Rajat Koner; Karsten Roscher; Stephan Günnemann,,,safeai2022.txt
+4,2022,paper,HiSaRL: A Hierarchical Framework for Safe Reinforcement Learning,Zikang Xiong; Ishika Agarwal; Suresh Jagannathan,,,safeai2022.txt
+4,2022,session,Organizers,,,,safeai2022.txt
+4,2022,talk,Organizing committee,Gabriel Pedroza (organizer); José Hernández-Orallo (organizer); Xin Cynthia Chen (organizer); Xiaowei Huang (organizer); Huáscar Espinoza (organizer); Mauricio Castillo-Effen (organizer); John A. McDermid (organizer); Richard Mallah (organizer); Seán Ó hÉigeartaigh (organizer),Organizers,,safeai2022.txt
+5,2023,paper,Towards Developing Safety Assurance Cases for Learning-Enabled Medical Cyber-Physical Systems,Maryam Bagheri; Josephine Lamp; Xugui Zhou; Lu Feng; Homa Alemzadeh,,,safeai2023.txt
+5,2023,paper,Capabilities for Better ML Engineering,Chenyang Yang; Rachel A. Brower-Sinning; Grace A. Lewis; Christian Kästner; Tongshuang Wu,,,safeai2023.txt
+5,2023,paper,Out-of-Distribution Detection Using Deep Neural Network Latent Space Uncertainty,Fabio Arnez; Ansgar Radermacher; François Terrier,,,safeai2023.txt
+5,2023,paper,Active Reward Learning from Multiple Teachers,Peter Barnett; Rachel Freedman; Justin Svegliato; Stuart Russell,,,safeai2023.txt
+5,2023,paper,Standardizing the Probabilistic Sources of Uncertainty for the sake of Safety Deep Learning,Axel Brando; Isabel Serra; Enrico Mezzetti; Francisco J. Cazorla; Jaume Abella,,,safeai2023.txt
+5,2023,paper,White-Box Adversarial Policies in Deep Reinforcement Learning,Stephen Casper; Dylan Hadfield-Menell; Gabriel Kreiman,,,safeai2023.txt
+5,2023,paper,A Framework Quantifying Trustworthiness of Supervised Machine and Deep Learning Models,Alberto Huertas Celdrán; Jan Kreischer; Melike Demirci; Joel Leupp; Pedro Miguel Sánchez Sánchez; Muriel Figueredo Franco; Gérôme Bovet; Gregorio Martínez Pérez; Burkhard Stiller,,,safeai2023.txt
+5,2023,paper,Bab: A novel algorithm for training clean model based on poisoned data,Chen Chen; Haibo Hong; Mande Xie; Jun Shao; Tao Xiang,,,safeai2023.txt
+5,2023,paper,Formal Verification of Tree Ensembles against Real-World Composite Geometric Perturbations,Valency Oscar Colaco; Simin Nadjm-Tehrani,,,safeai2023.txt
+5,2023,paper,Safe Reinforcement Learning through Phasic Safety-Oriented Policy Optimization,Sumanta Dey; Pallab Dasgupta; Soumyajit Dey,,,safeai2023.txt
+5,2023,paper,Domain-centric ADAS Datasets,Václav Divis; Tobias Schuster; Marek Hrúz,,,safeai2023.txt
+5,2023,paper,Safety Assurance with Ensemble-based Uncertainty Estimation and overlapping alternative Predictions in Reinforcement Learning,Dirk Eilers; Simon Burton; Felippe Schmoeller Roza; Karsten Roscher,,,safeai2023.txt
+5,2023,paper,Personalized Models Resistant to Malicious Attacks for Human-centered Trusted AI,Teddy Ferdinan; Jan Kocon,,,safeai2023.txt
+5,2023,paper,A Robust Drift Detection Algorithm with High Accuracy and Low False Positives Rate,Maxime Fuccellaro; Laurent Simon; Akka Zemmari,,,safeai2023.txt
+5,2023,paper,On Evaluating Adversarial Robustness of Chest X-ray Classification,Salah Ghamizi; Maxime Cordy; Mike Papadakis; Yves Le Traon,,,safeai2023.txt
+5,2023,paper,Backdoor Attack Detection in Computer Vision by Applying Matrix Factorization on the Weights of Deep Networks,Khondoker Murad Hossain; Tim Oates,,,safeai2023.txt
+5,2023,paper,Towards Multi-timescale Online Monitoring of AI Models,Fateh Kaakai; Paul-Marie Raffi,,,safeai2023.txt
+5,2023,paper,Critically Assessing the State of the Art in CPU-based Local Robustness Verification,Matthias König; Annelot W. Bosman; Holger H. Hoos; Jan N. van Rijn,,,safeai2023.txt
+5,2023,paper,Less is More: Data Pruning for Faster Adversarial Training,Yize Li; Pu Zhao; Xue Lin; Bhavya Kailkhura; Ryan A. Goldhahn,,,safeai2023.txt
+5,2023,paper,REVEALE: Reward Verification and Learning Using Explanations,Saaduddin Mahmud; Sandhya Saisubramanian; Shlomo Zilberstein,,,safeai2023.txt
+5,2023,paper,Towards a holistic approach for AI trustworthiness assessment based upon aids for multi-criteria aggregation,Juliette Mattioli; Henri Sohier; Agnès Delaborde; Gabriel Pedroza; Kahina Amokrane-Ferka; Afef Awadid; Zakaria Chihani; Souhaiel Khalfaoui,,,safeai2023.txt
+5,2023,paper,Towards Understanding How Self-training Tolerates Data Backdoor Poisoning,Soumyadeep Pal; Ren Wang; Yuguang Yao; Sijia Liu,,,safeai2023.txt
+5,2023,paper,Transfer Assurance for Machine Learning in Autonomous Systems,Chiara Picardi; Richard Hawkins; Colin Paterson; Ibrahim Habli,,,safeai2023.txt
+5,2023,paper,A Taxonomic System for Failure Cause Analysis of Open Source AI Incidents,Nikiforos Pittaras; Sean McGregor,,,safeai2023.txt
+5,2023,paper,Towards Safety Assurance of Uncertainty-Aware Reinforcement Learning Agents,Felippe Schmoeller Roza; Simon Hadwiger; Ingo Thon; Karsten Roscher,,,safeai2023.txt
+5,2023,paper,Robustness with Black-Box Adversarial Attack using Reinforcement Learning,Soumyendu Sarkar; Ashwin Ramesh Babu; Sajad Mousavi; Vineet Gundecha; Sahand Ghorbanpour; Alexander Shmakov; Ricardo Luna Gutiérrez; Antonio Guillen; Avisek Naug,,,safeai2023.txt
+5,2023,paper,Efficient and Effective Uncertainty Quantification in Gradient Boosting via Cyclical Gradient MCMC,Tian Tan; Carlos Huertas; Qi Zhao,,,safeai2023.txt
+5,2023,paper,Evaluation of GAN Architectures for Adversarial Robustness of Convolution Classifier,Weimin Zhao; Sanaa A. Alwidian; Qusay H. Mahmoud,,,safeai2023.txt
+5,2023,session,Organizers,,,,safeai2023.txt
+5,2023,talk,Organizing committee,Gabriel Pedroza (organizer); Xiaowei Huang (organizer); Xin Cynthia Chen (organizer); Andreas Theodorou (organizer); José Hernández-Orallo (organizer); Mauricio Castillo-Effen (organizer); Richard Mallah (organizer); John A. McDermid (organizer),Organizers,,safeai2023.txt

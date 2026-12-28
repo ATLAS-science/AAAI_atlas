@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Continual Causality: A Retrospective of the Inaugural AAAI-23 Bridge Program,Martin Mundt; Keiland W. Cooper; Devendra Singh Dhami; Adèle H. Ribeiro; James Seale Smith; Alexis Bellot; Tyler L. Hayes,,,contcausal2023.txt
+1,2023,paper,Continual Treatment Effect Estimation: Challenges and Opportunities,Zhixuan Chu; Sheng Li,,,contcausal2023.txt
+1,2023,paper,Prospects of Continual Causality for Industrial Applications,Daigo Fujiwara; Kazuki Koyama; Keisuke Kiritoshi; Tomomi Okawachi; Tomonori Izumitani; Shohei Shimizu,,,contcausal2023.txt
+1,2023,paper,From IID to the Independent Mechanisms assumption in continual learning,Oleksiy Ostapenko; Pau Rodríguez; Alexandre Lacoste; Laurent Charlin,,,contcausal2023.txt
+1,2023,paper,Continually Updating Neural Causal Models,Florian Peter Busch; Jonas Seng; Moritz Willig; Matej Zecevic,,,contcausal2023.txt
+1,2023,paper,Treatment Effect Estimation to Guide Model Optimization in Continual Learning,Jonas Seng; Florian Peter Busch; Matej Zecevic; Moritz Willig,,,contcausal2023.txt
+1,2023,paper,Continual Causal Abstractions,Matej Zecevic; Moritz Willig; Florian Peter Busch; Jonas Seng,,,contcausal2023.txt
+1,2023,paper,Causal Concept Identification in Open World Environments,Moritz Willig; Matej Zecevic; Jonas Seng; Florian Peter Busch,,,contcausal2023.txt
+1,2023,paper,Spurious Features in Continual Learning,Timothée Lesort,,,contcausal2023.txt
+1,2023,paper,Towards Causal Replay for Knowledge Rehearsal in Continual Learning,Nikhil Churamani; Jiaee Cheong; Sinan Kalkan; Hatice Gunes,,,contcausal2023.txt
+1,2023,paper,Never Ending Reasoning and Learning: Opportunities and Challenges,Sriraam Natarajan; Kristian Kersting,,,contcausal2023.txt
+1,2023,paper,Modeling Uplift from Observational Time-Series in Continual Scenarios,Sanghyun Kim; Jungwon Choi; NamHee Kim; Jaesung Ryu; Juho Lee,,,contcausal2023.txt
+1,2023,paper,From Continual Learning to Causal Discovery in Robotics,Luca Castri; Sariah Mghames; Nicola Bellotto,,,contcausal2023.txt
+1,2023,paper,Issues for Continual Learning in the Presence of Dataset Bias,Donggyu Lee; Sangwon Jung; Taesup Moon,,,contcausal2023.txt
+1,2023,session,Organizers,,,,contcausal2023.txt
+1,2023,talk,Organizing committee,Martin Mundt (organizer); Keiland W. Cooper (organizer); Devendra Singh Dhami (organizer); Adèle H. Ribeiro (organizer); James Seale Smith (organizer); Alexis Bellot (organizer); Tyler L. Hayes (organizer),Organizers,,contcausal2023.txt
+2,2024,paper,An Information Theoretic Framework for Continual Learning of Causal Networks,Osman Mian; Sarah Mameche,,,contcausal2024.txt
+2,2024,paper,Causality in Flux: Continual Adaptation of Causal Knowledge via Evidence Matching,Jonas Seng; Florian Peter Busch; Kristian Kersting,,,contcausal2024.txt
+2,2024,session,Organizers,,,,contcausal2024.txt
+2,2024,talk,Organizing committee,Martin Mundt (organizer); Keiland W. Cooper (organizer); Devendra Singh Dhami (organizer); Tyler L. Hayes (organizer); Rebecca Herman (organizer); Adéle Ribeiro (organizer); James Seale Smith (organizer),Organizers,,contcausal2024.txt

@@ -1,0 +1,52 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,session,Organizers,,,,affcon2018.txt
+1,2018,talk,Organizing committee,Niyati Chhaya (organizer); Kokil Jaidka (organizer); Lyle H. Ungar (organizer); P. Anandan (organizer),Organizers,,affcon2018.txt
+2,2019,paper,Scalable Privacy-Compliant Virality Prediction on Twitter,Damian Konrad Kowalczyk; Jan Larsen,,,affcon2019.txt
+2,2019,paper,Partners in Crime: Utilizing Arousal-Valence Relationship for Continuous Prediction of Valence in Movies,Tanmayee Joshi; Sarath Sivaprasad; Niranjan Pedanekar,,,affcon2019.txt
+2,2019,paper,The CL-Aff Happiness Shared Task: Results and Key Insights,Kokil Jaidka; Saran Mumick; Niyati Chhaya; Lyle H. Ungar,,,affcon2019.txt
+2,2019,paper,Happy Together: Learning and Understanding Appraisal From Natural Language,Arun Rajendran; Chiyu Zhang; Muhammad Abdul-Mageed,,,affcon2019.txt
+2,2019,paper,Adversarial and Cooperative Correlated Domain Adaptation based Multimodal Emotion Recognition,Jielin Qiu; Xiaoshi Chen; Kai Hu,,,affcon2019.txt
+2,2019,paper,Emotional Experience of Students Interacting with a System for Learning Programming,Thomas James Z. Tiam-Lee; Kaoru Sumi,,,affcon2019.txt
+2,2019,paper,Audio Sentiment Analysis by Heterogeneous Signal Features Learned from Utterance-Based Parallel Neural Network,Ziqian Luo; Hua Xu; Feiyang Chen,,,affcon2019.txt
+2,2019,paper,A Novel Machine Learning-based Sentiment Analysis Method for Chinese Social Media Considering Chinese Slang Lexicon and Emoticons,Da Li; Rafal Rzepka; Michal Ptaszynski; Kenji Araki,,,affcon2019.txt
+2,2019,paper,Word Pair Convolutional Model for Happy Moment Classification,Michael Saxon; Samarth Bhandari; Lewis Ruskin; Gabrielle Honda,,,affcon2019.txt
+2,2019,paper,Ingredients for Happiness: Modeling constructs via semi-supervised content driven inductive transfer,Bakhtiyar Syed; Vijayasaradhi Indurthi; Kulin Shah; Manish Gupta; Vasudeva Varma,,,affcon2019.txt
+2,2019,paper,CruzAffect at AffCon 2019 Shared Task: A feature-rich approach to characterize happiness,Geetanjali Rakshit; JiaQi Wu; Ryan Compton; Marilyn A. Walker; Pranav Anand; Steve Whittaker,,,affcon2019.txt
+2,2019,paper,Squared English Word: A Method of Generating Glyph to Use Super Characters for Sentiment Analysis,Baohua Sun; Lin Yang; Catherine Chi; Wenhan Zhang; Michael Lin,,,affcon2019.txt
+2,2019,paper,What Constitutes Happiness? Predicting and Characterizing the Ingredients of Happiness Using Emotion Intensity Analysis,Raj Kumar Gupta; Prasanta Bhattacharya; Yinping Yang,,,affcon2019.txt
+2,2019,paper,Happiness Ingredients Detection using Multi-Task Deep Learning,Weizhao Xin; Diana Inkpen,,,affcon2019.txt
+2,2019,paper,CL-Aff Deep semisupervised clustering,Johnny Torres; Carmen Vaca,,,affcon2019.txt
+2,2019,paper,Modeling Happiness Using One-Class Autoencoder,Byung-Chull Bae; Yun-Gyung Cheong; Youngrok Song,,,affcon2019.txt
+2,2019,paper,IoH-RCNN: Pursue the Ingredients of Happiness using Recurrent Convolutional Neural Networks,Bashar Talafha; Mahmoud Al-Ayyoub,,,affcon2019.txt
+2,2019,paper,Affective Content Classification using Convolutional Neural Networks,Daniel Claeser,,,affcon2019.txt
+2,2019,session,Organizers,,,,affcon2019.txt
+2,2019,talk,Organizing committee,Niyati Chhaya (organizer); Kokil Jaidka (organizer); Atanu R. Sinha (organizer); Lyle H. Ungar (organizer),Organizers,,affcon2019.txt
+3,2020,paper,Reinforcement learning from Affective Cues in Dialogue,Natasha Jaques,,,affcon2020.txt
+3,2020,paper,Context-Dependent Models for Predicting and Characterizing Facial Expressiveness,Victoria Lin; Jeffrey M. Girard; Louis-Philippe Morency,,,affcon2020.txt
+3,2020,paper,A Siamese Neural Network with Modified Distance Loss For Transfer Learning in Speech Emotion Recognition Kexin Feng,Kexin Feng; Theodora Chaspari,,,affcon2020.txt
+3,2020,paper,Attentive RNNs for Continuous-time Emotion Prediction in Music Clips,Sanga Chaki; Pranjal Doshi; Priyadarshi Patnaik; Sourangshu Bhattacharya,,,affcon2020.txt
+3,2020,paper,Automatic Aspect-Based Sentiment Analysis (AABSA) from Customer Reviews,Jiaming Xu; Bo Tang; Xiao Liu; Feiyu Xiong,,,affcon2020.txt
+3,2020,paper,A Deep Learning Approach Towards Multimodal Stress Detection,Cristian-Paul Bara; Michalis Papakostas; Rada Mihalcea,,,affcon2020.txt
+3,2020,paper,Complementary Fusion of Multi-Features and Multi-Modalities in Sentiment Analysis,Feiyang Chen; Ziqian Luo; Yanyan Xu; Dengfeng Ke,,,affcon2020.txt
+3,2020,paper,Bidirectional Dilated LSTM with Attention for Fine-grained Emotion Classification in Tweets,Annika Marie Schoene; Alexander P. Turner; Nina Dethlefs,,,affcon2020.txt
+3,2020,paper,A report of the CL-Aff OffMyChest Shared Task: Modeling Supportiveness and Disclosure,Kokil Jaidka; Iknoor Singh; Jiahui Liu; Niyati Chhaya; Lyle H. Ungar,,,affcon2020.txt
+3,2020,paper,BERT-based Ensembles for Modeling Disclosure and Support in Conversational Social Media Text,Kartikey Pant; Tanvi Dadu; Radhika Mamidi,,,affcon2020.txt
+3,2020,paper,Detecting Disclosure and Support via Deep Multi-Task Learning,Weizhao Xin; Diana Inkpen,,,affcon2020.txt
+3,2020,paper,Using Domain Knowledge to Enhance Deep Learning for Emotional Intelligence,Hortense Fong; Vineet Kumar,,,affcon2020.txt
+3,2020,paper,Semi-supervised Models via Data Augmentation for Classifying Interactive Affective Responses,Jiaao Chen; Yuwei Wu; Diyi Yang,,,affcon2020.txt
+3,2020,paper,Multi-modal Sentiment Analysis using Super Characters Method on Low-power CNN Accelerator Device,Baohua Sun; Lin Yang; Hao Sha; Michael Lin,,,affcon2020.txt
+3,2020,paper,[CL-AFF Shared Task] Multi-label Text Classification Using an Emotion Embedding Model,Jiwung Hyun; Byung-Chull Bae; Yun-Gyung Cheong,,,affcon2020.txt
+3,2020,paper,Contextual representation of self-disclosure and supportiveness in short text,Chandan Akiti; Sarah Michele Rajtmajer; Anna Cinzia Squicciarini,,,affcon2020.txt
+3,2020,session,Organizers,,,,affcon2020.txt
+3,2020,talk,Organizing committee,Niyati Chhaya (organizer); Kokil Jaidka (organizer); Jennifer Healey (organizer); Lyle H. Ungar (organizer); Atanu R. Sinha (organizer),Organizers,,affcon2020.txt
+4,2021,paper,Towards an artificial intuition: Conversational markers of (anti)social dynamics,Cristian Danescu-Niculescu-Mizil,,,affcon2021.txt
+4,2021,paper,What Text Analysis Cannot Tell Us: The Importance of Observation in Understanding Creative Teams,Page Moreau,,,affcon2021.txt
+4,2021,paper,AI-assisted Human creativity,Devi Parikh,,,affcon2021.txt
+4,2021,paper,A Two-stage Multi-modal Affect Analysis Framework for Children with Autism Spectrum Disorder,Jicheng Li; Anjana Bhat; Roghayeh Barmaki,,,affcon2021.txt
+4,2021,paper,Comparison and Analysis of Deep Audio Embeddings for Music Emotion Recognition,Eunjeong Stella Koh; Shlomo Dubnov,,,affcon2021.txt
+4,2021,paper,ABL-MICRO: Opportunities for Affective AI Built Using a Multimodal Microaggression Dataset,Gloria J. Washington; Gishawn Mance; Saurav K. Aryal; Mikel Kengni,,,affcon2021.txt
+4,2021,paper,Empirical Assessment and Characterization of Homophily in Classes of Hate Speeches,Seema Nagar; Sameer Gupta; C. S. Bahushruth; Ferdous A. Barbhuiya; Kuntal Dey,,,affcon2021.txt
+4,2021,paper,Towards A Six-Level Framework of Emotional Intelligence for Customer Service Chatbots,Qicheng Ding; Vicente Iván Sánchez Carmona; Mingming Liu; Fangzhen Peng; Yu Zhang; Changjian Hu,,,affcon2021.txt
+4,2021,paper,Music Speaks in Emotions,Hortense Fong; Vineet Kumar,,,affcon2021.txt
+4,2021,session,Organizers,,,,affcon2021.txt
+4,2021,talk,Organizing committee,Niyati Chhaya (organizer); Kokil Jaidka (organizer); Jennifer Healey (organizer); Lyle H. Ungar (organizer); Atanu Sinha (organizer),Organizers,,affcon2021.txt

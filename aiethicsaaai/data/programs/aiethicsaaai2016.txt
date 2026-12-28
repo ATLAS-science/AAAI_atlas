@@ -1,0 +1,27 @@
+# AI, Ethics, and Society 2016, held with AAAI 2016
+# source: http://www.aaai.org/Library/Workshops/ws16-02.php (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0156-16-12566/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0169-16-12581/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0170-16-12582/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0198-16-12613/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0208-16-12623/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0209-16-12624/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0217-16-12633/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0218-16-12634/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0229-16-12645/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0245-16-12662/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0262-16-12681/ (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Reinforcement Learning as a Framework for Ethical Decision Making | David Abel {David Abel Dblpbgcxjjcg}; James MacGlashan {James MacGlashan Dblpibxgfic}; Michael L. Littman {Michael L. Littman Dblplxmllittman}
+Formalizing Convergent Instrumental Goals | Tsvi Benson-Tilsen {Tsvi Benson-Tilsen Dblpbibxjefi}; Nate Soares {Nate Soares Dblpbejxabgh}
+Modeling Progress in AI | Miles Brundage {Miles Brundage Dblpbeixhdcb}
+Using "The Machine Stops" for Teaching Ethics in Artificial Intelligence and Computer Science | Emanuelle Burton {Emanuelle Burton Dblpbiexceeg}; Judy Goldsmith {Judy Goldsmith Dblpgxjudygoldsmith}; Nicholas Mattei {Nicholas Mattei Dblpfexhbbf}
+Playing Games Across the Superintelligence Divide | Aaron Isaksen {Aaron Isaksen Dblpdbxbdia}; Julian Togelius {Julian Togelius Dblpehxhgh}; Frank Lantz {Frank Lantz Dblpbiexceae}; Andy Nealen {Andy Nealen Dblpdcxgfhb}
+Human-Like Morality and Ethics for Robots | Benjamin Kuipers {Benjamin Kuipers Dblpkxbenjaminkuipers}
+Using Stories to Teach Human Values to Artificial Agents | Mark O. Riedl {Mark O. Riedl Dblprxmarkoriedl}; Brent Harrison {Brent Harrison Dblpgbxiica}
+Defining Human Values for Value Learners | Kaj Sotala {Kaj Sotala Dblpbeixhcbd}
+Quantilizers: A Safer Alternative to Maximizers for Limited Optimization | Jessica Taylor {Jessica Taylor Dblpbgixbhbg}
+Relational Enhancement: A Framework for Evaluating and Designing Human-Robot Relationships | Jason R. Wilson {Jason R. Wilson Dblpbfdxgjdf}; Thomas Arnold {Thomas Arnold Dblpebxdhdhyb}; Matthias Scheutz {Matthias Scheutz Dblpaaxcbjh}
+Taxonomy of Pathways to Dangerous Artificial Intelligence | Roman V. Yampolskiy {Roman V. Yampolskiy Dblpcfxbjgf}
+@session Organizers |
+@talk Organizing committee | Blai Bonet {Blai Bonet Dblpbxbbonet} [organizer]; Sven Koenig {Sven Koenig Dblpkxsvenkoenig} [organizer]; Benjamin Kuipers {Benjamin Kuipers Dblpkxbenjaminkuipers} [organizer]; Illah R. Nourbakhsh {Illah R. Nourbakhsh Dblpdexcfba} [organizer]; Stuart Russell {Stuart Russell Dblprxsjrussell} [organizer]; Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi} [organizer]; Toby Walsh {Toby Walsh Dblpigxcfhg} [organizer]

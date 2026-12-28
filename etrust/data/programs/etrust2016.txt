@@ -1,0 +1,13 @@
+# Incentives and Trust 2016, held with AAAI 2016
+# source: http://www.aaai.org/Library/Workshops/ws16-09.php (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0150-16-12560/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0157-16-12567/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0171-16-12583/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0252-16-12670/ (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Modeling Trust Evaluating Agents: Towards a Comprehensive Trust Management for Multi-agent Systems | Abdullah Aref {Abdullah Aref Dblpbeexhjja}; Thomas T. Tran {Thomas T. Tran Dblpjcxdfai}
+User Participation and Honesty in Online Rating Systems: What a Social Network Can Do | Alan Davoust {Alan Davoust Dblpchxbebf}; Babak Esfandiari {Babak Esfandiari Dblpidxgcaf}
+An Analysis of Trimming in Digital Social Networks | Renita Margaret Murimi {Renita Margaret Murimi Dblpbgbxdgie}
+TRM: Computing Reputation Score by Mining Reviews | Guangquan Xu {Guangquan Xu Dblpegxceb}; Yan Cao {Yan Cao Dblpddxdddb}; Yao Zhang {Yao Zhang Dblpfhxdijcybj}; Gaoxu Zhang {Gaoxu Zhang Dblpbhbxbahg}; Xiaohong Li {Xiaohong Li Dblpaixceijyb}; Zhiyong Feng {Zhiyong Feng Dblpeixbjfyc}
+@session Organizers |
+@talk Organizing committee | Jie Zhang {Jie Zhang Dblpiexgiijyc} [organizer]; Zeinab Noorian {Zeinab Noorian Dblpjhxiajc} [organizer]; Stephen Marsh {Stephen Marsh Dblpfexddib} [organizer]

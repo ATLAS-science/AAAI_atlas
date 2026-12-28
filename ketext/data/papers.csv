@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Effect of Part-of-Speech and Lemmatization Filtering in Email Classification for Automatic Reply,Rogerio Bonatti; Arthur G. de Paula; Victor S. Lamarca; Fábio Gagliardi Cozman,,,ketext2016.txt
+1,2016,paper,Chinese Relation Extraction by Multiple Instance Learning,Yu-Ju Chen; Jane Yung-jen Hsu,,,ketext2016.txt
+1,2016,paper,Automatic Scoring for Innovativeness of Textual Ideas,Tirthankar Dasgupta; Lipika Dey,,,ketext2016.txt
+1,2016,paper,EmoGram: An Open-Source Time Sequence-Based Emotion Tracker and Its Innovative Applications,Aditya Joshi; Vaibhav Tripathi; Ravindra Soni; Pushpak Bhattacharyya; Mark James Carman,,,ketext2016.txt
+1,2016,paper,Coupled Semi-Supervised Learning for Chinese Knowledge Extraction,Leeheng Ma; Yi-Ting Tsao; Yen-Ling Kuo; Jane Yung-jen Hsu,,,ketext2016.txt
+1,2016,paper,Extending Biology Models with Deep NLP over Scientific Articles,David D. McDonald; Scott E. Friedman; Amandalynne Paullada; Rusty Bobrow; Mark H. Burstein,,,ketext2016.txt
+1,2016,paper,Automatic Extraction of Events-Based Conditional Commonsense Knowledge,Arpit Sharma; Chitta Baral,,,ketext2016.txt
+1,2016,paper,Creating a Mars Target Encyclopedia by Extracting Information from the Planetary Science Literature,Kiri L. Wagstaff; Ellen Riloff; Nina L. Lanza; Chris A. Mattmann; Paul M. Ramirez,,,ketext2016.txt
+1,2016,session,Organizers,,,,ketext2016.txt
+1,2016,talk,Organizing committee,Blaz Fortuna (organizer); Marko Grobelnik (organizer); Estevam R. Hruschka Jr. (organizer); Michael Witbrock (organizer),Organizers,,ketext2016.txt

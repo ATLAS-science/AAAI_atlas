@@ -1,0 +1,9 @@
+# EAAI 2012, held with AAAI 2012
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+An Undergraduate Course in the Intersection of Computer Science and Economics | Vincent Conitzer {Vincent Conitzer Dblpcxvincentconitzer}
+Teaching Problem-Solving in Algorithms and AI | Lisa Torrey {Lisa Torrey Dblpejxehjc}
+Incorporating Computational Sustainability into AI Education through a Freely-Available, Collectively-Composed Supplementary Lab Text | Douglas H. Fisher {Douglas H. Fisher Dblpjgxbbdb}; Bistra Dilkina {Bistra Dilkina Dblpdaxfhbi}; Eric Eaton {Eric Eaton Dblpccxcddg}; Carla Gomes {Carla Gomes Dblpgxcarlapgomes}
+Teaching Aspects of Constraint Satisfaction Algorithms Via a Game | Ioannis Hatzilygeroudis {Ioannis Hatzilygeroudis Dblpbcxbahf}; Foteini Grivokostopoulou {Foteini Grivokostopoulou Dblpbbixjjed}; Isidoros Perikos {Isidoros Perikos Dblpafxihhh}
+Teaching Localization in Probabilistic Robotics | Fred G. Martin {Fred Martin Dblpjbxcahb}; James M. Dalphond {James M. Dalphond Dblpabxbajag}; Nathan Tuck {Nathan Tuck Dblpiixdfi}
+Pedagogical Explorations in Computational Perception for Performance | Keith J. O'Hara {Keith J. O'Hara Dblpebxdejg}
+Model AI Assignments 2012 | Todd W. Neller {Todd W. Neller Dblpabxfhaj}; Laura E. Brown {Laura E. Brown Dblpgexgjhi}; John Earnest {John Earnest Dblpbbgxhgag}; Jason Hiebel {Jason Hiebel Dblpccexcdcb}; Douglas Turnbull {Douglas Turnbull Dblpgaxbci}

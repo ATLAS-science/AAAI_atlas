@@ -1,0 +1,15 @@
+# Incentives and Trust 2015, held with AAAI 2015
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10055 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10084 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10123 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10178 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10182 (read 2026-12-28)
+# source: http://www.aaai.org/Library/Workshops/ws15-08.php (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+A Trust Establishment Model in Multi-Agent Systems | Abdullah Aref {Abdullah Aref Dblpbeexhjja}; Thomas T. Tran {Thomas T. Tran Dblpjcxdfai}
+Strategyproof Mechanisms for One-Dimensional Hybrid and Obnoxious Facility Location Models | Itai Feigenbaum {Itai Feigenbaum Dblpbdaxdjic}; Jay Sethuraman {Jay Sethuraman Dblpgjxhae}
+Recognizing Intent and Trust of a Facebook Friend to Facilitate Autonomous Conversation | Boris A. Galitsky {Boris A. Galitsky Dblpbdhxdgbb}
+Trust, Influence and Reputation Management Based on Human Reasoning | Mehrdad Nojoumian {Mehrdad Nojoumian Dblpijxcffc}
+A New Perspective of Trust Through Multi-Attribute Auctions | Ferran Torrent-Fontbona {Ferran Torrent-Fontbona Dblpbcjxebbe}; Albert Pla {Albert Pla Dblpbdxghab}; Beatriz López {Beatriz López Dblplxbeatrizlopez}
+@session Organizers |
+@talk Organizing committee | Zeinab Noorian {Zeinab Noorian Dblpjhxiajc} [organizer]; Jie Zhang {Jie Zhang Dblpiexgiijyc} [organizer]; Stephen Marsh {Stephen Marsh Dblpfexddib} [organizer]; Christian Damsgaard Jensen {Christian Damsgaard Jensen Dblpjxchristiandamsgaardjensen} [organizer]

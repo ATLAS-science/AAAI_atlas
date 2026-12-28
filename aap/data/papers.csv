@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Dynamic User Task Scheduling for Mobile Robots,Brian Coltin; Manuela M. Veloso; Rodrigo Ventura,,,aap2011.txt
+1,2011,paper,Optimization and Coordinated Autonomy in Mobile Fulfillment Systems,John Enright; Peter R. Wurman,,,aap2011.txt
+1,2011,paper,Designing Reactive Robot Controllers with LTLMoP,Cameron Finucane; Gangyuan Jing; Hadas Kress-Gazit,,,aap2011.txt
+1,2011,paper,Using Gaussian Process Regression for Efficient Motion Planning in Environments with Deformable Objects,Barbara Frank; Cyrill Stachniss; Nichola Abdo; Wolfram Burgard,,,aap2011.txt
+1,2011,paper,A Unified Framework for Planning and Execution-Monitoring of Mobile Robots,Mario Gianni; Panagiotis Papadakis; Fiora Pirri; Ming Liu; François Pomerleau; Francis Colas; Karel Zimmermann; Tomás Svoboda; Tomás Petrícek; Geert-Jan M. Kruijff; Harmish Khambhaita; Hendrik Zender,,,aap2011.txt
+1,2011,paper,A Planning Approach to Active Visual Search in Large Environments,Moritz Göbelbecker; Alper Aydemir; Andrzej Pronobis; Kristoffer Sjöö; Patric Jensfelt,,,aap2011.txt
+1,2011,paper,Improvement of Multi-AUV Cooperation through Teammate Verification,Michael Misha Novitzky,,,aap2011.txt
+1,2011,paper,Continual HTN Robot Task Planning in Open-Ended Domains: A Case Study,Dominik Off; Jianwei Zhang,,,aap2011.txt
+1,2011,paper,How to Plan When Being Deliberately Misled,Maurice Pagnucco; David Rajaratnam; Hannes Strass; Michael Thielscher,,,aap2011.txt
+1,2011,paper,Autonomous Mobile Robot Control and Learning with the PELEA Architecture,Ezequiel Quintero; Vidal Alcázar; Daniel Borrajo; Juan Fernández-Olivares; Fernando Fernández; Angel García Olaya; Cesar Guzman; Eva Onaindia; David Prior,,,aap2011.txt
+1,2011,paper,Self-Reconfiguration in Modular Robots Using Coalition Games with Uncertainty,Zachary Ramaekers; Raj Dasgupta; Vladimir Ufimtsev; S. G. M. Hossain; Carl A. Nelson,,,aap2011.txt
+1,2011,paper,Task Behavior and Interaction Planning for a Mobile Service Robot that Occasionally Requires Help,Stephanie Rosenthal; Manuela M. Veloso; Anind K. Dey,,,aap2011.txt
+1,2011,paper,NeuroNavigator: A Hippocampus-Inspired Cognitive Architecture for Spiking Network Implementation,Alexei V. Samsonovich; Giorgio A. Ascoli,,,aap2011.txt
+1,2011,paper,Execution and Representation of Actions and Plans in ActionPool Method,Tapio Taipalus,,,aap2011.txt
+1,2011,paper,Dynamic Temporal Planning for Multirobot Systems,Ugur C. Usug; Sanem Sariel Talay,,,aap2011.txt
+1,2011,paper,Visual Search and Multirobot Collaboration Based on Hierarchical Planning,Shiqi Zhang; Mohan Sridharan,,,aap2011.txt
+1,2011,session,Organizers,,,,aap2011.txt
+1,2011,talk,Organizing committee,Sanem Sariel Talay (organizer); Stephen F. Smith (organizer); Nilufer Onder (organizer),Organizers,,aap2011.txt

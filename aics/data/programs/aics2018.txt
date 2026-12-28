@@ -1,0 +1,5 @@
+# AICS 2018, held with AAAI 2018
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2823 (read 2026-12-28)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | William W. Streilein {William W. Streilein Dblpcbxgfje} [organizer]; David R. Martinez {David R. Martinez Dblpcbxgdec} [organizer]; Cem Sahin {Cem Sahin Dblpdcxbbdf} [organizer]; Howard E. Shrobe {Howard E. Shrobe Dblpsxhowardeshrobe} [organizer]; Arunesh Sinha {Arunesh Sinha Dblpcgxjaij} [organizer]

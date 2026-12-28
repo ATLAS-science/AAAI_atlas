@@ -1,0 +1,27 @@
+# SafeAI 2019, held with AAAI 2019
+# source: https://ceur-ws.org/Vol-2301 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Temporally Extended Metrics for Markov Decision Processes | Philip Amortila {Philip Amortila Dblpcccxcjij}; Marc G. Bellemare {Marc G. Bellemare Dblpdixefcf}; Prakash Panangaden {Prakash Panangaden Dblppxppanangaden}; Doina Precup {Doina Precup Dblppxdoinaprecup}
+Attacks on Machine Learning: Lurking Danger for Accountability | Katja Auernhammer {Katja Auernhammer Dblpcdgxbjhe}; Ramin Tavakoli Kolagari {Ramin Tavakoli Kolagari Dblpgbxeebd}; Markus Zoppelt {Markus Zoppelt Dblpcdgxbjhd}
+Requirements Assurance in Machine Learning | Alec Banks {Alec Banks Dblphdxedhc}; Rob Ashmore {Rob Ashmore Dblpbeexhfgi}
+Emergence of Addictive Behaviors in Reinforcement Learning Agents | Vahid Behzadan {Vahid Behzadan Dblpbhcxchbf}; Roman V. Yampolskiy {Roman V. Yampolskiy Dblpcfxbjgf}; Arslan Munir {Arslan Munir Dblpehxhba}
+Detecting Backdoor Attacks on Deep Neural Networks by Activation Clustering | Bryant Chen {Bryant Chen Dblpbefxieca}; Wilka Carvalho {Wilka Carvalho Dblpcdaxdjbj}; Nathalie Baracaldo {Nathalie Baracaldo Dblpihxbaaih}; Heiko Ludwig {Heiko Ludwig Dblplxheikoludwig}; Benjamin Edwards {Benjamin Edwards Dblpdjxbajge}; Taesung Lee {Taesung Lee Dblpgaxbadff}; Ian M. Molloy {Ian M. Molloy Dblpbhxcibb}; Biplav Srivastava {Biplav Srivastava Dblpddxeebb}
+Safe Temporal Planning for Urban Driving | Bence Cserna {Bence Cserna Dblpbiexcdgj}; William J. Doyle {William J. Doyle Dblpcbixgjgg}; Tianyi Gu {Tianyi Gu Dblpbhbxggfjyb}; Wheeler Ruml {Wheeler Ruml Dblpiaxfhja}
+Impossibility and Uncertainty Theorems in AI Value Alignment (or why your AGI should not have a utility function) | Peter Eckersley {Peter Eckersley Dblphjxebh}
+Surveying Safety-relevant AI Characteristics | José Hernández-Orallo {José Hernández-Orallo Dblphxjosehernandezorallo}; Fernando Martínez-Plumed {Fernando Martínez-Plumed Dblphgxihhb}; Shahar Avin {Shahar Avin Dblpcbfxejgg}; Seán Ó hÉigeartaigh {Seán Ó hÉigeartaigh Dblpbeixhcad}
+Towards Robust End-to-End Alignment | Lê Nguyên Hoang {Lê Nguyên Hoang Dblpbidxihfb}
+How Many Operational Design Domains, Objects, and Events? | Philip Koopman {Philip Koopman Dblpkxphilipkoopman}; Frank Fratrik {Frank Fratrik Dblpcdgxbjfd}
+AutoMPC: Efficient Multi-Party Computation for Secure and Privacy-Preserving Cooperative Control of Connected Autonomous Vehicles | Tao Li {Tao Li Dblphfxegabybj}; Lei Lin {Lei Lin Dblpbhxcgfe}; Siyuan Gong {Siyuan Gong Dblpbicxjghf}
+DPATCH: An Adversarial Patch Attack on Object Detectors | Xin Liu {Xin Liu Dblphgxbicayhf}; Huanrui Yang {Huanrui Yang Dblpccbxcief}; Ziwei Liu {Ziwei Liu Dblpafxgdaayc}; Linghao Song {Linghao Song Dblpbgdxdghd}; Yiran Chen {Yiran Chen Dblpiaxbgeb}; Hai Li {Hai Li Dblpdaxfddayb}
+Robust Motion Planning and Safety Benchmarking in Human Workspaces | Shih-Yun Lo {Shih-Yun Lo Dblpccdxabec}; Shani Alkoby {Shani Alkoby Dblpbdaxibdb}; Peter Stone {Peter Stone Dblpsxpeterstone}
+Monitoring Safety of Autonomous Vehicles with Crash Prediction Networks | Saasha Nair {Saasha Nair Dblpccixedgd}; Sina Shafaei {Sina Shafaei Dblpbjexdead}; Stefan Kugele {Stefan Kugele Dblpgixcjfb}; Mohd Hafeez Osman {Mohd Hafeez Osman Dblpbdgxcafa}; Alois C. Knoll {Alois C. Knoll Dblpkxaloisknoll}
+Security-preserving Support Vector Machine with Fully Homomorphic Encryption | Saerom Park {Saerom Park Dblpcajxibfg}; Jaewook Lee {Jaewook Lee Dblpdjxejifyb}; Jung Hee Cheon {Jung Hee Cheon Dblpgexfcah}; Juhee Lee {Juhee Lee Dblpbcdxhefh}; Jaeyun Kim {Jaeyun Kim Dblpidxbadic}; Junyoung Byun {Junyoung Byun Dblpcdgxbjgb}
+Enter the Matrix: Safely Interruptible Autonomous Systems via Virtualization | Mark O. Riedl {Mark O. Riedl Dblprxmarkoriedl}; Brent Harrison {Brent Harrison Dblpgbxiica}
+Towards international standards for evaluating machine learning | Frank Rudzicz {Frank Rudzicz Dblpdgxgfaf}; P. Alison Paprica {P. Alison Paprica Dblpcdgxbjea}; Marta Janczarski {Marta Janczarski Dblpcdgxbjha}
+Minimizing the Negative Side Effects of Planning with Reduced Models | Sandhya Saisubramanian {Sandhya Saisubramanian Dblpbejxbecg}; Shlomo Zilberstein {Shlomo Zilberstein Dblpzxshlomozilberstein}
+Integrative Biological Simulation, Neuropsychology, and AI Safety | Gopal P. Sarma {Gopal P. Sarma Dblpbifxagic}; Adam Safron {Adam Safron Dblpcbbxghee}; Nick J. Hay {Nick J. Hay Dblpbidxgcbe}
+Counterfactual Explanations of Machine Learning Predictions: Opportunities and Challenges for AI Safety | Kacper Sokol {Kacper Sokol Dblpcabxjicg}; Peter A. Flach {Peter A. Flach Dblpfxpeteraflach}
+Bamboo: Ball-Shape Data Augmentation Against Adversarial Attacks from All Directions | Huanrui Yang {Huanrui Yang Dblpccbxcief}; Jingchi Zhang {Jingchi Zhang Dblpcafxadih}; Hsin-Pai Cheng {Hsin-Pai Cheng Dblpbifxihcj}; Wenhan Wang {Wenhan Wang Dblpbcexdagj}; Yiran Chen {Yiran Chen Dblpiaxbgeb}; Hai Li {Hai Li Dblpdaxfddayb}
+Linking Artificial Intelligence Principles | Yi Zeng {Yi Zeng Dblphfxbeiyb}; Enmeng Lu {Enmeng Lu Dblpcdcxbiij}; Cunqing Huangfu {Cunqing Huangfu Dblpcdcxcehd}
+@session Organizers |
+@talk Organizing committee | Huáscar Espinoza {Huáscar Espinoza Dblpaexejdb} [organizer]; Seán Ó hÉigeartaigh {Seán Ó hÉigeartaigh Dblpbeixhcad} [organizer]; Xiaowei Huang {Xiaowei Huang Dblpgaxfebeyb} [organizer]; José Hernández-Orallo {José Hernández-Orallo Dblphxjosehernandezorallo} [organizer]; Mauricio Castillo-Effen {Mauricio Castillo-Effen Dblpecxecah} [organizer]

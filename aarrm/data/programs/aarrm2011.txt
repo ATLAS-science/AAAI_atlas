@@ -1,0 +1,27 @@
+# AARRM 2011, held with AAAI 2011
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3853 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3868 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3871 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3873 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3894 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3908 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3910 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3959 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3963 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3976 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3978 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2390 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Towards the Integration of Multi-Attribute Optimization and Game Theory for Border Security Patrolling Strategies | Oswaldo Aguirre {Oswaldo Aguirre Dblpjbxbaifi}; Nicolas Lopez {Nicolas Lopez Dblpejxbaifi}; Eric Gutierrez {Eric Gutierrez Dblpfjxbajbj}; Heidi A. Taboada {Heidi A. Taboada Dblpegxbfaj}; Jose Epiritu {Jose Epiritu Dblpedxbajbj}; Christopher Kiekintveld {Christopher Kiekintveld Dblpjfxbgje}
+Towards Analyzing Adversarial Behavior in Clandestine Networks | Muhammad Aurangzeb Ahmad {Muhammad Aurangzeb Ahmad Dblpbgxhfga}; Brian Keegan {Brian Keegan Dblpegxfhgg}; Sophia D. Sullivan {Sophia D. Sullivan Dblpbaxbaibi}; Dmitri Williams {Dmitri Williams Dblphhxbhed}; Jaideep Srivastava {Jaideep Srivastava Dblpsxjaideepsrivastava}; Noshir S. Contractor {Noshir S. Contractor Dblpiexebbe}
+Learning Adversarial Reasoning Patterns in Customer Complaints | Boris A. Galitsky {Boris A. Galitsky Dblpbdhxdgbb}; Josep Lluís de la Rosa {Josep Lluís de la Rosa Dblpedxgagg}
+Strategy Purification | Sam Ganzfried {Sam Ganzfried Dblpaaxhee}; Tuomas Sandholm {Tuomas Sandholm Dblpsxtuomassandholm}; Kevin Waugh {Kevin Waugh Dblpjgxeahe}
+Addressing Execution and Observation Error in Security Games | Manish Jain {Manish Jain Dblpffxgfjb}; Zhengyu Yin {Zhengyu Yin Dblpfexddfh}; Milind Tambe {Milind Tambe Dblpghxcggh}; Fernando Ordóñez {Fernando Ordóñez Dblpgdxddaf}
+Application of Microsimulation Towards Modelling of Behaviours in Complex Environments | Daniel Keep {Daniel Keep Dblpcjxjabj}; Rachel Bunder {Rachel Bunder Dblpfexbajbj}; Ian Piper {Ian Piper Dblpiaxce}; Anthony Green {Anthony Green Dblpeexbajbj}
+Robust Decision Making under Strategic Uncertainty in Multiagent Environments | Maciej M. Latek {Maciej M. Latek Dblpfexjcai}; Seyed M. Mussavi Rizi {Seyed M. Mussavi Rizi Dblpdaxjcba}
+Linear-Time Resource Allocation in Security Games with Identical Fully Protective Resources | Octavio Lerma {Octavio Lerma Dblpfbxbajbj}; Vladik Kreinovich {Vladik Kreinovich Dblpkxvladikkreinovich}; Christopher Kiekintveld {Christopher Kiekintveld Dblpjfxbgje}
+Computing Randomized Security Strategies in Networked Domains | Joshua Letchford {Joshua Letchford Dblpafxfchi}; Yevgeniy Vorobeychik {Yevgeniy Vorobeychik Dblphaxccbh}
+Toward Addressing Human Behavior with Observational Uncertainty in Security Games | James Pita {James Pita Dblpdixeefd}; Rong Yang {Rong Yang Dblpfdxeaeayb}; Milind Tambe {Milind Tambe Dblpghxcggh}; Richard John {Richard John Dblpcaxhcge}
+Leadership Games and their Application in Super-Peer Networks | Thomas J. Walsh {Thomas J. Walsh Dblpjaxgcgb}; Javad Taheri {Javad Taheri Dblpafxhfij}; Jeremy B. Wright {Jeremy B. Wright Dblpjgxbajbj}; Paul R. Cohen {Paul R. Cohen Dblpfjxiea}
+@session Organizers |
+@talk Organizing committee | Noa Agmon {Noa Agmon Dblpfcxbafd} [organizer]; Christopher Kiekintveld {Christopher Kiekintveld Dblpjfxbgje} [organizer]; Michael Bowling {Michael Bowling Dblphbxfbgb} [organizer]; Janusz Marecki {Janusz Marecki Dblpjaxeae} [organizer]

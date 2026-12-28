@@ -1,0 +1,5 @@
+# Computer Poker 2014, held with AAAI 2014
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2575 (read 2026-12-28)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Sam Ganzfried {Sam Ganzfried Dblpaaxhee} [organizer]; Eric Jackson {Eric Jackson Dblpbfxedii} [organizer]

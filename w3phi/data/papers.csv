@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Organizers,,,,w3phi2014.txt
+1,2014,talk,Organizing committee,Arash Shaban-Nejad (organizer); David L. Buckeridge (organizer); John S. Brownstein (organizer),Organizers,,w3phi2014.txt
+2,2015,paper,Online Transfer Learning for Differential Diagnosis Determination,Jie Xu; Daby M. Sow; Deepak S. Turaga; Mihaela van der Schaar,,,w3phi2015.txt
+2,2015,paper,Graphical View of Blog Content Using B2G,Sabine Bergler; Jahnavi Dhananjay,,,w3phi2015.txt
+2,2015,paper,The Surveillance Window Application (SWAP): A Web-Hosted Tool to Facilitate Situational Awareness during Outbreaks,Alina Deshpande; Esteban Abeyta; Lauren A. Castro; Ashlynn R. Daughton; Geoffrey Fairchild; Nicholas Generous; Reid Priedhorsky; Kirsten Taylor-McCabe; Nileena Velappan,,,w3phi2015.txt
+2,2015,paper,Worldwide Influenza Surveillance through Twitter,Michael J. Paul; Mark Dredze; David A. Broniatowski; Nicholas Generous,,,w3phi2015.txt
+2,2015,paper,What Predicts Media Coverage of Health Science Articles?,Byron C. Wallace; Michael J. Paul; Noémie Elhadad,,,w3phi2015.txt
+2,2015,paper,Effects of the Implementation of Electronic Medical Records in Small Internal Medicine Practices on Healthcare Objectives in the United States,David J. Wallach,,,w3phi2015.txt
+2,2015,paper,The Hurricane Sandy Twitter Corpus,Haoyu Wang; Eduard H. Hovy; Mark Dredze,,,w3phi2015.txt
+2,2015,session,Organizers,,,,w3phi2015.txt
+2,2015,talk,Organizing committee,Arash Shaban-Nejad (organizer); David L. Buckeridge (organizer); John S. Brownstein (organizer),Organizers,,w3phi2015.txt
+3,2016,paper,Studying Anonymous Health Issues and Substance Use on College Campuses with Yik Yak,Animesh Koratana; Mark Dredze; Margaret S. Chisolm; Matthew W. Johnson; Michael J. Paul,,,w3phi2016.txt
+3,2016,paper,Discovering Relevant Hashtags for Health Concepts: A Case Study of Twitter,Quanzhi Li; Sameena Shah; Rui Fang; Armineh Nourbakhsh; Xiaomo Liu,,,w3phi2016.txt
+3,2016,paper,Venting Weight: Analyzing the Discourse of an Online Weight Loss Forum,Lydia Manikonda; Heather Pon-Barry; Subbarao Kambhampati; Eric B. Hekler; David W. McDonald,,,w3phi2016.txt
+3,2016,paper,"Discourse, Health and Well-Being of Military Populations Through the Social Media Lens",Umashanthi Pavalanathan; Vivek V. Datla; Svitlana Volkova; Lauren Charles-Smith; Meg Pirrung; Joshua J. Harrison; Alan R. Chappell; Courtney D. Corley,,,w3phi2016.txt
+3,2016,paper,Monitoring Discussion of Vaccine Adverse Events in the Media: Opportunities from the Vaccine Sentimeter,Guido Powell; Kate Zinszer; Jahnavi Dhananjay; Chi Bahk; Lawrence C. Madoff; John S. Brownstein; Sabine Bergler; David L. Buckeridge,,,w3phi2016.txt
+3,2016,session,Organizers,,,,w3phi2016.txt
+3,2016,talk,Organizing committee,Arash Shaban-Nejad (organizer); David L. Buckeridge (organizer); Byron C. Wallace (organizer); John S. Brownstein (organizer),Organizers,,w3phi2016.txt
+4,2017,session,Organizers,,,,w3phi2017.txt
+4,2017,talk,Organizing committee,Arash Shaban-Nejad (organizer); Martin Michalowski (organizer),Organizers,,w3phi2017.txt
+5,2018,session,Organizers,,,,w3phi2018.txt
+5,2018,talk,Organizing committee,Martin Michalowski (organizer); Arash Shaban-Nejad (organizer),Organizers,,w3phi2018.txt
+6,2019,session,Organizers,,,,w3phi2019.txt
+6,2019,talk,Organizing committee,Martin Michalowski (organizer); Arash Shaban-Nejad (organizer),Organizers,,w3phi2019.txt

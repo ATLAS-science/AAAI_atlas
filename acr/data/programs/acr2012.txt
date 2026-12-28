@@ -1,0 +1,5 @@
+# ACR 2012, held with AAAI 2012
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2444 (read 2026-12-28)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Lokendra Shastri {Lokendra Shastri Dblpgfxbjbh} [organizer]; Tim Finin {Tim Finin Dblpfxtwfinin} [organizer]; Henry Kautz {Henry Kautz Dblpedhxijce} [organizer]; Bo Begole {Bo Begole Dblpbxjamesbegole} [organizer]; Munindar P. Singh {Munindar P. Singh Dblpsxmunindarpsingh} [organizer]; Vikas Agrawal {Vikas Agrawal Dblpcexfie} [organizer]

@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Discovering Human and Machine Readable Descriptions of Malware Families,Blake Anderson; David A. McGrew; Subharthi Paul,,,aics2016.txt
+1,2016,paper,Active Perception for Cyber Intrusion Detection and Defense,J. Benton; Robert P. Goldman; Mark H. Burstein; Joseph Mueller; Paul Robertson; Dan Cerys; Andreas Hoffman; Rusty Bobrow,,,aics2016.txt
+1,2016,paper,Bandits for Cybersecurity: Adaptive Intrusion Detection Using Honeypots,Marcus Paul Gutierrez; Christopher Kiekintveld,,,aics2016.txt
+1,2016,paper,Validating an Agent-Based Model of Human Password Behavior,Bruno Korbar; Jim Blythe; Ross Koppel; Vijay H. Kothari; Sean W. Smith,,,aics2016.txt
+1,2016,paper,Inter-Temporal Incentives in Security Information Sharing Agreements,Parinaz Naghizadeh; Mingyan Liu,,,aics2016.txt
+1,2016,paper,Toward Argumentation-Based Cyber Attribution,Eric Nunes; Paulo Shakarian; Gerardo I. Simari,,,aics2016.txt
+1,2016,paper,Bayesian Networks with Prior Knowledge for Malware Phylogenetics,Diane Oyen; Blake Anderson; Christine M. Anderson-Cook,,,aics2016.txt
+1,2016,paper,Socio-Cultural Modeling for Cyber Threat Actors,Paulo Shakarian; Jana Shakarian,,,aics2016.txt
+1,2016,paper,UCO: A Unified Cybersecurity Ontology,Zareen Syed; Ankur Padia; Tim Finin; M. Lisa Mathews; Anupam Joshi,,,aics2016.txt
+1,2016,session,Organizers,,,,aics2016.txt
+1,2016,talk,Organizing committee,David R. Martinez (organizer); William W. Streilein (organizer); Kevin M. Carter (organizer); Arunesh Sinha (organizer),Organizers,,aics2016.txt
+2,2017,session,Organizers,,,,aics2017.txt
+2,2017,talk,Organizing committee,William W. Streilein (organizer); Robert Laddaga (organizer); David R. Martinez (organizer); Arunesh Sinha (organizer); Neal Wagner (organizer),Organizers,,aics2017.txt
+3,2018,session,Organizers,,,,aics2018.txt
+3,2018,talk,Organizing committee,William W. Streilein (organizer); David R. Martinez (organizer); Cem Sahin (organizer); Howard E. Shrobe (organizer); Arunesh Sinha (organizer),Organizers,,aics2018.txt

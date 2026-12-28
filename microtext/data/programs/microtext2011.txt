@@ -1,0 +1,35 @@
+# Analyzing Microtext 2011, held with AAAI 2011
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3803 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3831 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3842 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3869 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3880 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3896 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3909 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3912 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3942 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3951 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3971 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3980 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3987 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3992 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3998 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2390 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+The Role and Identification of Dialog Acts in Online Chat | Tamitha Carpenter {Tamitha Carpenter Dblphixeded}; Emi Fujioka {Emi Fujioka Dblpjexcaii}
+Through the Twitter Glass: Detecting Questions in Micro-Text | Kyle D. Dent {Kyle D. Dent Dblpddxjedf}; Sharoda A. Paul {Sharoda A. Paul Dblpibxfbje}
+Analysis of C2 and "C2-Lite" Micro-Message Communications | Andrew Duchon {Andrew Duchon Dblpgdxbajbj}; Robert McCormack {Robert McCormack Dblpafxhjhe}; Brian Riordan {Brian Riordan Dblpabxhcih}; Charlotte Shabarekh {Charlotte Shabarekh Dblpfdxbajbj}; Shawn A. Weil {Shawn A. Weil Dblpiixjcje}; Ian Yohai {Ian Yohai Dblpecxbajbj}
+​#hardtoparse: POS Tagging and Parsing the Twitterverse | Jennifer Foster {Jennifer Foster Dblpbexdaab}; Özlem Çetinoglu {Özlem Çetinoglu Dblpjaxbdbc}; Joachim Wagner {Joachim Wagner Dblpiaxfjbfyb}; Joseph Le Roux {Joseph Le Roux Dblpcfxfjjd}; Stephen Hogan {Stephen Hogan Dblphfxbajbj}; Joakim Nivre {Joakim Nivre Dblpnxjoakimnivre}; Deirdre Hogan {Deirdre Hogan Dblphhxgaig}; Josef van Genabith {Josef van Genabith Dblpicxdeeh}
+Learning Ontologies from the Web for Microtext Processing | Boris A. Galitsky {Boris A. Galitsky Dblpbdhxdgbb}; Gabor Dobrocsi {Gabor Dobrocsi Dblpbgxicbi}; Josep Lluís de la Rosa {Josep Lluís de la Rosa Dblpedxgagg}
+Unsupervised Discovery of Fine-Grained Topic Clusters in Twitter Posts | Vita Markman {Vita Markman Dblpeixjdic}
+What Edited Retweets Reveal about Online Political Discourse | Eni Mustafaraj {Eni Mustafaraj Dblpjhxfjc}; Panagiotis Takis Metaxas {Panagiotis Takis Metaxas Dblpmxptmetaxas}
+Domain Adaptation in Sentiment Analysis of Twitter | Viswa Mani Kiran Peddinti {Viswa Mani Kiran Peddinti Dblpejxbajbj}; Prakriti Chintalapoodi {Prakriti Chintalapoodi Dblpjexbajbj}
+Untangling Topic Threads in Chat-Based Communication: A Case Study | Sowmya Ramachandran {Sowmya Ramachandran Dblpghxgfbf}; Randy Jensen {Randy Jensen Dblpeexbibf}; Oscar Bascara {Oscar Bascara Dblpifxjhji}; Tamitha Carpenter {Tamitha Carpenter Dblphixeded}; Todd Denning {Todd Denning Dblpdixjhjj}; Shaun Sucillon {Shaun Sucillon Dblpjixjhji}
+Multi-Label Classification of Short Text: A Study on Wikipedia Barnstars | Hitesh Sajnani {Hitesh Sajnani Dblphhxbafae}; Sara Javanmardi {Sara Javanmardi Dblpbaxcjeg}; David W. McDonald {David W. McDonald Dblpcexbfeh}; Cristina Videira Lopes {Cristina Videira Lopes Dblplxcristinavideiralopes}
+Modeling Socio-Cultural Phenomena in Online Multi-Party Discourse | Tomek Strzalkowski {Tomek Strzalkowski Dblpsxtomekstrzalkowski}; George Aaron Broadwell {George Aaron Broadwell Dblpfhxibfg}; Jennifer Stromer-Galley {Jennifer Stromer-Galley Dblpjexejfb}; Samira Shaikh {Samira Shaikh Dblpfjxbejg}; Ting Liu {Ting Liu Dblpfcxfbfayd}; Sarah M. Taylor {Sarah M. Taylor Dblpcgxhfje}
+A Comparison between Microblog Corpus and Balanced Corpus from Linguistic and Sentimental Perspectives | Yi-Jie Tang {Yi-Jie Tang Dblpebaxffbj}; Chang-Ye Li {Chang-Ye Li Dblpegxbajbj}; Hsin-Hsi Chen {Hsin-Hsi Chen Dblpiexdbda}
+Normalizing Microtext | Zhenzhen Xue {Zhenzhen Xue Dblpacxidbf}; Dawei Yin {Dawei Yin Dblpjbxefhcyb}; Brian D. Davison {Brian D. Davison Dblpjhxfcfhyb}
+A Microtext Corpus for Persuasion Detection in Dialog | Joel Young {Joel Young Dblpadxbhdc}; Craig H. Martell {Craig H. Martell Dblpidxcfbc}; Pranav Anand {Pranav Anand Dblpidxgeic}; Pedro Ortiz {Pedro Ortiz Dblpehxhfhc}; Henry Tucker Gilbert IV {Henry Tucker Gilbert IV Dblpfixbajbj}
+What Are Tweeters Doing: Recognizing Speech Acts in Twitter | Renxian Zhang {Renxian Zhang Dblpgaxjcib}; Dehong Gao {Dehong Gao Dblpfjxjjbb}; Wenjie Li {Wenjie Li Dblpddxdjjjyc}
+@session Organizers |
+@talk Organizing committee | David W. Aha {David W. Aha Dblpcfxffh} [organizer]; Douglas W. Oard {Douglas W. Oard Dblpoxdouglaswoard} [organizer]; Sowmya Ramachandran {Sowmya Ramachandran Dblpghxgfbf} [organizer]; David C. Uthus {David C. Uthus Dblpajxcjhb} [organizer]

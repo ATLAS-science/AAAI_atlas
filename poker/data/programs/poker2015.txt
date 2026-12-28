@@ -1,0 +1,23 @@
+# Computer Poker 2015, held with AAAI 2015
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10073 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10110 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10111 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10136 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10137 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10162 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10167 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10184 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10201 (read 2026-12-28)
+# source: http://www.aaai.org/Library/Workshops/ws15-07.php (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Decision-Theoretic Clustering of Strategies | Nolan Bard {Nolan Bard Dblpicxcfed}; Deon Nicholas {Deon Nicholas Dblpbgcxfaej}; Csaba Szepesvári {Csaba Szepesvári Dblpgcxfgh}; Michael Bowling {Michael Bowling Dblphbxfbgb}
+Hierarchical Abstraction, Distributed Equilibrium Computation, and Post-Processing, with Application to a Champion No-Limit Texas Hold'em Agent | Noam Brown {Noam Brown Dblpbejxbdcj}; Sam Ganzfried {Sam Ganzfried Dblpaaxhee}; Tuomas Sandholm {Tuomas Sandholm Dblpsxtuomassandholm}
+Endgame Solving in Large Imperfect-Information Games | Sam Ganzfried {Sam Ganzfried Dblpaaxhee}; Tuomas Sandholm {Tuomas Sandholm Dblpsxtuomassandholm}
+Contract Bridge Bidding by Learning | Chun-Yen Ho {Chun-Yen Ho Dblpbigxgfjf}; Hsuan-Tien Lin {Hsuan-Tien Lin Dblpbaxdhbi}
+Solving Hanabi: Estimating Hands by Opponent's Actions in Cooperative Game with Incomplete Information | Hirotaka Osawa {Hirotaka Osawa Dblpgjxfaj}
+Using Linear Programming and Divide and Conquer to Solve Large Games of Imperfect Information | Jon Parker {Jon Parker Dblpiixchdc}
+Automatic Public State Space Abstraction in Imperfect Information Games | Martin Schmid {Martin Schmid Dblpjgxdgfeyd}; Matej Moravcik {Matej Moravcik Dblpbejxbchg}; Milan Hladík {Milan Hladík Dblpihxfefb}; Stephen J. Gaukrodger {Stephen J. Gaukrodger Dblpbhixighj}
+A Unified View of Large-Scale Zero-Sum Equilibrium Computation | Kevin Waugh {Kevin Waugh Dblpjgxeahe}; James Andrew Bagnell {James Andrew Bagnell Dblpgfxcacb}
+Solving Games with Functional Regret Estimation | Kevin Waugh {Kevin Waugh Dblpjgxeahe}; Dustin Morrill {Dustin Morrill Dblpbfexggib}; James Andrew Bagnell {James Andrew Bagnell Dblpgfxcacb}; Michael Bowling {Michael Bowling Dblphbxfbgb}
+@session Organizers |
+@talk Organizing committee | Sam Ganzfried {Sam Ganzfried Dblpaaxhee} [organizer]

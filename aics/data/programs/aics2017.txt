@@ -1,0 +1,5 @@
+# AICS 2017, held with AAAI 2017
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2755 (read 2026-12-28)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | William W. Streilein {William W. Streilein Dblpcbxgfje} [organizer]; Robert Laddaga {Robert Laddaga Dblpbbxdhig} [organizer]; David R. Martinez {David R. Martinez Dblpcbxgdec} [organizer]; Arunesh Sinha {Arunesh Sinha Dblpcgxjaij} [organizer]; Neal Wagner {Neal Wagner Dblpdfxedda} [organizer]

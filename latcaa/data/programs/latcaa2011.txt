@@ -1,0 +1,19 @@
+# Language-Action Tools 2011, held with AAAI 2011
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3801 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3851 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3919 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3921 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3989 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3997 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/4003 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2390 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+The Common Origins of Language and Action | Alessandro D'Ausilio {Alessandro D'Ausilio Dblpcexbabdf}; Luciano Fadiga {Luciano Fadiga Dblpddxihjh}
+Beyond Flickr: Not All Image Tagging Is Created Equal | Judith L. Klavans {Judith L. Klavans Dblpkxjudithklavans}; Raul Guerra {Raul Guerra Dblpacxbajca}; Rebecca LaPlante {Rebecca LaPlante Dblpadxbajca}; Ed Bachta {Ed Bachta Dblpbaxcdjh}; Robert Stein {Robert Stein Dblphaxegcc}
+Embodied Language Processing: A New Generation of Language Technology | Katerina Pastra {Katerina Pastra Dblpcjxfdd}; Eirini Balta {Eirini Balta Dblpdfxccfj}; Panagiotis Dimitrakis {Panagiotis Dimitrakis Dblpaaxbajca}; Giorgos Karakatsiotis {Giorgos Karakatsiotis Dblpjjxbajbj}
+Aligned Scene Modeling of a Robot's Vista Space - An Evaluation | Agnes Swadzba {Agnes Swadzba Dblpgdxfgid}; Sven Wachsmuth {Sven Wachsmuth Dblpibxggga}
+A Corpus-Guided Framework for Robotic Visual Perception | Ching Lik Teo {Ching Lik Teo Dblpbcxiid}; Yezhou Yang {Yezhou Yang Dblphixheff}; Hal Daumé III {Hal Daumé III Dblphhxcifg}; Cornelia Fermüller {Cornelia Fermüller Dblpfxcorneliafermuller}; Yiannis Aloimonos {Yiannis Aloimonos Dblpaxyiannisaloimonos}
+Language Models for Semantic Extraction and Filtering in Video Action Recognition | Evelyne Tzoukermann {Evelyne Tzoukermann Dblpfaxdebc}; Jan Neumann {Jan Neumann Dblpebxdfje}; Jana Kosecka {Jana Kosecka Dblpjxjanakosecka}; Cornelia Fermüller {Cornelia Fermüller Dblpfxcorneliafermuller}; Ian Perera {Ian Perera Dblpbcxjhbh}; Frank Ferraro {Frank Ferraro Dblpcixffcg}; Benjamin Sapp {Benjamin Sapp Dblpfexffic}; Rizwan Chaudhry {Rizwan Chaudhry Dblpgaxhgfj}; Gautam Singh {Gautam Singh Dblpdfxcgec}
+Visual Scene Interpretation as a Dialogue between Vision and Language | Xiaodong Yu {Xiaodong Yu Dblpjhxeeadyc}; Cornelia Fermüller {Cornelia Fermüller Dblpfxcorneliafermuller}; Yiannis Aloimonos {Yiannis Aloimonos Dblpaxyiannisaloimonos}
+@session Organizers |
+@talk Organizing committee | Katerina Pastra {Katerina Pastra Dblpcjxfdd} [organizer]; Yiannis Aloimonos {Yiannis Aloimonos Dblpaxyiannisaloimonos} [organizer]

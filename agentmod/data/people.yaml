@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:amol-dattatraya-mali-dblpmxadmali, dblp: "m/ADMali"}
+  - {id: name:caroline-c-hayes-dblpifxeibh, dblp: "85/4817"}
+  - {id: name:cheng-gang-bian-dblpegxdjc, dblp: "46/392"}
+  - {id: name:christopher-a-miller-dblpfgxgeagyb, dblp: "56/6406-1"}
+  - {id: name:cristiano-castelfranchi-dblpjgxbfbh, dblp: "96/1517"}
+  - {id: name:david-c-wilkins-dblpidxhfe, dblp: "83/754"}
+  - {id: name:david-j-musliner-dblpmxdavidjmusliner, dblp: "m/DavidJMusliner"}
+  - {id: name:david-pautler-dblpeixddjf, dblp: "48/3395"}
+  - {id: name:edmund-h-durfee-dblpdxehdurfee, dblp: "d/EHDurfee"}
+  - {id: name:ernesto-brodersohn-ostrovich-dblpfhxfdbc, dblp: "57/5312"}
+  - {id: name:eugene-c-freuder-dblpfxeugenecfreuder, dblp: "f/EugeneCFreuder"}
+  - {id: name:gerhard-wickler-dblpjdxeedj, dblp: "93/4439"}
+  - {id: name:gunnar-hartvigsen-dblpggxgejc, dblp: "66/6492"}
+  - {id: name:jill-lehman-dblpadxcdib, dblp: "03/2381"}
+  - {id: name:jose-m-vidal-dblpvxjosemvidal, dblp: "v/JoseMVidal"}
+  - {id: name:katia-p-sycara-dblpsxkatiapsycara, dblp: "s/KatiaPSycara"}
+  - {id: name:keith-decker-dblpdxksdecker, dblp: "d/KSDecker"}
+  - {id: name:louise-pryor-dblpacxiab, dblp: "02/801"}
+  - {id: name:michael-chin-ming-fu-dblpfexeihe, dblp: "54/4874"}
+  - {id: name:mike-williamson-dblpbjxfjg, dblp: "19/596"}
+  - {id: name:milind-tambe-dblpghxcggh, dblp: "67/2667"}
+  - {id: name:nancy-l-green-dblpfbxfdec, dblp: "51/5342"}
+  - {id: name:ole-j-mengshoel-dblpfixciab, dblp: "58/2801"}
+  - {id: name:peggy-s-eaton-dblpbbxeeeg, dblp: "11/4446"}
+  - {id: name:rino-falcone-dblpjixbjbj, dblp: "98/1919"}
+  - {id: name:robin-cohen-dblpcexeeb, dblp: "24/441"}
+  - {id: name:sandip-sen-dblpbjxbaae, dblp: "19/1004"}
+  - {id: name:sunju-park-dblpbjxgdjc, dblp: "19/6392"}
+  - {id: name:thomas-haynes-dblpbgxdcje, dblp: "16/3294"}
+  - {id: name:toby-donaldson-dblpcdxebi, dblp: "23/418"}
+  - {id: name:wen-cao-dblpjexddia, dblp: "94/3380"}

@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:agnes-swadzba-dblpgdxfgid, dblp: "63/5683"}
+  - {id: name:alessandro-d-ausilio-dblpcexbabdf, dblp: "24/10135"}
+  - {id: name:benjamin-sapp-dblpfexffic, dblp: "54/5582"}
+  - {id: name:ching-lik-teo-dblpbcxiid, dblp: "12/883"}
+  - {id: name:cornelia-fermuller-dblpfxcorneliafermuller, dblp: "f/CorneliaFermuller"}
+  - {id: name:ed-bachta-dblpbaxcdjh, dblp: "10/2397"}
+  - {id: name:eirini-balta-dblpdfxccfj, dblp: "35/2259"}
+  - {id: name:evelyne-tzoukermann-dblpfaxdebc, dblp: "50/3412"}
+  - {id: name:frank-ferraro-dblpcixffcg, dblp: "28/5526"}
+  - {id: name:gautam-singh-dblpdfxcgec, dblp: "35/2642"}
+  - {id: name:giorgos-karakatsiotis-dblpjjxbajbj, dblp: "99/10919"}
+  - {id: name:hal-daume-iii-dblphhxcifg, dblp: "77/2856"}
+  - {id: name:ian-perera-dblpbcxjhbh, dblp: "12/9717"}
+  - {id: name:jan-neumann-dblpebxdfje, dblp: "41/3594"}
+  - {id: name:jana-kosecka-dblpjxjanakosecka, dblp: "j/JanaKosecka"}
+  - {id: name:judith-l-klavans-dblpkxjudithklavans, dblp: "k/JudithKlavans"}
+  - {id: name:katerina-pastra-dblpcjxfdd, dblp: "29/533"}
+  - {id: name:luciano-fadiga-dblpddxihjh, dblp: "33/8797"}
+  - {id: name:panagiotis-dimitrakis-dblpaaxbajca, dblp: "00/10920"}
+  - {id: name:raul-guerra-dblpacxbajca, dblp: "02/10920"}
+  - {id: name:rebecca-laplante-dblpadxbajca, dblp: "03/10920"}
+  - {id: name:rizwan-chaudhry-dblpgaxhgfj, dblp: "60/7659"}
+  - {id: name:robert-stein-dblphaxegcc, dblp: "70/4622"}
+  - {id: name:sven-wachsmuth-dblpibxggga, dblp: "81/6660"}
+  - {id: name:xiaodong-yu-dblpjhxeeadyc, dblp: "97/4403-2"}
+  - {id: name:yezhou-yang-dblphixheff, dblp: "78/7455"}
+  - {id: name:yiannis-aloimonos-dblpaxyiannisaloimonos, dblp: "a/YiannisAloimonos"}

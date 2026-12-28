@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aditya-joshi-dblpidxjhgjyb, dblp: "83/9769-1"}
+  - {id: name:amandalynne-paullada-dblpbicxgcji, dblp: "182/6298"}
+  - {id: name:arpit-sharma-dblpgixbbafeyb, dblp: "68/11054-1"}
+  - {id: name:arthur-g-de-paula-dblpbiexegde, dblp: "184/4634"}
+  - {id: name:blaz-fortuna-dblpjixfjaj, dblp: "98/5909"}
+  - {id: name:chitta-baral-dblpbxchittabaral, dblp: "b/ChittaBaral"}
+  - {id: name:chris-a-mattmann-dblpmxchrismattmann, dblp: "m/ChrisMattmann"}
+  - {id: name:david-d-mcdonald-dblpecxdjedyc, dblp: "42/3943-2"}
+  - {id: name:ellen-riloff-dblprxeriloff, dblp: "r/ERiloff"}
+  - {id: name:estevam-r-hruschka-jr-dblpcjexbfji, dblp: "294/1598"}
+  - {id: name:fabio-gagliardi-cozman-dblpgxfabiogagliardicozman, dblp: "g/FabioGagliardiCozman"}
+  - {id: name:jane-yung-jen-hsu-dblpffxigg, dblp: "55/866"}
+  - {id: name:kiri-l-wagstaff-dblphfxedgg, dblp: "75/4366"}
+  - {id: name:leeheng-ma-dblpbiexegcj, dblp: "184/4629"}
+  - {id: name:lipika-dey-dblpajxdhdh, dblp: "09/3737"}
+  - {id: name:mark-h-burstein-dblpbcxhdh, dblp: "12/737"}
+  - {id: name:mark-james-carman-dblpdixdihe, dblp: "38/3874"}
+  - {id: name:marko-grobelnik-dblpdgxghfh, dblp: "36/6757"}
+  - {id: name:michael-witbrock-dblpwxmichaeljwitbrock, dblp: "w/MichaelJWitbrock"}
+  - {id: name:nina-l-lanza-dblpbddxbhhi, dblp: "133/1778"}
+  - {id: name:paul-m-ramirez-dblpjbxdijd, dblp: "91/3893"}
+  - {id: name:pushpak-bhattacharyya-dblppxpushpakbhattacharyya, dblp: "p/PushpakBhattacharyya"}
+  - {id: name:ravindra-soni-dblpbiexegdd, dblp: "184/4633"}
+  - {id: name:rogerio-bonatti-dblpbiexegdb, dblp: "184/4631"}
+  - {id: name:rusty-bobrow-dblpebxefbj, dblp: "41/4519"}
+  - {id: name:scott-e-friedman-dblpfhxjjce, dblp: "57/9924"}
+  - {id: name:tirthankar-dasgupta-dblphcxdg, dblp: "72/36"}
+  - {id: name:vaibhav-tripathi-dblpbdhxbefd, dblp: "137/1453"}
+  - {id: name:victor-s-lamarca-dblpbiexegdc, dblp: "184/4632"}
+  - {id: name:yen-ling-kuo-dblpbcaxdbhc, dblp: "120/3172"}
+  - {id: name:yi-ting-tsao-dblpgfxfjgb, dblp: "65/5961"}
+  - {id: name:yu-ju-chen-dblpghxgiga, dblp: "67/6860"}

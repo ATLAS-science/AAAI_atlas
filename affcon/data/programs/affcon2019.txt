@@ -1,0 +1,24 @@
+# AffCon 2019, held with AAAI 2019
+# source: https://ceur-ws.org/Vol-2328 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# front matter or no authors, left out: Editorial for the 2nd Workshop on Affective Content Analysis (AffCon) at AAAI 2019
+Scalable Privacy-Compliant Virality Prediction on Twitter | Damian Konrad Kowalczyk {Damian Konrad Kowalczyk Dblpcdcxbhed}; Jan Larsen {Jan Larsen Dblpifxbhd}
+Partners in Crime: Utilizing Arousal-Valence Relationship for Continuous Prediction of Valence in Movies | Tanmayee Joshi {Tanmayee Joshi Dblpccaxhfhb}; Sarath Sivaprasad {Sarath Sivaprasad Dblpccaxhgfi}; Niranjan Pedanekar {Niranjan Pedanekar Dblpbdbxjdfe}
+The CL-Aff Happiness Shared Task: Results and Key Insights | Kokil Jaidka {Kokil Jaidka Dblpgcxicbc}; Saran Mumick {Saran Mumick Dblpcdixcdij}; Niyati Chhaya {Niyati Chhaya Dblpidxjjcd}; Lyle H. Ungar {Lyle H. Ungar Dblpuxlylehungar}
+Happy Together: Learning and Understanding Appraisal From Natural Language | Arun Rajendran {Arun Rajendran Dblpabxfebd}; Chiyu Zhang {Chiyu Zhang Dblpcajxaacc}; Muhammad Abdul-Mageed {Muhammad Abdul-Mageed Dblpejxjdij}
+Adversarial and Cooperative Correlated Domain Adaptation based Multimodal Emotion Recognition | Jielin Qiu {Jielin Qiu Dblpdbdxchah}; Xiaoshi Chen {Xiaoshi Chen Dblpcfaxfjii}; Kai Hu {Kai Hu Dblpfhxggdd}
+Emotional Experience of Students Interacting with a System for Learning Programming | Thomas James Z. Tiam-Lee {Thomas James Z. Tiam-Lee Dblpbdgxdgei}; Kaoru Sumi {Kaoru Sumi Dblpcfxbefh}
+Audio Sentiment Analysis by Heterogeneous Signal Features Learned from Utterance-Based Parallel Neural Network | Ziqian Luo {Ziqian Luo Dblpcdaxeeib}; Hua Xu {Hua Xu Dblpdbxebbe}; Feiyang Chen {Feiyang Chen Dblpebxbagja}
+A Novel Machine Learning-based Sentiment Analysis Method for Chinese Social Media Considering Chinese Slang Lexicon and Emoticons | Da Li {Da Li Dblpedxeiae}; Rafal Rzepka {Rafal Rzepka Dblpbhxdejd}; Michal Ptaszynski {Michal Ptaszynski Dblphhxdhgb}; Kenji Araki {Kenji Araki Dblpacxceed}
+Word Pair Convolutional Model for Happy Moment Classification | Michael Saxon {Michael Saxon Dblpcccxggfg}; Samarth Bhandari {Samarth Bhandari Dblpcdixcdjb}; Lewis Ruskin {Lewis Ruskin Dblpcdixcdii}; Gabrielle Honda {Gabrielle Honda Dblpcdixcdih}
+Ingredients for Happiness: Modeling constructs via semi-supervised content driven inductive transfer | Bakhtiyar Syed {Bakhtiyar Syed Dblpccixcfie}; Vijayasaradhi Indurthi {Vijayasaradhi Indurthi Dblpbjaxbgib}; Kulin Shah {Kulin Shah Dblpcbfxdfib}; Manish Gupta {Manish Gupta Dblpgxmanishguptab}; Vasudeva Varma {Vasudeva Varma Dblpadxeaef}
+CruzAffect at AffCon 2019 Shared Task: A feature-rich approach to characterize happiness | Geetanjali Rakshit {Geetanjali Rakshit Dblpacxbabjd}; JiaQi Wu {JiaQi Wu Dblpcixide}; Ryan Compton {Ryan Compton Dblpbbhxadeeyc}; Marilyn A. Walker {Marilyn A. Walker Dblpwxmarilynawalker}; Pranav Anand {Pranav Anand Dblpidxgeic}; Steve Whittaker {Steve Whittaker Dblpebxcbefyb}
+Squared English Word: A Method of Generating Glyph to Use Super Characters for Sentiment Analysis | Baohua Sun {Baohua Sun Dblpbccxiada}; Lin Yang {Lin Yang Dblpcaxcjhaybf}; Catherine Chi {Catherine Chi Dblpcdgxeecg}; Wenhan Zhang {Wenhan Zhang Dblpegxeefcyb}; Michael Lin {Michael Lin Dblpdixbgif}
+What Constitutes Happiness? Predicting and Characterizing the Ingredients of Happiness Using Emotion Intensity Analysis | Raj Kumar Gupta {Raj Kumar Gupta Dblpgaxgacj}; Prasanta Bhattacharya {Prasanta Bhattacharya Dblpbdbxidbi}; Yinping Yang {Yinping Yang Dblpggxbc}
+Happiness Ingredients Detection using Multi-Task Deep Learning | Weizhao Xin {Weizhao Xin Dblpcdixcdhi}; Diana Inkpen {Diana Inkpen Dblpixdianainkpen}
+CL-Aff Deep semisupervised clustering | Johnny Torres {Johnny Torres Dblpcbaxddgf}; Carmen Vaca {Carmen Vaca Dblpbhxejgb}
+Modeling Happiness Using One-Class Autoencoder | Byung-Chull Bae {Byung-Chull Bae Dblpfixcfgj}; Yun-Gyung Cheong {Yun-Gyung Cheong Dblphdxfgha}; Youngrok Song {Youngrok Song Dblpchxbbgg}
+IoH-RCNN: Pursue the Ingredients of Happiness using Recurrent Convolutional Neural Networks | Bashar Talafha {Bashar Talafha Dblpbhaxhgjb}; Mahmoud Al-Ayyoub {Mahmoud Al-Ayyoub Dblpbaxhjjc}
+Affective Content Classification using Convolutional Neural Networks | Daniel Claeser {Daniel Claeser Dblpcbcxaaif}
+@session Organizers |
+@talk Organizing committee | Niyati Chhaya {Niyati Chhaya Dblpidxjjcd} [organizer]; Kokil Jaidka {Kokil Jaidka Dblpgcxicbc} [organizer]; Atanu R. Sinha {Atanu R. Sinha Dblpbcaxcahg} [organizer]; Lyle H. Ungar {Lyle H. Ungar Dblpuxlylehungar} [organizer]

@@ -1,0 +1,48 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-stoytchev-dblpcgxdief, dblp: "26/3845"}
+  - {id: name:andrew-g-barto-dblpaxandrewgbarto, dblp: "a/AndrewGBarto"}
+  - {id: name:angel-p-del-pobil-dblppxapdpobil, dblp: "p/APDPobil"}
+  - {id: name:antons-rebguns-dblpbfxbajca, dblp: "15/10920"}
+  - {id: name:arjan-gijsberts-dblpcixhjjb, dblp: "28/7991"}
+  - {id: name:avneesh-singh-saluja-dblpahxbajca, dblp: "07/10920"}
+  - {id: name:beata-j-grzyb-dblpdgxfjci, dblp: "36/5928"}
+  - {id: name:ben-goertzel-dblpjhxfhid, dblp: "97/5783"}
+  - {id: name:branislav-kveton-dblpjcxffcg, dblp: "92/5526"}
+  - {id: name:christian-lebiere-dblpfhxceb, dblp: "57/241"}
+  - {id: name:daniel-ford-dblpfexbaabe, dblp: "54/10014"}
+  - {id: name:dirk-ruiken-dblpijxbahca, dblp: "89/10720"}
+  - {id: name:doina-precup-dblppxdoinaprecup, dblp: "p/DoinaPrecup"}
+  - {id: name:eric-eaton-dblpccxcddg, dblp: "22/2336"}
+  - {id: name:farnaz-abtahi-dblpbaxbajca, dblp: "10/10920"}
+  - {id: name:frank-mokaya-dblpfjxjggb, dblp: "59/9661"}
+  - {id: name:giorgio-metta-dblpddxfdec, dblp: "33/5342"}
+  - {id: name:grant-sherrick-dblpbfxbahcc, dblp: "15/10722"}
+  - {id: name:ian-r-fasel-dblpbjxcegd, dblp: "19/2463"}
+  - {id: name:joschka-boedecker-dblpiexfefh, dblp: "84/5457"}
+  - {id: name:joseph-modayil-dblpagxgjfb, dblp: "06/6951"}
+  - {id: name:jurgen-schmidhuber-dblpsxjurgenschmidhuber, dblp: "s/JurgenSchmidhuber"}
+  - {id: name:linda-b-smith-dblpicxgdbc, dblp: "82/6312"}
+  - {id: name:lisa-torrey-dblpejxehjc, dblp: "49/4792"}
+  - {id: name:mariano-phielipp-dblpcdxefbi, dblp: "23/4518"}
+  - {id: name:mark-ring-dblphdxbefa, dblp: "73/1450"}
+  - {id: name:minoru-asada-dblpabxbdja, dblp: "01/1390"}
+  - {id: name:randall-c-o-reilly-dblpegxgdfa, dblp: "46/6350"}
+  - {id: name:roderic-a-grupen-dblpgxrodericagrupen, dblp: "g/RodericAGrupen"}
+  - {id: name:satinder-singh-dblpajxdafi, dblp: "09/3058"}
+  - {id: name:scott-niekum-dblpgcxidjj, dblp: "62/8399"}
+  - {id: name:seth-a-herd-dblpecxicgh, dblp: "42/8267"}
+  - {id: name:shiraj-sen-dblpefxfedb, dblp: "45/5431"}
+  - {id: name:terran-lane-dblpabxgfca, dblp: "01/6520"}
+  - {id: name:yoonsuck-choe-dblpibxeddb, dblp: "81/4331"}
+  - {id: name:yury-vinokurov-dblpcexbajca, dblp: "24/10920"}

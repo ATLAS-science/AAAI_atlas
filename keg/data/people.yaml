@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adam-m-smith-dblpiixcafc, dblp: "88/2052"}
+  - {id: name:adam-summerville-dblpbhhxijcg, dblp: "177/8926"}
+  - {id: name:alexander-braylan-dblpbhdxfafa, dblp: "173/5050"}
+  - {id: name:andy-nealen-dblpdcxgfhb, dblp: "32/6571"}
+  - {id: name:batu-aytemiz-dblpccjxdfhg, dblp: "229/3576"}
+  - {id: name:cameron-browne-dblpfexdejc, dblp: "54/3492"}
+  - {id: name:christopher-w-geib-dblpiixeacb, dblp: "88/4021"}
+  - {id: name:daniel-gopstein-dblpbhbxgibe, dblp: "171/6814"}
+  - {id: name:david-c-noelle-dblpijxgaie, dblp: "89/6084"}
+  - {id: name:dennis-j-n-j-soemers-dblpbjfxfhhe, dblp: "195/5774"}
+  - {id: name:eric-piette-dblpbefxchdj, dblp: "145/2739"}
+  - {id: name:giancarlo-succi-dblpbhxfgdb, dblp: "17/5631"}
+  - {id: name:hamna-aslam-dblpbjixbgeg, dblp: "198/1646"}
+  - {id: name:henry-bendekgey-dblpcdaxiajf, dblp: "230/8095"}
+  - {id: name:jacob-rafati-dblpbhfxjgbh, dblp: "175/9617"}
+  - {id: name:joseph-alexander-brown-dblpjfxbaefh, dblp: "95/10457"}
+  - {id: name:joseph-c-osborn-dblpbdixegfd, dblp: "138/4653"}
+  - {id: name:julian-togelius-dblpehxhgh, dblp: "47/767"}
+  - {id: name:kyle-xiao-dblpccexcabe, dblp: "224/2014"}
+  - {id: name:mark-o-riedl-dblprxmarkoriedl, dblp: "r/MarkORiedl"}
+  - {id: name:matthew-guzdial-dblpbhgxfeaa, dblp: "176/5400"}
+  - {id: name:munir-makhmutov-dblpbjaxhdff, dblp: "190/7355"}
+  - {id: name:nathan-r-sturtevant-dblpbixjjb, dblp: "18/991"}
+  - {id: name:pavan-kantharaju-dblpcabxfdie, dblp: "201/5384"}
+  - {id: name:risto-miikkulainen-dblpmxristomiikkulainen, dblp: "m/RistoMiikkulainen"}
+  - {id: name:sam-snodgrass-dblpbfbxcgaa, dblp: "151/2600"}
+  - {id: name:santiago-ontanon-dblpoxsantiagoontanon, dblp: "o/SantiagoOntanon"}
+  - {id: name:tiago-machado-dblpbeixafbb, dblp: "148/0511"}
+  - {id: name:zeping-zhan-dblpccdxchab, dblp: "223/2701"}
+  - {id: name:zhiyu-lin-dblpbidxgfgh, dblp: "183/6567"}
+  - {id: name:zuozhi-yang-dblpbhixigag, dblp: "178/8606"}

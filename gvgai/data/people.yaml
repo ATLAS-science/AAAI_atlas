@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-braylan-dblpbhdxfafa, dblp: "173/5050"}
+  - {id: name:bei-peng-dblpibxbcabyb, dblp: "81/1201-1"}
+  - {id: name:bernardo-avila-pires-dblpbcexijhb, dblp: "124/8971"}
+  - {id: name:csaba-szepesvari-dblpgcxfgh, dblp: "62/567"}
+  - {id: name:daniel-j-mankowitz-dblpbgexgcch, dblp: "164/6227"}
+  - {id: name:dejan-markovikj-dblpbijxhhgb, dblp: "189/7761"}
+  - {id: name:elliot-meyerson-dblpbejxcgjj, dblp: "149/2699"}
+  - {id: name:erik-talvitie-dblpeexeghh, dblp: "44/4677"}
+  - {id: name:gabriel-victor-de-la-cruz-dblpbgaxedaj, dblp: "160/4309"}
+  - {id: name:hector-geffner-dblpgxhectorgeffner, dblp: "g/HectorGeffner"}
+  - {id: name:joel-veness-dblpddxhebb, dblp: "33/7411"}
+  - {id: name:leandro-soriano-marcolino-dblpdfxbbcg, dblp: "35/1126"}
+  - {id: name:marc-g-bellemare-dblpdixefcf, dblp: "38/4525"}
+  - {id: name:mark-hollenbeck-dblpghxbbcbh, dblp: "67/11217"}
+  - {id: name:marlos-c-machado-dblpcbxbajej, dblp: "21/10949"}
+  - {id: name:matthew-edmund-taylor-dblpegxecih, dblp: "46/4287"}
+  - {id: name:matthew-j-hausknecht-dblpcgxheii, dblp: "26/7488"}
+  - {id: name:michael-h-bowling-dblphbxfbgb, dblp: "71/5161"}
+  - {id: name:milind-tambe-dblpghxcggh, dblp: "67/2667"}
+  - {id: name:miquel-ramirez-dblpdgxgade, dblp: "36/6034"}
+  - {id: name:miroslav-bogdanovic-dblpbijxhhgd, dblp: "189/7763"}
+  - {id: name:misha-denil-dblpeixiajc, dblp: "48/8092"}
+  - {id: name:nando-de-freitas-dblpecxgdb, dblp: "42/631"}
+  - {id: name:nir-lipovetzky-dblpfhxhfga, dblp: "57/7560"}
+  - {id: name:peter-stone-dblpsxpeterstone, dblp: "s/PeterStone"}
+  - {id: name:risto-miikkulainen-dblpmxristomiikkulainen, dblp: "m/RistoMiikkulainen"}
+  - {id: name:shie-mannor-dblpcaxbggj, dblp: "20/1669"}
+  - {id: name:sriram-srinivasan-dblphexddjjyf, dblp: "74/3399-5"}
+  - {id: name:timothy-a-mann-dblpcbhxddcc, dblp: "217/3322"}
+  - {id: name:vaishnavh-nagarajan-dblpbgbxaahj, dblp: "161/0079"}
+  - {id: name:walter-stephen-lasecki-dblpaexbadaa, dblp: "04/10300"}

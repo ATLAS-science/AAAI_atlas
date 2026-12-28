@@ -1,0 +1,33 @@
+# AI, Ethics, and Society 2015, held with AAAI 2015
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10072 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10076 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10108 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10109 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10119 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10120 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10124 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10131 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10139 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10149 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10155 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10183 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10188 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/9976 (read 2026-12-28)
+# source: http://www.aaai.org/Library/Workshops/ws15-02.php (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Toward Ensuring Ethical Behavior from Autonomous Systems: A Case-Supported Principle-Based Paradigm | Michael Anderson {Michael Anderson Dblpfjxeajfyb}; Susan Leigh Anderson {Susan Leigh Anderson Dblpcaxdfch}
+Motivated Value Selection for Artificial Agents | Stuart Armstrong {Stuart Armstrong Dblphjxjjhc}
+Dealing with Ethical Conflicts in Autonomous Agents and Multi-Agent Systems | Aline Belloni {Aline Belloni Dblpbigxbfij}; Alain Berger {Alain Berger Dblpdexdafb}; Olivier Boissier {Olivier Boissier Dblpeexfdhe}; Grégory Bonnet {Grégory Bonnet Dblpjgxfaaa}; Gauvain Bourgne {Gauvain Bourgne Dblpafxffid}; Pierre-Antoine Chardel {Pierre-Antoine Chardel Dblpbigxbfhj}; Jean-Pierre Cotton {Jean-Pierre Cotton Dblpbjxejfg}; Nicolas Evreux {Nicolas Evreux Dblpbigxbhig}; Jean-Gabriel Ganascia {Jean-Gabriel Ganascia Dblpgxjgganascia}; Philippe Jaillon {Philippe Jaillon Dblpgdxdjdh}; Bruno Mermet {Bruno Mermet Dblpgdxefcg}; Gauthier Picard {Gauthier Picard Dblpddxdgdh}; Bernard Rever {Bernard Rever Dblpbigxbhhb}; Gaële Simon {Gaële Simon Dblphhxgghj}; Thibault de Swarte {Thibault de Swarte Dblpahxfbje}; Catherine Tessier {Catherine Tessier Dblpijxcaed}; François Vexler {François Vexler Dblpihxcha}; Robert Voyer {Robert Voyer Dblpbefxjhgc}; Antoine Zimmermann {Antoine Zimmermann Dblpjbxbeba}
+Economic Possibilities for Our Children: Artificial Intelligence and the Future of Work, Education, and Leisure | Miles Brundage {Miles Brundage Dblpbeixhdcb}
+Teaching AI Ethics Using Science Fiction | Emanuelle Burton {Emanuelle Burton Dblpbiexceeg}; Judy Goldsmith {Judy Goldsmith Dblpgxjudygoldsmith}; Nicholas Mattei {Nicholas Mattei Dblpfexhbbf}
+Human-Robot Systems Facing Ethical Conflicts: A Preliminary Experimental Protocol | Julien Collart {Julien Collart Dblpbigxbgaa}; Thibault Gateau {Thibault Gateau Dblpbdjxdegb}; Eve Fabre {Eve Fabre Dblpbigxbhhf}; Catherine Tessier {Catherine Tessier Dblpijxcaed}
+Towards Verifiably Ethical Robot Behaviour | Louise Abigail Dennis {Louise Abigail Dennis Dblpfixbhfa}; Michael Fisher {Michael Fisher Dblpfxmichaelfisher}; Alan F. T. Winfield {Alan F. T. Winfield Dblpwxalanftwinfield}
+Is It Morally Acceptable for a System to Lie to Persuade Me? | Marco Guerini {Marco Guerini Dblpgixcjbd}; Fabio Pianesi {Fabio Pianesi Dblpejxchec}; Oliviero Stock {Oliviero Stock Dblpsxolivierostock}
+Self-Modeling Agents and Reward Generator Corruption | Bill Hibbard {Bill Hibbard Dblpefxebf}
+On Keeping Secrets: Intelligent Agents and the Ethics of Information Hiding | Aaron Hunter {Aaron Hunter Dblpcixeiadyb}
+When Robots Play Dice: The Flameless Fire - It's Never Been Easier to Burn Books | Jennifer Seitzer {Jennifer Seitzer Dblpegxcac}
+Corrigibility | Nate Soares {Nate Soares Dblpbejxabgh}; Benja Fallenstein {Benja Fallenstein Dblpfexcech}; Stuart Armstrong {Stuart Armstrong Dblphjxjjhc}; Eliezer Yudkowsky {Eliezer Yudkowsky Dblpbjxjijc}
+Concept Learning for Safe Autonomous AI | Kaj Sotala {Kaj Sotala Dblpbeixhcbd}
+Friendly Artificial Intelligence: The Physics Challenge | Max Tegmark {Max Tegmark Dblpcfxgfhi}
+@session Organizers |
+@talk Organizing committee | Toby Walsh {Toby Walsh Dblpigxcfhg} [organizer]

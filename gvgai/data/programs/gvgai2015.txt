@@ -1,0 +1,25 @@
+# General Video Games 2015, held with AAAI 2015
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10089 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10098 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10103 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10127 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10142 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10148 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10156 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10159 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/9564 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/9947 (read 2026-12-28)
+# source: http://www.aaai.org/Library/Workshops/ws15-10.php (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Deep Apprenticeship Learning for Playing Video Games | Miroslav Bogdanovic {Miroslav Bogdanovic Dblpbijxhhgd}; Dejan Markovikj {Dejan Markovikj Dblpbijxhhgb}; Misha Denil {Misha Denil Dblpeixiajc}; Nando de Freitas {Nando de Freitas Dblpecxgdb}
+Frame Skip Is a Powerful Parameter for Learning to Play Atari | Alexander Braylan {Alexander Braylan Dblpbhdxfafa}; Mark Hollenbeck {Mark Hollenbeck Dblpghxbbcbh}; Elliot Meyerson {Elliot Meyerson Dblpbejxcgjj}; Risto Miikkulainen {Risto Miikkulainen Dblpmxristomiikkulainen}
+Generating Real-Time Crowd Advice to Improve Reinforcement Learning Agents | Gabriel Victor de la Cruz {Gabriel Victor de la Cruz Dblpbgaxedaj}; Bei Peng {Bei Peng Dblpibxbcabyb}; Walter Stephen Lasecki {Walter Stephen Lasecki Dblpaexbadaa}; Matthew Edmund Taylor {Matthew Edmund Taylor Dblpegxecih}
+The Impact of Determinism on Learning Atari 2600 Games | Matthew J. Hausknecht {Matthew J. Hausknecht Dblpcgxheii}; Peter Stone {Peter Stone Dblpsxpeterstone}
+Classical Planning Algorithms on the Atari Video Games | Nir Lipovetzky {Nir Lipovetzky Dblpfhxhfga}; Miquel Ramírez {Miquel Ramírez Dblpdgxgade}; Hector Geffner {Hector Geffner Dblpgxhectorgeffner}
+Domain-Independent Optimistic Initialization for Reinforcement Learning | Marlos C. Machado {Marlos C. Machado Dblpcbxbajej}; Sriram Srinivasan {Sriram Srinivasan Dblphexddjjyf}; Michael H. Bowling {Michael H. Bowling Dblphbxfbgb}
+Learning When to Switch between Skills in a High Dimensional Domain | Timothy A. Mann {Timothy A. Mann Dblpcbhxddcc}; Daniel J. Mankowitz {Daniel J. Mankowitz Dblpbgexgcch}; Shie Mannor {Shie Mannor Dblpcaxbggj}
+Every Team Makes Mistakes: An Initial Report on Predicting Failure in Teamwork | Vaishnavh Nagarajan {Vaishnavh Nagarajan Dblpbgbxaahj}; Leandro Soriano Marcolino {Leandro Soriano Marcolino Dblpdfxbbcg}; Milind Tambe {Milind Tambe Dblpghxcggh}
+Pathological Effects of Variance on Classification-Based Policy Iteration | Bernardo Ávila Pires {Bernardo Ávila Pires Dblpbcexijhb}; Csaba Szepesvári {Csaba Szepesvári Dblpgcxfgh}
+Pairwise Relative Offset Features for Atari 2600 Games | Erik Talvitie {Erik Talvitie Dblpeexeghh}; Michael H. Bowling {Michael H. Bowling Dblphbxfbgb}
+@session Organizers |
+@talk Organizing committee | Michael Bowling {Michael H. Bowling Dblphbxfbgb} [organizer]; Marc G. Bellemare {Marc G. Bellemare Dblpdixefcf} [organizer]; Erik Talvitie {Erik Talvitie Dblpeexeghh} [organizer]; Joel Veness {Joel Veness Dblpddxhebb} [organizer]; Marlos C. Machado {Marlos C. Machado Dblpcbxbajej} [organizer]

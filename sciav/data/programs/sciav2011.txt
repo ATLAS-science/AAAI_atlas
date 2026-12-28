@@ -1,0 +1,25 @@
+# SCIAV 2011, held with AAAI 2011
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3867 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3913 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3928 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3937 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3944 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3947 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3948 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3949 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3975 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3993 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2390 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Many Bills: Visualizing the Anatomy of Congressional Legislation | Elif Aktolga {Elif Aktolga Dblpbfxhah}; Irene Ros {Irene Ros Dblpijxhjif}; Yannick Assogba {Yannick Assogba Dblpiaxbbdg}; Joan Morris DiMicco {Joan Morris DiMicco Dblpmxjoanmorrisdimicco}
+User-Adaptive Visualizations: Can Gaze Data Tell Us When a User Needs Them? | Cristina Conati {Cristina Conati Dblpdexfafg}; Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje}; Mona Harati {Mona Harati Dblpchxbajca}; Dereck Toker {Dereck Toker Dblpbdfxbeaj}; Nicholas FitzGerald {Nicholas FitzGerald Dblpifxjgig}; Anna Flagg {Anna Flagg Dblpcfxbajca}
+Visualizing and Understanding Large-Scale Bayesian Networks | Michele Cossalter {Michele Cossalter Dblpcixbagcd}; Ole J. Mengshoel {Ole J. Mengshoel Dblpfixciab}; Ted Selker {Ted Selker Dblpsxtedselker}
+Helping Intelligence Analysts Make Connections | Mahmud Shahriar Hossain {Mahmud Shahriar Hossain Dblphixffhd}; Christopher Andrews {Christopher Andrews Dblpaixbijyb}; Naren Ramakrishnan {Naren Ramakrishnan Dblprxnarenramakrishnan}; Chris North {Chris North Dblpfixefbg}
+Agent Based Intelligent Decluttering Enhancements | Stacy Lovell Pfautz {Stacy Lovell Pfautz Dblpcaxbajca}; Nathan Schurr {Nathan Schurr Dblpbjxghid}; Gabriel Ganberg {Gabriel Ganberg Dblpjhxjjcc}; David Bauer {David Bauer Dblpfaxccch}; Paul Scerri {Paul Scerri Dblpiexchif}
+An Interface for Visualization and Exploration of Spatial Distributions | George Shaw {George Shaw Dblpcexhdgc}; Deb Roy {Deb Roy Dblpbgxbfcj}
+The Economic Complexity Observatory: An Analytical Tool for Understanding the Dynamics of Economic Development | Alexander James Gaspar Simoes {Alexander James Gaspar Simoes Dblpbhxbajca}; César A. Hidalgo {César A. Hidalgo Dblpbdxbajca}
+Mixed-Initiative Interfaces for Slide-Ware Authoring and Presentation | Ryan P. Spicer {Ryan P. Spicer Dblpaaxgfef}; Aisling Kelliher {Aisling Kelliher Dblpcixbie}; Andreea Danielescu {Andreea Danielescu Dblpigxhfba}
+Multi-Fisheye for Interactive Visualization of Large Graphs | Priya Krishnan Sundararajan {Priya Krishnan Sundararajan Dblpccxbajca}; Ole J. Mengshoel {Ole J. Mengshoel Dblpfixciab}; Ted Selker {Ted Selker Dblpsxtedselker}
+Scalable Visualization Resizing Framework | Yingcai Wu {Yingcai Wu Dblpejxghac}; Kwan-Liu Ma {Kwan-Liu Ma Dblpjdxfidi}
+@session Organizers |
+@talk Organizing committee | Ole J. Mengshoel {Ole J. Mengshoel Dblpfixciab} [organizer]; Ted Selker {Ted Selker Dblpsxtedselker} [organizer]; Henry Lieberman {Henry Lieberman Dblpdjxdaac} [organizer]

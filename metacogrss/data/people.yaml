@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexei-v-samsonovich-dblphgxdehj, dblp: "76/3479"}
+  - {id: name:anita-raja-dblpjdxfije, dblp: "93/5894"}
+  - {id: name:bette-j-donahue-dblpbhxjdce, dblp: "17/9324"}
+  - {id: name:bo-morgan-dblpjexbgga, dblp: "94/1660"}
+  - {id: name:brian-scassellati-dblpdcxibi, dblp: "32/818"}
+  - {id: name:catherine-havasi-dblpfaxbfgi, dblp: "50/1568"}
+  - {id: name:catriona-m-kennedy-dblpajxjbhj, dblp: "09/9179"}
+  - {id: name:darsana-josyula-dblpiaxfbb, dblp: "80/511"}
+  - {id: name:donald-perlis-dblppxdperlis, dblp: "p/DPerlis"}
+  - {id: name:dustin-a-smith-dblpajxgigi, dblp: "09/6868"}
+  - {id: name:jason-bernardino-alonso-dblpejxhchc, dblp: "49/7272"}
+  - {id: name:joshua-b-gordon-dblpiixibff, dblp: "88/8155"}
+  - {id: name:justin-w-hart-dblpcjxfhce, dblp: "29/5724"}
+  - {id: name:kenneth-c-arnold-dblpgexhgbe, dblp: "64/7614"}
+  - {id: name:matthew-d-schmill-dblpbexhff, dblp: "14/755"}
+  - {id: name:matthew-mccaslin-dblpdixbbaec, dblp: "38/11042"}
+  - {id: name:michael-l-anderson-dblpadxbgic, dblp: "03/1682"}
+  - {id: name:michael-t-cox-dblpdbxbhfi, dblp: "31/1758"}
+  - {id: name:michelle-snowden-dblpgbxjibf, dblp: "61/9815"}
+  - {id: name:rebecca-j-passonneau-dblpaexgjg, dblp: "04/696"}
+  - {id: name:santiago-arango-munoz-dblpjexbbaec, dblp: "94/11042"}
+  - {id: name:shanjun-cheng-dblphgxidjj, dblp: "76/8399"}
+  - {id: name:susan-l-epstein-dblphjxedfd, dblp: "79/4353"}
+  - {id: name:tim-oates-dblpdexdice, dblp: "34/3824"}
+  - {id: name:tiziana-ligorio-dblpddxdgbd, dblp: "33/3613"}
+  - {id: name:victor-r-lesser-dblplxvrlesser, dblp: "l/VRLesser"}

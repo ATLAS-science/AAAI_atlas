@@ -1,0 +1,56 @@
+# The workshops, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+imi91	IMI	AAAI Workshop on Intelligent Multimedia Interfaces	programs that explain things with text, pictures and voice together
+agentmod	Agent Modeling	AAAI Workshop on Agent Modeling	programs that guess what another program or person knows and wants
+constragents	Constraints & Agents	AAAI Workshop on Constraints and Agents	many small programs that together solve a puzzle with rules, for example a timetable
+deepblue	Deep Blue vs Kasparov	AAAI Workshop Deep Blue Versus Kasparov: The Significance for Artificial Intelligence	what the victory of a chess computer over the world champion means for artificial intelligence
+metacogrss	Metacognition	AAAI Workshop on Metacognition for Robust Social Systems	programs that watch and correct their own thinking
+eim	EIM	AAAI Robot Workshop on Enabling Intelligence through Middleware	the common software that joins the parts of a robot
+visrep	Visual Representations	AAAI Workshop on Visual Representations and Reasoning	thinking with pictures and diagrams
+aap	AAP	AAAI Workshop on Automated Action Planning for Autonomous Mobile Robots	robots that plan their own steps
+aarrm	AARRM	AAAI Workshop on Applied Adversarial Reasoning and Risk Modeling	how to guess the next move of an enemy, for example to protect an airport
+acr	ACR	AAAI Workshop on Activity Context Representation: Techniques and Languages	a computer that understands what you are busy with
+latcaa	Language-Action Tools	AAAI Workshop on Language-Action Tools for Cognitive Artificial Agents	joining words with movements, so that a robot understands "open the door"
+aisl	AI and Smarter Living	AAAI Workshop on Artificial Intelligence and Smarter Living: The Conquest of Complexity	devices that are easy to use although they are complex inside
+microtext	Analyzing Microtext	AAAI Workshop on Analyzing Microtext	understanding very short texts such as chats and tweets
+eldercare	HRI in Elder Care	AAAI Workshop on Human-Robot Interaction in Elder Care	robots that help old people
+cloudai	AI for Data Centers	AAAI Workshop on AI for Data Center Management and Cloud Computing	programs that share out the work of big computer centres
+lifelongaaai	Lifelong Learning	AAAI Workshop on Lifelong Learning from Sensorimotor Experience	a machine that goes on learning all its life
+sciav	SCIAV	AAAI Workshop on Scalable Integration of Analytics and Visualization	pictures that help to understand very big data
+richrep	Rich Representations	AAAI Workshop on Learning Rich Representations from Low-Level Sensors	from raw numbers of a sensor to notions such as "door" or "table"
+maiha	MAIHA	AAAI Workshop on Modern Artificial Intelligence for Health Analytics	learning from the records of patients
+assistive	Assistive Technologies	AAAI Workshop on Artificial Intelligence Applied to Assistive Technologies and Smart Environments	homes that help people with an illness, for example remind them to switch off the stove
+gvgai	General Video Games	AAAI Workshop on Learning for General Competency in Video Games	one program that learns to play many different games
+poker	Computer Poker	AAAI Workshop on Computer Poker and Imperfect Information Games	games in which a player does not see everything, such as poker
+robottransfer	Robot Skill Transfer	AAAI Workshop on Knowledge, Skill, and Behavior Transfer in Autonomous Robots	a robot that uses an old skill for a new task
+sbd	Scholarly Big Data	AAAI Workshop on Scholarly Big Data: AI Perspectives, Challenges, and Ideas	what millions of scientific papers can tell a computer
+compsustaaai	Computational Sustainability	AAAI Workshop on Computational Sustainability	computing that protects nature, for example fish, forests and water
+ai4transport	AI for Transportation	AAAI Workshop on Artificial Intelligence for Transportation: Advice, Interactivity, and Actor Modeling	advice for travellers and models of road traffic
+etrust	Incentives and Trust	AAAI Workshop on Incentives and Trust in Electronic Communities	whom to believe on the internet
+w3phi	W3PHI	AAAI Workshop on World Wide Web and Population Health Intelligence	watching the health of a whole country with data from the internet
+hiai	HIAI	AAAI Workshop on Expanding the Boundaries of Health Informatics Using AI	help for doctors who choose a treatment
+aiethicsaaai	AI, Ethics, and Society	AAAI Workshop on AI, Ethics, and Society	what is right and wrong for a thinking machine; the AIES conference grew out of it
+symbcog	Symbiotic Cognitive Systems	AAAI Workshop on Symbiotic Cognitive Systems	people and thinking machines that work as one team
+smartgrid	AI for Smart Grids	AAAI Workshop on AI for Smart Grids and Smart Buildings	sharing electricity wisely between houses
+hybridplan	Planning for Hybrid Systems	AAAI Workshop on Planning for Hybrid Systems	plans for things that both jump and flow, such as a valve and the water behind it
+beyondnp	Beyond NP	AAAI Workshop on Beyond NP	puzzles that are even harder than the famous class NP, for example counting all answers
+aics	AICS	AAAI Workshop on Artificial Intelligence for Cyber Security	finding break-ins into computers
+ketext	Knowledge Extraction from Text	AAAI Workshop on Knowledge Extraction from Text	turning sentences into facts that a computer can use
+affcon	AffCon	Workshop on Affective Content Analysis	what a text or a picture makes people feel
+keg	KEG	Workshop on Knowledge Extraction from Games	learning from the code and the pictures of computer games
+safeai	SafeAI	AAAI Workshop on Artificial Intelligence Safety	how to be sure that a thinking machine does no harm
+metadlaaai	MetaDL	AAAI Workshop on Meta-Learning and MetaDL Challenge	learning how to learn from a few examples
+sduaaai	SDU	Workshop on Scientific Document Understanding	programs that read scientific papers, for example find what an abbreviation means
+defactify	De-Factify	Workshop on Multimodal Fact Checking and Hate Speech Detection	finding false news in texts with pictures
+rdai	RDAI	Workshop on Reframing Diversity in AI: Representation, Inclusion and Power	who builds artificial intelligence and who is left out
+contcausal	Continual Causality	AAAI Bridge Program on Continual Causality	machines that go on learning and also ask "why"
+ml4cmh	ML4CMH	Machine Learning for Cognitive and Mental Health Workshop	hearing in speech and text that a person is ill or sad
+iraise	iRAISE (AI4ED)	Workshop on Innovation and Responsibility in AI-Supported Education	programs that teach and mark homework, and how to use them with care
+aimedhealth	AIMedHealth	AAAI Bridge Program on AI for Medicine and Healthcare	artificial intelligence at the doctor's side
+eaim	EAIM	International Workshop on Emerging AI Technologies for Music	programs that write, play and understand music
+neuroaimm	NeuroAI Multimodal	Workshop on Neuro for AI & AI for Neuro: Towards Multi-Modal Natural Intelligence	what the brain can teach machines, and the other way round
+audioaaai	Audio-AAAI	Workshop on Audio-Centric AI: Towards Real-World Multimodal Reasoning and Application Use Cases	machines that listen: speech, music and noises
+mew	MEW	Machine Ethics Workshop: from formal methods to emergent machine ethics	teaching a machine to act rightly
+streamingcl	StreamingCL	Streaming Continual Learning Bridge	learning from data that flows without end
+ai4sc	AI4SC	Bridge on Artificial Intelligence for Scholarly Communication	programs that help scientists to write, check and find papers
+eaai	EAAI	Symposium on Educational Advances in Artificial Intelligence	how to teach artificial intelligence, at school and at the university

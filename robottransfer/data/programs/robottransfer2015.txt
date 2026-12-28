@@ -1,0 +1,19 @@
+# Robot Skill Transfer 2015, held with AAAI 2015
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10074 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10114 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10126 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10138 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10151 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10158 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10196 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2590 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Two Algorithms for the Movements of Robotic Bodyguard Teams | Taranjeet Singh Bhatia {Taranjeet Singh Bhatia Dblpbbgxjead}; Gürkan Solmaz {Gürkan Solmaz Dblpbccxfcdb}; Damla Turgut {Damla Turgut Dblpbfxfhgg}; Ladislau Bölöni {Ladislau Bölöni Dblpbxladislauboloni}
+Termination Approximation: Continuous State Decomposition for Hierarchical Reinforcement Learning | Sean Harris {Sean Harris Dblpbgcxeadd}; Bernhard Hengst {Bernhard Hengst Dblpfixgbdc}; Maurice Pagnucco {Maurice Pagnucco Dblppxmauricepagnucco}
+An Accelerated Approach to Decentralized Reinforcement Learning of the Ball-Dribbling Behavior | David Leonardo Leottau {David Leonardo Leottau Dblpbhfxacce}; Javier Ruiz-del-Solar {Javier Ruiz-del-Solar Dblprxjavierruizdelsolar}
+Context Transfer and Q-Transferable Tasks | Amin Mousavi {Amin Mousavi Dblpfbxcbgg}; Babak Nadjar Araabi {Babak Nadjar Araabi Dblpghxgaah}; Majid Nili Ahmadabadi {Majid Nili Ahmadabadi Dblpjhxbjgj}
+I Spy: An Interactive Game-Based Approach to Multimodal Robot Learning | Natalie Paige Parde {Natalie Paige Parde Dblpbddxefha}; Michalis Papakostas {Michalis Papakostas Dblpbfgxghde}; Konstantinos Tsiakas {Konstantinos Tsiakas Dblpbefxdcee}; Maria Dagioglou {Maria Dagioglou Dblpbgaxgeed}; Vangelis Karkaletsis {Vangelis Karkaletsis Dblphjxfifh}; Rodney D. Nielsen {Rodney D. Nielsen Dblpfixcfcg}
+Comparative Analysis of Abstract Policies to Transfer Learning in Robotics Navigation | Valdinei Freire da Silva {Valdinei Freire da Silva Dblpbixfch}; Anna Helena Reali Costa {Anna Helena Reali Costa Dblprxannahelenarealicosta}
+Modeling Spatial-Temporal Dynamics of Human Movements for Predicting Future Trajectories | Zhan Wang {Zhan Wang Dblpjbxgcgj}; Patric Jensfelt {Patric Jensfelt Dblpgaxeabf}; John Folkesson {John Folkesson Dblpidxfhie}
+@session Organizers |
+@talk Organizing committee | Matteo Leonetti {Matteo Leonetti Dblpcgxifce} [organizer]; Eric Eaton {Eric Eaton Dblpccxcddg} [organizer]; Pooyan Fazli {Pooyan Fazli Dblpdfxdhgd} [organizer]

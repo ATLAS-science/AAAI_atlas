@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:amin-mousavi-dblpfbxcbgg, dblp: "51/2166"}
+  - {id: name:anna-helena-reali-costa-dblprxannahelenarealicosta, dblp: "r/AnnaHelenaRealiCosta"}
+  - {id: name:babak-nadjar-araabi-dblpghxgaah, dblp: "67/6007"}
+  - {id: name:bernhard-hengst-dblpfixgbdc, dblp: "58/6132"}
+  - {id: name:damla-turgut-dblpbfxfhgg, dblp: "15/5766"}
+  - {id: name:david-leonardo-leottau-dblpbhfxacce, dblp: "175/0224"}
+  - {id: name:eric-eaton-dblpccxcddg, dblp: "22/2336"}
+  - {id: name:gurkan-solmaz-dblpbccxfcdb, dblp: "122/5231"}
+  - {id: name:javier-ruiz-del-solar-dblprxjavierruizdelsolar, dblp: "r/JavierRuizdelSolar"}
+  - {id: name:john-folkesson-dblpidxfhie, dblp: "83/5784"}
+  - {id: name:konstantinos-tsiakas-dblpbefxdcee, dblp: "145/3244"}
+  - {id: name:ladislau-boloni-dblpbxladislauboloni, dblp: "b/LadislauBoloni"}
+  - {id: name:majid-nili-ahmadabadi-dblpjhxbjgj, dblp: "97/1969"}
+  - {id: name:maria-dagioglou-dblpbgaxgeed, dblp: "160/6443"}
+  - {id: name:matteo-leonetti-dblpcgxifce, dblp: "26/8524"}
+  - {id: name:maurice-pagnucco-dblppxmauricepagnucco, dblp: "p/MauricePagnucco"}
+  - {id: name:michalis-papakostas-dblpbfgxghde, dblp: "156/6734"}
+  - {id: name:natalie-paige-parde-dblpbddxefha, dblp: "133/4570"}
+  - {id: name:patric-jensfelt-dblpgaxeabf, dblp: "60/4015"}
+  - {id: name:pooyan-fazli-dblpdfxdhgd, dblp: "35/3763"}
+  - {id: name:rodney-d-nielsen-dblpfixcfcg, dblp: "58/2526"}
+  - {id: name:sean-harris-dblpbgcxeadd, dblp: "162/4033"}
+  - {id: name:taranjeet-singh-bhatia-dblpbbgxjead, dblp: "116/9403"}
+  - {id: name:valdinei-freire-da-silva-dblpbixfch, dblp: "18/527"}
+  - {id: name:vangelis-karkaletsis-dblphjxfifh, dblp: "79/5857"}
+  - {id: name:zhan-wang-dblpjbxgcgj, dblp: "91/6269"}

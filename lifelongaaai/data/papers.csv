@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Deep Belief Nets as Function Approximators for Reinforcement Learning,Farnaz Abtahi; Ian R. Fasel,,,lifelongaaai2011.txt
+1,2011,paper,Action-Based Autonomous Grounding,Yoonsuck Choe,,,lifelongaaai2011.txt
+1,2011,paper,The Importance of Selective Knowledge Transfer for Lifelong Learning,Eric Eaton; Terran Lane,,,lifelongaaai2011.txt
+1,2011,paper,Incremental Sensorimotor Learning with Constant Update Complexity,Arjan Gijsberts; Giorgio Metta,,,lifelongaaai2011.txt
+1,2011,paper,"Lifelong Forgetting: A Critical Ingredient of Lifelong Learning, and Its Implementation in the OpenCog Integrative AI Framework",Ben Goertzel,,,lifelongaaai2011.txt
+1,2011,paper,Between Frustration and Elation: Sense of Control Regulates the lntrinsic Motivation for Motor Learning,Beata J. Grzyb; Joschka Boedecker; Minoru Asada; Angel P. del Pobil; Linda B. Smith,,,lifelongaaai2011.txt
+1,2011,paper,Clustering via Dirichlet Process Mixture Models for Portable Skill Discovery,Scott Niekum; Andrew G. Barto,,,lifelongaaai2011.txt
+1,2011,paper,InfoMax Control for Acoustic Exploration of Objects by a Mobile Robot,Antons Rebguns; Daniel Ford; Ian R. Fasel,,,lifelongaaai2011.txt
+1,2011,paper,Recurrent Transition Hierarchies for Continual Learning: A General Overview,Mark Ring,,,lifelongaaai2011.txt
+1,2011,paper,Automatic Identity Inference for Smart TVs,Avneesh Singh Saluja; Frank Mokaya; Mariano Phielipp; Branislav Kveton,,,lifelongaaai2011.txt
+1,2011,paper,Lifelong Credit Assignment with the Success-Story Algorithm,Jürgen Schmidhuber,,,lifelongaaai2011.txt
+1,2011,paper,Hierarchical Skills and Skill-based Representation,Shiraj Sen; Grant Sherrick; Dirk Ruiken; Roderic A. Grupen,,,lifelongaaai2011.txt
+1,2011,paper,Baby Gym For Robots: A New Platform For Testing Developmental Learning Algorithms,Alexander Stoytchev,,,lifelongaaai2011.txt
+1,2011,paper,Lightweight Adaptation in Model-Based Reinforcement Learning,Lisa Torrey,,,lifelongaaai2011.txt
+1,2011,paper,A Metacognitive Classifier Using a Hybrid ACT-R/Leabra Architecture,Yury Vinokurov; Christian Lebiere; Seth A. Herd; Randall C. O'Reilly,,,lifelongaaai2011.txt
+1,2011,session,Organizers,,,,lifelongaaai2011.txt
+1,2011,talk,Organizing committee,Joseph Modayil (organizer); Doina Precup (organizer); Satinder Singh (organizer),Organizers,,lifelongaaai2011.txt

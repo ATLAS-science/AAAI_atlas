@@ -1,0 +1,15 @@
+# AffCon 2021, held with AAAI 2021
+# source: https://ceur-ws.org/Vol-2897 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# front matter or no authors, left out: Editorial for the 4th Workshop on Affective Content Analysis (AffCon) at AAAI 2021
+Towards an artificial intuition: Conversational markers of (anti)social dynamics | Cristian Danescu-Niculescu-Mizil {Cristian Danescu-Niculescu-Mizil Dblpejxdjhg}
+What Text Analysis Cannot Tell Us: The Importance of Observation in Understanding Creative Teams | Page Moreau {Page Moreau Dblphcxcaig}
+AI-assisted Human creativity | Devi Parikh {Devi Parikh Dblpgexcbcb}
+A Two-stage Multi-modal Affect Analysis Framework for Children with Autism Spectrum Disorder | Jicheng Li {Jicheng Li Dblpeixbbce}; Anjana Bhat {Anjana Bhat Dblpcjfxiheg}; Roghayeh Barmaki {Roghayeh Barmaki Dblpbgaxcaed}
+Comparison and Analysis of Deep Audio Embeddings for Music Emotion Recognition | Eunjeong Stella Koh {Eunjeong Stella Koh Dblpcchxcegb}; Shlomo Dubnov {Shlomo Dubnov Dblpijxeadc}
+ABL-MICRO: Opportunities for Affective AI Built Using a Multimodal Microaggression Dataset | Gloria J. Washington {Gloria J. Washington Dblpbggxebgf}; Gishawn Mance {Gishawn Mance Dblpcjgxdgba}; Saurav K. Aryal {Saurav K. Aryal Dblpchhxicfj}; Mikel Kengni {Mikel Kengni Dblpcjgxdgdb}
+Empirical Assessment and Characterization of Homophily in Classes of Hate Speeches | Seema Nagar {Seema Nagar Dblpicxccbj}; Sameer Gupta {Sameer Gupta Dblpbhxeibj}; C. S. Bahushruth {C. S. Bahushruth Dblpcjgxdgag}; Ferdous A. Barbhuiya {Ferdous A. Barbhuiya Dblphixided}; Kuntal Dey {Kuntal Dey Dblpicxbdbf}
+Towards A Six-Level Framework of Emotional Intelligence for Customer Service Chatbots | Qicheng Ding {Qicheng Ding Dblpbfixgibe}; Vicente Iván Sánchez Carmona {Vicente Iván Sánchez Carmona Dblpccaxdcad}; Mingming Liu {Mingming Liu Dblpbixfjhhyh}; Fangzhen Peng {Fangzhen Peng Dblpcjgxdgef}; Yu Zhang {Yu Zhang Dblpfaxghbybce}; Changjian Hu {Changjian Hu Dblpigxbgej}
+Music Speaks in Emotions | Hortense Fong {Hortense Fong Dblpcghxgdji}; Vineet Kumar {Vineet Kumar Dblpiixfbagyg}
+@session Organizers |
+@talk Organizing committee | Niyati Chhaya {Niyati Chhaya Dblpidxjjcd} [organizer]; Kokil Jaidka {Kokil Jaidka Dblpgcxicbc} [organizer]; Jennifer Healey {Jennifer Healey Dblpcdxgdjc} [organizer]; Lyle H. Ungar {Lyle H. Ungar Dblpuxlylehungar} [organizer]; Atanu Sinha {Atanu Sinha Dblpcffxfjea} [organizer]

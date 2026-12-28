@@ -1,0 +1,35 @@
+# Lifelong Learning 2011, held with AAAI 2011
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3798 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3800 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3864 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3866 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3895 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3898 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3900 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3903 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3934 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3935 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3936 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3941 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3960 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3966 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/4002 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2390 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Deep Belief Nets as Function Approximators for Reinforcement Learning | Farnaz Abtahi {Farnaz Abtahi Dblpbaxbajca}; Ian R. Fasel {Ian R. Fasel Dblpbjxcegd}
+Action-Based Autonomous Grounding | Yoonsuck Choe {Yoonsuck Choe Dblpibxeddb}
+The Importance of Selective Knowledge Transfer for Lifelong Learning | Eric Eaton {Eric Eaton Dblpccxcddg}; Terran Lane {Terran Lane Dblpabxgfca}
+Incremental Sensorimotor Learning with Constant Update Complexity | Arjan Gijsberts {Arjan Gijsberts Dblpcixhjjb}; Giorgio Metta {Giorgio Metta Dblpddxfdec}
+Lifelong Forgetting: A Critical Ingredient of Lifelong Learning, and Its Implementation in the OpenCog Integrative AI Framework | Ben Goertzel {Ben Goertzel Dblpjhxfhid}
+Between Frustration and Elation: Sense of Control Regulates the lntrinsic Motivation for Motor Learning | Beata J. Grzyb {Beata J. Grzyb Dblpdgxfjci}; Joschka Boedecker {Joschka Boedecker Dblpiexfefh}; Minoru Asada {Minoru Asada Dblpabxbdja}; Angel P. del Pobil {Angel P. del Pobil Dblppxapdpobil}; Linda B. Smith {Linda B. Smith Dblpicxgdbc}
+Clustering via Dirichlet Process Mixture Models for Portable Skill Discovery | Scott Niekum {Scott Niekum Dblpgcxidjj}; Andrew G. Barto {Andrew G. Barto Dblpaxandrewgbarto}
+InfoMax Control for Acoustic Exploration of Objects by a Mobile Robot | Antons Rebguns {Antons Rebguns Dblpbfxbajca}; Daniel Ford {Daniel Ford Dblpfexbaabe}; Ian R. Fasel {Ian R. Fasel Dblpbjxcegd}
+Recurrent Transition Hierarchies for Continual Learning: A General Overview | Mark Ring {Mark Ring Dblphdxbefa}
+Automatic Identity Inference for Smart TVs | Avneesh Singh Saluja {Avneesh Singh Saluja Dblpahxbajca}; Frank Mokaya {Frank Mokaya Dblpfjxjggb}; Mariano Phielipp {Mariano Phielipp Dblpcdxefbi}; Branislav Kveton {Branislav Kveton Dblpjcxffcg}
+Lifelong Credit Assignment with the Success-Story Algorithm | Jürgen Schmidhuber {Jürgen Schmidhuber Dblpsxjurgenschmidhuber}
+Hierarchical Skills and Skill-based Representation | Shiraj Sen {Shiraj Sen Dblpefxfedb}; Grant Sherrick {Grant Sherrick Dblpbfxbahcc}; Dirk Ruiken {Dirk Ruiken Dblpijxbahca}; Roderic A. Grupen {Roderic A. Grupen Dblpgxrodericagrupen}
+Baby Gym For Robots: A New Platform For Testing Developmental Learning Algorithms | Alexander Stoytchev {Alexander Stoytchev Dblpcgxdief}
+Lightweight Adaptation in Model-Based Reinforcement Learning | Lisa Torrey {Lisa Torrey Dblpejxehjc}
+A Metacognitive Classifier Using a Hybrid ACT-R/Leabra Architecture | Yury Vinokurov {Yury Vinokurov Dblpcexbajca}; Christian Lebiere {Christian Lebiere Dblpfhxceb}; Seth A. Herd {Seth A. Herd Dblpecxicgh}; Randall C. O'Reilly {Randall C. O'Reilly Dblpegxgdfa}
+@session Organizers |
+@talk Organizing committee | Joseph Modayil {Joseph Modayil Dblpagxgjfb} [organizer]; Doina Precup {Doina Precup Dblppxdoinaprecup} [organizer]; Satinder Singh {Satinder Singh Dblpajxdafi} [organizer]

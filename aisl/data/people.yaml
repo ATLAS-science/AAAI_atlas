@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alex-rogers-dblpdhxeiej, dblp: "37/4849"}
+  - {id: name:anika-schumann-dblpeaxdaih, dblp: "40/3087"}
+  - {id: name:benjamin-johnston-dblpihxbdhd, dblp: "87/1373"}
+  - {id: name:bruce-cahan-dblpjdxbajbj, dblp: "93/10919"}
+  - {id: name:chao-chen-dblpggxdabjyca, dblp: "66/3019-20"}
+  - {id: name:ciaran-o-reilly-dblpbcxcjji, dblp: "12/2998"}
+  - {id: name:daniel-bryce-dblpbexdadh, dblp: "14/3037"}
+  - {id: name:diane-j-cook-dblpcxdianejcook, dblp: "c/DianeJCook"}
+  - {id: name:enrico-h-gerding-dblpgxenricogerding, dblp: "g/EnricoGerding"}
+  - {id: name:harry-thomas-rose-dblpfgxbajbj, dblp: "56/10919"}
+  - {id: name:henry-a-kautz-dblpkxhenryakautz, dblp: "k/HenryAKautz"}
+  - {id: name:jer-hayes-dblpbdxfja, dblp: "13/590"}
+  - {id: name:jiaying-shen-dblpacxfieg, dblp: "02/5846"}
+  - {id: name:mary-anne-williams-dblpiexgbid, dblp: "84/6183"}
+  - {id: name:michael-freed-dblpjfxfcaj, dblp: "95/5209"}
+  - {id: name:olivier-verscheure-dblpidxdbbj, dblp: "83/3119"}
+  - {id: name:pascal-pompey-dblphixbajbj, dblp: "78/10919"}
+  - {id: name:richard-levinson-dblpacxgfhh, dblp: "02/6577"}
+  - {id: name:robert-anthony-edgell-dblpffxbajbj, dblp: "55/10919"}
+  - {id: name:roland-vogl-dblpbgxiiif, dblp: "16/8885"}
+  - {id: name:vikramaditya-r-jakkula-dblpfaxdfjd, dblp: "50/3593"}
+  - {id: name:yi-chu-dblpigxgfhd, dblp: "86/6573"}
+  - {id: name:young-chol-song-dblpjfxihdc, dblp: "95/8732"}

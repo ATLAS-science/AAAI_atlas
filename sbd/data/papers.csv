@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,"Looking Beyond Text: Extracting Figures, Tables and Captions from Computer Science Papers",Christopher Andreas Clark; Santosh Kumar Divvala,,,sbd2015.txt
+1,2015,paper,What Women Want: Analyzing Research Publications to Understand Gender Preferences in Computer Science,Rada Mihalcea; Charles Welch,,,sbd2015.txt
+1,2015,paper,Leveraging Multiple Networks for Author Personalization,Rohit Parimi; Doina Caragea,,,sbd2015.txt
+1,2015,paper,Identifying Meaningful Citations,Marco Valenzuela; Vu Ha; Oren Etzioni,,,sbd2015.txt
+1,2015,paper,Cyc and the Big C: Reading that Produces and Uses Hypotheses about Complex Molecular Biology Mechanisms,Michael Witbrock; Karen Pittman; Jessica Moszkowicz; Andrew Beck; Dave Schneider; Douglas B. Lenat,,,sbd2015.txt
+1,2015,session,Organizers,,,,sbd2015.txt
+1,2015,talk,Organizing committee,Cornelia Caragea (organizer); C. Lee Giles (organizer); Narayan L. Bhamidipati (organizer); Doina Caragea (organizer); Sujatha Das Gollapalli (organizer); Saurabh Kataria (organizer); Huan Liu (organizer); Feng Xia (organizer),Organizers,,sbd2015.txt
+2,2016,paper,Automatic Summary Generation for Scientific Data Charts,Rabah A. Al-Zaidy; Sagnik Ray Choudhury; C. Lee Giles,,,sbd2016.txt
+2,2016,paper,Enabling Public Access to Non-Open Access Biomedical Literature via Idea-Expression Dichotomy and Fact Extraction,Xiaocheng Huang; Pauline C. Ng,,,sbd2016.txt
+2,2016,paper,Automatic Construction of Evaluation Sets and Evaluation of Document Similarity Models in Large Scholarly Retrieval Systems,Kriste Krstovski; David A. Smith; Michael J. Kurtz,,,sbd2016.txt
+2,2016,paper,Encoding Lineage in Scholarly Articles,Sheikh Motahar Naim; Md. Abdul Kader; Arnold P. Boedihardjo; Mahmud Shahriar Hossain,,,sbd2016.txt
+2,2016,paper,A Feasibility Study of an Approach to Extend Research Footprints,Francisco Osuna; Bhanukiran Gurijala; Patricia Esparza; Monika Akbar; Ann Q. Gates,,,sbd2016.txt
+2,2016,paper,Automatically Augmenting Titles of Research Papers for Better Discovery,Madhavan Pallan; Biplav Srivastava,,,sbd2016.txt
+2,2016,paper,Analyzing NIH Funding Patterns over Time with Statistical Text Analysis,Jihyun Park; Margaret Blume-Kohout; Ralf Krestel; Eric T. Nalisnick; Padhraic Smyth,,,sbd2016.txt
+2,2016,paper,From a Scholarly Big Dataset to a Test Collection for Bibliographic Citation Recommendation,Dwaipayan Roy; Kunal Ray; Mandar Mitra,,,sbd2016.txt
+2,2016,paper,Modeling Topic-Level Academic Influence in Scientific Literatures,Jiaming Shen; Zhenyu Song; Shitao Li; Zhaowei Tan; Yuning Mao; Luoyi Fu; Li Song; Xinbing Wang,,,sbd2016.txt
+2,2016,session,Organizers,,,,sbd2016.txt
+2,2016,talk,Organizing committee,Cornelia Caragea (organizer); C. Lee Giles (organizer); Alex D. Wade (organizer); Irwin King (organizer); Madian Khabsa (organizer),Organizers,,sbd2016.txt

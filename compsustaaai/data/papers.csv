@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,Recognition of In-Field Frog Chorusing Using Bayesian Nonparametric Microphone Array Processing,Yoshiaki Bando; Takuma Otsuka; Ikkyu Aihara; Hiromitsu Awano; Katsutoshi Itoyama; Kazuyoshi Yoshii; Hiroshi Gitchang Okuno,,,compsustaaai2015.txt
+1,2015,paper,Modeling Ecological Integrity with Bayesian Belief Networks,Juan M. Barrios; Raúl Sierra-Alcocer; Constantino González-Salazar; Franz E. Mora; Mariana Munguía; Octavio M. Pérez-Maqueo; Isabel Trejo,,,compsustaaai2015.txt
+1,2015,paper,Formulating LUTI Calibration as an Optimisation Problem: Estimation of Tranus Shadow Price and Substitution Parameters,Thomas Capelle; Peter F. Sturm; Arthur Vidard; Brian J. Morton,,,compsustaaai2015.txt
+1,2015,paper,Estimating Reduced Consumption for Dynamic Demand Response,Charalampos Chelmis; Saima Aman; Muhammad Rizwan Saeed; Marc Frîncu; Viktor K. Prasanna,,,compsustaaai2015.txt
+1,2015,paper,Toward Social Media Opinion Mining for Sustainability Research,Rundong Du; Zhongming Lu; Arka Pandit; Da Kuang; John Crittenden; Haesun Park,,,compsustaaai2015.txt
+1,2015,paper,An Additive Autoregressive Hidden Markov Model for Energy Disaggregation,Kirstin Early; J. Zico Kolter,,,compsustaaai2015.txt
+1,2015,paper,Interactive Multi-Consumer Power Cooperatives with Learning and Axiomatic Cost and Risk Disaggregation,Abbas Ehsanfar; Babak Heydari,,,compsustaaai2015.txt
+1,2015,paper,Privacy-Utility Trade-Off for Time-Series with Application to Smart-Meter Data,Murat A. Erdogdu; Nadia Fawaz; Andrea Montanari,,,compsustaaai2015.txt
+1,2015,paper,Game Theoretic Considerations for Optimizing Efficiency of Taxi Systems,Jiarui Gan; Bo An,,,compsustaaai2015.txt
+1,2015,paper,Solving Large Sustainable Supply Chain Networks Using Variational Inequalities,Ian Gemp; Sridhar Mahadevan; Bo Liu,,,compsustaaai2015.txt
+1,2015,paper,Sustainable Building Design: A Challenge at the Intersection of Machine Learning and Design Optimization,Siamak Safarzadegan Gilan; Bistra Dilkina,,,compsustaaai2015.txt
+1,2015,paper,Biologically Inspired Design: A New Paradigm for AI Research on Computational Sustainability?,Ashok K. Goel,,,compsustaaai2015.txt
+1,2015,paper,On Heterogeneous Machine Learning Ensembles for Wind Power Prediction,Justin Heinermann; Oliver Kramer,,,compsustaaai2015.txt
+1,2015,paper,A Solution Alternative to Achieve Parcel Connectivity in the Dynamic Reserve Design Problem,Nahid Jafari; Clinton T. Moore; Jeffrey Hepinstall-Cymerman,,,compsustaaai2015.txt
+1,2015,paper,Coarse Models for Bird Migrations Using Clustering and Non-Stationary Markov Chains,Nitin Jain; Bistra Dilkina,,,compsustaaai2015.txt
+1,2015,paper,Flexibility Meets Variability: A Multiagent Constraint Based Approach for Incorporating Renewables into the Power Grid,Xiaoyue Jiang; Ramgopal Mettu; K. Brent Venable; Geoffrey G. Parker,,,compsustaaai2015.txt
+1,2015,paper,Effectiveness of Probability Perception Modeling and Defender Strategy Generation Algorithms in Repeated Stackelberg Games: An Initial Report,Debarun Kar; Fei Fang; Francesco Maria Delle Fave; Nicole D. Sintov; Milind Tambe; Arlette van Wissen,,,compsustaaai2015.txt
+1,2015,paper,NOTES2: Networks-of-Traces for Epidemic Spread Simulations,Sicong Liu; Yash Garg; K. Selçuk Candan; Maria Luisa Sapino; Gerardo Chowell-Puente,,,compsustaaai2015.txt
+1,2015,paper,A Noise Scaled Semi Parametric Gaussian Process Model for Real Time Water Network Leak Detection in the Presence of Heteroscedasticity,Obaid Malik; Siddhartha Ghosh; Alex Rogers,,,compsustaaai2015.txt
+1,2015,paper,Agents Vote for the Environment: Designing Energy-Efficient Architecture,Leandro Soriano Marcolino; David Jason Gerber; Boian Kolev; Samori Price; Evangelos Pantazis; Ye Tian; Milind Tambe,,,compsustaaai2015.txt
+1,2015,paper,Discovering Hotspots and Coldspots of Species Richness in eBird Data,Travis Moore; Weng-Keen Wong,,,compsustaaai2015.txt
+1,2015,paper,A Benchmarking Tool for the International Climate Negotiations,Emmanuel Prados; Patrick Criqui; Constantin Ilasca,,,compsustaaai2015.txt
+1,2015,paper,Automatic Land Use and Land Cover Classification Using RapidEye Imagery in Mexico,Raúl Sierra-Alcocer; Enrique-Daniel Zenteno-Jimenez; Juan M. Barrios,,,compsustaaai2015.txt
+1,2015,paper,Predicting Bike Usage for New York City's Bike Sharing System,Divya Singhvi; Somya Singhvi; Peter I. Frazier; Shane G. Henderson; Eoin O'Mahony; David B. Shmoys; Dawn B. Woodard,,,compsustaaai2015.txt
+1,2015,paper,Forecasting Uncertainty in Electricity Demand,Tri Kurniawan Wijaya; Mathieu Sinn; Bei Chen,,,compsustaaai2015.txt
+1,2015,paper,Uncovering Hidden Structure through Parallel Problem Decomposition for the Set Basis Problem,Yexiang Xue; Stefano Ermon; Carla P. Gomes; Bart Selman,,,compsustaaai2015.txt
+1,2015,session,Organizers,,,,compsustaaai2015.txt
+1,2015,talk,Organizing committee,Bistra Dilkina (organizer); Stefano Ermon (organizer); Rebecca A. Hutchinson (organizer); Daniel Sheldon (organizer),Organizers,,compsustaaai2015.txt

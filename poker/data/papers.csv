@@ -1,0 +1,26 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,session,Organizers,,,,poker2013.txt
+1,2013,talk,Organizing committee,Christopher Archibald (organizer); Michael Johanson (organizer),Organizers,,poker2013.txt
+2,2014,session,Organizers,,,,poker2014.txt
+2,2014,talk,Organizing committee,Sam Ganzfried (organizer); Eric Jackson (organizer),Organizers,,poker2014.txt
+3,2015,paper,Decision-Theoretic Clustering of Strategies,Nolan Bard; Deon Nicholas; Csaba Szepesvári; Michael Bowling,,,poker2015.txt
+3,2015,paper,"Hierarchical Abstraction, Distributed Equilibrium Computation, and Post-Processing, with Application to a Champion No-Limit Texas Hold'em Agent",Noam Brown; Sam Ganzfried; Tuomas Sandholm,,,poker2015.txt
+3,2015,paper,Endgame Solving in Large Imperfect-Information Games,Sam Ganzfried; Tuomas Sandholm,,,poker2015.txt
+3,2015,paper,Contract Bridge Bidding by Learning,Chun-Yen Ho; Hsuan-Tien Lin,,,poker2015.txt
+3,2015,paper,Solving Hanabi: Estimating Hands by Opponent's Actions in Cooperative Game with Incomplete Information,Hirotaka Osawa,,,poker2015.txt
+3,2015,paper,Using Linear Programming and Divide and Conquer to Solve Large Games of Imperfect Information,Jon Parker,,,poker2015.txt
+3,2015,paper,Automatic Public State Space Abstraction in Imperfect Information Games,Martin Schmid; Matej Moravcik; Milan Hladík; Stephen J. Gaukrodger,,,poker2015.txt
+3,2015,paper,A Unified View of Large-Scale Zero-Sum Equilibrium Computation,Kevin Waugh; James Andrew Bagnell,,,poker2015.txt
+3,2015,paper,Solving Games with Functional Regret Estimation,Kevin Waugh; Dustin Morrill; James Andrew Bagnell; Michael Bowling,,,poker2015.txt
+3,2015,session,Organizers,,,,poker2015.txt
+3,2015,talk,Organizing committee,Sam Ganzfried (organizer),Organizers,,poker2015.txt
+4,2016,paper,Compact CFR,Eric Griffin Jackson,,,poker2016.txt
+4,2016,paper,Protecting Wildlife under Imperfect Observation,Thanh Hong Nguyen; Arunesh Sinha; Shahrzad Gholami; Andrew J. Plumptre; Lucas Joppa; Milind Tambe; Margaret Driciru; Fred Wanyama; Aggrey Rwetsiba; Rob Critchlow; Colin M. Beale,,,poker2016.txt
+4,2016,paper,The Scalability of the HyperPlay Technique for Imperfect-Information Games,Michael John Schofield; Michael Thielscher,,,poker2016.txt
+4,2016,paper,Evaluating the Performance of Presumed Payoff Perfect Information Monte Carlo Sampling Against Optimal Strategies,Florian Wisser,,,poker2016.txt
+4,2016,session,Organizers,,,,poker2016.txt
+4,2016,talk,Organizing committee,Viliam Lisý (organizer); Michael Thielscher (organizer); Thanh Nguyen (organizer),Organizers,,poker2016.txt
+5,2017,session,Organizers,,,,poker2017.txt
+5,2017,talk,Organizing committee,Viliam Lisý (organizer); Michael Thielscher (organizer); Thanh Hong Nguyen (organizer),Organizers,,poker2017.txt
+6,2018,session,Organizers,,,,poker2018.txt
+6,2018,talk,Organizing committee,Noam Brown (organizer); Marc Lanctot (organizer); Haifeng Xu (organizer),Organizers,,poker2018.txt

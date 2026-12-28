@@ -1,0 +1,337 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Leveraging Mixed Reality Infrastructure for Robotics and Applied AI Instruction,Jacky Baltes; John Anderson,,,eaai2010.txt
+1,2010,paper,Teaching Introductory Artificial Intelligence with Pac-Man,John DeNero; Dan Klein,,,eaai2010.txt
+1,2010,paper,An Action Research Report from a Multi-Year Approach to Teaching Artificial Intelligence at the K-6 Level,Clinton Heinze; Janet Haase; Helen Higgins,,,eaai2010.txt
+1,2010,paper,A Course-Long Information Retrieval Project,David Kauchak,,,eaai2010.txt
+1,2010,paper,Designing the Finch: Creating a Robot Aligned to Computer Science Concepts,Tom Lauwers; Illah R. Nourbakhsh,,,eaai2010.txt
+1,2010,paper,"The Tekkotsu ""Crew"": Teaching Robot Programming at a Higher Level",David S. Touretzky; Ethan J. Tira-Thompson,,,eaai2010.txt
+1,2010,paper,A Simulator for Teaching Robotics Programming Using the iRobot Create,Andrew Hettlinger; Matthew R. Boutell,,,eaai2010.txt
+1,2010,paper,Teaching Artificial Intelligence and Robotics Via Games,Daniel Wong; Ryan Zink; Sven Koenig,,,eaai2010.txt
+1,2010,paper,Model AI Assignments,Todd W. Neller; John DeNero; Dan Klein; Sven Koenig; William Yeoh; Xiaoming Zheng; Kenny Daniel; Alex Nash; Zachary Dodds; Giuseppe Carenini; David L. Poole; Christopher Brooks,,,eaai2010.txt
+1,2010,session,Organizers,,,,eaai2010.txt
+1,2010,talk,Organizing committee,Mehran Sahami (organizer),Organizers,,eaai2010.txt
+2,2011,paper,Science Fiction as an Introduction to AI Research,Judy Goldsmith; Nicholas Mattei,,,eaai2011.txt
+2,2011,paper,Introducing Uninformed Search with Tangible Board Games,Fred Martin,,,eaai2011.txt
+2,2011,paper,Teaching Introductory Artificial Intelligence through Java-Based Games,Amy McGovern; Zachery Tidwel; Derek Rushing,,,eaai2011.txt
+2,2011,paper,Teaching Reinforcement Learning with Mario: An Argument and Case Study,Matthew E. Taylor,,,eaai2011.txt
+2,2011,paper,Playing to Program: Towards an Intelligent Programming Tutor for RUR-PLE,Marie desJardins; Amy Ciavolino; Robert Deloatch; Eliana Feasley,,,eaai2011.txt
+2,2011,paper,Model AI Assignments 2011,Todd W. Neller; Marie desJardins; Tim Oates; Matthew E. Taylor,,,eaai2011.txt
+2,2011,session,Organizers,,,,eaai2011.txt
+2,2011,talk,Organizing committee,Marie desJardins (organizer),Organizers,,eaai2011.txt
+3,2012,paper,An Undergraduate Course in the Intersection of Computer Science and Economics,Vincent Conitzer,,,eaai2012.txt
+3,2012,paper,Teaching Problem-Solving in Algorithms and AI,Lisa Torrey,,,eaai2012.txt
+3,2012,paper,"Incorporating Computational Sustainability into AI Education through a Freely-Available, Collectively-Composed Supplementary Lab Text",Douglas H. Fisher; Bistra Dilkina; Eric Eaton; Carla Gomes,,,eaai2012.txt
+3,2012,paper,Teaching Aspects of Constraint Satisfaction Algorithms Via a Game,Ioannis Hatzilygeroudis; Foteini Grivokostopoulou; Isidoros Perikos,,,eaai2012.txt
+3,2012,paper,Teaching Localization in Probabilistic Robotics,Fred Martin; James M. Dalphond; Nathan Tuck,,,eaai2012.txt
+3,2012,paper,Pedagogical Explorations in Computational Perception for Performance,Keith J. O'Hara,,,eaai2012.txt
+3,2012,paper,Model AI Assignments 2012,Todd W. Neller; Laura E. Brown; John Earnest; Jason Hiebel; Douglas Turnbull,,,eaai2012.txt
+4,2013,paper,SEPIA: A Scalable Game Environment for Artificial Intelligence Teaching and Research,Scott Sosnowski; Tim Ernsberger; Feng Cao; Soumya Ray,,,eaai2013.txt
+4,2013,paper,Learning about Representational Modality: Design and Programming Projects for Knowledge-Based AI,Ashok K. Goel; Maithilee Kunda; David A. Joyner; Swaroop Vattam,,,eaai2013.txt
+4,2013,paper,"""Paradigms of AI Programming"" in Python",Daniel Connelly; Ashok K. Goel,,,eaai2013.txt
+4,2013,paper,Student-Friendly Java-Based Multiagent Event Handling,Dan Tappan,,,eaai2013.txt
+4,2013,paper,Model AI Assignments 2013,Todd W. Neller; Marc Lanctot; Devika Subramanian; Stephanie E. August,,,eaai2013.txt
+4,2013,session,Organizers,,,,eaai2013.txt
+4,2013,talk,Organizing committee,Laura E. Brown (organizer); David Kauchak (organizer),Organizers,,eaai2013.txt
+5,2014,paper,Model AI Assignments 2014,Todd W. Neller; Laura E. Brown; Roger L. West; James E. Heliotis; Sean Strout; Ivona Bezáková; Bikramjit Banerjee; Daniel Lucas Thompson,,,eaai2014.txt
+5,2014,paper,Jim: A Platform for Affective AI in an Interdisciplinary Setting,Robert Selkowitz; Michael Heilemann; Jon Mrowczynski,,,eaai2014.txt
+5,2014,paper,Easychair as a Pedagogical Tool: Engaging Graduate Students in the Reviewing Process,Kartik Talamadupula; Subbarao Kambhampati,,,eaai2014.txt
+5,2014,paper,Teaching With Watson,Michael Wollowski,,,eaai2014.txt
+5,2014,paper,Shallow Blue: Lego-Based Embodied AI as a Platform for Cross-Curricular Project Based Learning,Robert Selkowitz; Debra T. Burhans,,,eaai2014.txt
+5,2014,paper,DOROTHY: Enhancing Bidirectional Communication between a 3D Programming Interface and Mobile Robots,Emilie Featherston; Mohan Sridharan; Susan Darling Urban; Joseph E. Urban,,,eaai2014.txt
+6,2016,paper,Creating Interactive and Visual Educational Resources for AI,Sameer Singh; Sebastian Riedel,,,eaai2016.txt
+6,2016,paper,Using Domain Knowledge to Improve Monte-Carlo Tree Search Performance in Parameterized Poker Squares,Robert Arrington; Clay Langley; Steven A. Bogaerts,,,eaai2016.txt
+6,2016,paper,The Turing Test in the Classroom,Lisa Torrey; Karen Johnson; Sid Sondergard; Pedro Ponce; Laura Desmond,,,eaai2016.txt
+6,2016,paper,From the Lab to the Classroom and Beyond: Extending a Game-Based Research Platform for Teaching AI to Diverse Audiences,Nicole D. Sintov; Debarun Kar; Thanh Hong Nguyen; Fei Fang; Kevin Hoffman; Arnaud Lyet; Milind Tambe,,,eaai2016.txt
+6,2016,paper,Conceptualizing Curse of Dimensionality with Parallel Coordinates,G. Devi; Charu Chauhan; Sutanu Chakraborti,,,eaai2016.txt
+6,2016,paper,"BeeMo, a Monte Carlo Simulation Agent for Playing Parameterized Poker Squares",Karo Castro-Wunsch; William Maga; Calin Anton,,,eaai2016.txt
+6,2016,paper,A Survey of Current Practice and Teaching of AI,Michael Wollowski; Robert Selkowitz; Laura E. Brown; Ashok K. Goel; George Luger; Jim Marshall; Andrew Neel; Todd W. Neller; Peter Norvig,,,eaai2016.txt
+6,2016,paper,Design of an Online Course on Knowledge-Based AI,Ashok K. Goel; David A. Joyner,,,eaai2016.txt
+6,2016,paper,Learning and Using Hand Abstraction Values for Parameterized Poker Squares,Todd W. Neller; Colin M. Messinger; Zuozhi Yang,,,eaai2016.txt
+6,2016,paper,Teaching Big Data Analytics Skills with Intelligent Workflow Systems,Yolanda Gil,,,eaai2016.txt
+6,2016,paper,An Online Logic Programming Development Environment,Christian Reotutar; Mbathio Diagne; Evgenii Balai; Edward Wertz; Peter Lee; Shao-Lon Yeh; Yuanlin Zhang,,,eaai2016.txt
+6,2016,paper,Using Declarative Programming in an Introductory Computer Science Course for High School Students,Maritza Reyes; Cynthia Perez; Rocky Upchurch; Timothy T. Yuen; Yuanlin Zhang,,,eaai2016.txt
+6,2016,paper,IRobot: Teaching the Basics of Artificial Intelligence in High Schools,Harald Burgsteiner; Martin Kandlhofer; Gerald Steinbauer,,,eaai2016.txt
+6,2016,paper,Teaching Automated Strategic Reasoning Using Capstone Tournaments,Oscar Veliz; Marcus Gutierrez; Christopher Kiekintveld,,,eaai2016.txt
+6,2016,paper,A.I. as an Introduction to Research Methods in Computer Science,Raghuram Ramanujan,,,eaai2016.txt
+6,2016,paper,Training Watson - A Cognitive Systems Course,Michael Wollowski,,,eaai2016.txt
+6,2016,paper,Model AI Assignments 2016,Todd W. Neller; Laura E. Brown; James B. Marshall; Lisa Torrey; Nate Derbinsky; Andrew A. Ward; Thomas E. Allen; Judy Goldsmith; Nahom Muluneh,,,eaai2016.txt
+7,2017,paper,Model AI Assignments 2017,Todd W. Neller; Joshua Eckroth; Sravana Reddy; Joshua Ziegler; Jason M. Bindewald; Gilbert L. Peterson; Thomas P. Way; Paula Matuszek; Lillian N. Cassel; Mary-Angela Papalaskari; Carol Weiss; Ariel Anders; Sertac Karaman,,,eaai2017.txt
+7,2017,paper,Open-Ended Robotics Exploration Projects for Budding Researchers,David R. Musicant; Abha Laddha; Tom Choi,,,eaai2017.txt
+7,2017,paper,Cornhole: A Widely-Accessible AI Robotics Task,Nate Derbinsky; Tyler M. Frasca,,,eaai2017.txt
+7,2017,paper,Creating Serious Robots That Improve Society,Susan P. Imberman; Jean McManus; Gina Otts,,,eaai2017.txt
+7,2017,paper,A Summer Research Experience in Robotics,Cindy M. Grimm; Alicia Lyman-Holt; William D. Smart,,,eaai2017.txt
+7,2017,paper,"Dude, Where's My Robot?: A Localization Challenge for Undergraduate Robotics",Paul Ruvolo,,,eaai2017.txt
+7,2017,paper,Recovering Concept Prerequisite Relations from University Course Dependencies,Chen Liang; Jianbo Ye; Zhaohui Wu; Bart Pursel; C. Lee Giles,,,eaai2017.txt
+7,2017,paper,An Image Wherever You Look! Making Vision Just Another Sensor for AI/Robotics Projects,Andy Zhang; John Lee; Ciante Jones; Zachary Dodds,,,eaai2017.txt
+7,2017,paper,"ARTY: Fueling Creativity through Art, Robotics and Technology for Youth",Debra T. Burhans; Karthik Dantu,,,eaai2017.txt
+7,2017,paper,A Monte Carlo Localization Assignment Using a Neato Vacuum with ROS,Zuozhi Yang; Todd W. Neller,,,eaai2017.txt
+7,2017,paper,Online SPARC for Drawing and Animation,Elias Marcopoulos; Maede Rayatidamavandi; Crisel Suárez; Yuanlin Zhang,,,eaai2017.txt
+7,2017,paper,AI Projects for Computer Science Capstone Classes (Extended Abstract),Matthew E. Taylor; Sakire Arslan Ay,,,eaai2017.txt
+7,2017,paper,Application for AI-OCR Module: Auto Detection of Emails/Letter Images,Kelsey Fargas; Bingjie Zhou; Elizabeth Staruk; Sheila Tejada,,,eaai2017.txt
+7,2017,paper,Exploring Artificial Intelligence Through Image Recognition,Kelsey Fargas; Bingjie Zhou; Elizabeth Staruk; Sheila Tejada,,,eaai2017.txt
+8,2018,paper,An E-Learning Recommender That Helps Learners Find the Right Materials,Blessing Mbipom; Stewart Massie; Susan Craw,,,eaai2018.txt
+8,2018,paper,Diagnosing University Student Subject Proficiency and Predicting Degree Completion in Vector Space,Yuetian Luo; Zachary A. Pardos,,,eaai2018.txt
+8,2018,paper,Data Analysis Competition Platform for Educational Purposes: Lessons Learned and Future Challenges,Yukino Baba; Tomoumi Takase; Kyohei Atarashi; Satoshi Oyama; Hisashi Kashima,,,eaai2018.txt
+8,2018,paper,Dropout Model Evaluation in MOOCs,Josh Gardner; Christopher Brooks,,,eaai2018.txt
+8,2018,paper,Predictive Modeling of Learning Continuation in Preschool Education Using Temporal Patterns of Development Tests,Junpei Naito; Yukino Baba; Hisashi Kashima; Takenori Takaki; Takuya Funo,,,eaai2018.txt
+8,2018,paper,Gesturing and Embodiment in Teaching: Investigating the Nonverbal ‎Behavior of Teachers in a Virtual Rehearsal Environment ‎,Roghayeh Barmaki; Charles E. Hughes,,,eaai2018.txt
+8,2018,paper,On the Importance of a Research Data Archive,Benedict Wright; Oliver Brunner; Bernhard Nebel,,,eaai2018.txt
+8,2018,paper,Investigating Active Learning for Concept Prerequisite Learning,Chen Liang; Jianbo Ye; Shuting Wang; Bart Pursel; C. Lee Giles,,,eaai2018.txt
+8,2018,paper,Introducing Ethical Thinking About Autonomous Vehicles Into an AI Course,Heidi Furey; Fred Martin,,,eaai2018.txt
+8,2018,paper,A Driving License for Intelligent Systems,Martin Kandlhofer; Gerald Steinbauer,,,eaai2018.txt
+8,2018,paper,Introducing Machine Learning Concepts by Training a Neural Network to Recognize Hand Gestures,Alessandro Giusti; David Huber; Luca Maria Gambardella,,,eaai2018.txt
+8,2018,paper,"Addressing the Technical, Philosophical, and Ethical Issues of Artificial Intelligence Through Active Learning Class Assignments",Pamela K. Fink,,,eaai2018.txt
+8,2018,paper,Mighty Thymio for University-Level Educational Robotics,Jérôme Guzzi; Alessandro Giusti; Gianni A. Di Caro; Luca Maria Gambardella,,,eaai2018.txt
+8,2018,paper,Introducing AI to Undergraduate Students via Computer Vision Projects,Kaiman Zeng; Yancheng Li; Yida Xu; Di Wu; Nansong Wu,,,eaai2018.txt
+8,2018,paper,Model AI Assignments 2018,Todd W. Neller; Zack Butler; Nate Derbinsky; Heidi Furey; Fred Martin; Michael Guerzhoy; Ariel Anders; Joshua Eckroth,,,eaai2018.txt
+9,2019,paper,Determining Solvability in the Birds of a Feather Card Game,Shuto Araki; Juan Pablo Arenas Uribe; Zach Wilkerson; Steven Bogaerts; Chad Byers,,,eaai2019.txt
+9,2019,paper,From Lab to Internship and Back Again: Learning Autonomous Systems through Creating a Research and Development Ecosystem,Trevor J. Bihl; Todd Jenkins; Chadwick Cox; Ashley DeMange; Kerry Hill; Edmund Zelnio,,,eaai2019.txt
+9,2019,paper,A Lightweight Approach to Academic Research Group Management Using Online Tools: Spend More Time on Research and Less on Management,Eric Eaton,,,eaai2019.txt
+9,2019,paper,Computational Intractability and Solvability for the Birds of a Feather Game,Richard Hoshino; Max Notarangelo,,,eaai2019.txt
+9,2019,paper,Machine Learning Based Heuristic Search Algorithms to Solve Birds of a Feather Card Game,Bryon Kucharski; Azad Deihim; Mehmet Ergezer,,,eaai2019.txt
+9,2019,paper,Get IT Scored Using AutoSAS - An Automated System for Scoring Short Answers,Yaman Kumar; Swati Aggarwal; Debanjan Mahata; Rajiv Ratn Shah; Ponnurangam Kumaraguru; Roger Zimmermann,,,eaai2019.txt
+9,2019,paper,An Integrative Framework for Artificial Intelligence Education,Pat Langley,,,eaai2019.txt
+9,2019,paper,Concept Extraction and Prerequisite Relation Learning from Educational Data,Weiming Lu; Yangfan Zhou; Jiale Yu; Chenhao Jia,,,eaai2019.txt
+9,2019,paper,Efficient Solving of Birds of a Feather Puzzles,Todd W. Neller; Connor Berson; Jivan Kharel; Ryan Smolik,,,eaai2019.txt
+9,2019,paper,Computer Generation of Birds of a Feather Puzzles,Todd W. Neller; Daniel Ziegler,,,eaai2019.txt
+9,2019,paper,A Monte Carlo Tree Search Player for Birds of a Feather Solitaire,Christian Roberson; Katarina Sperduto,,,eaai2019.txt
+9,2019,paper,A Neural Network Approach for Birds of a Feather Solvability Prediction,Benjamin Sang; Sejong Yoon,,,eaai2019.txt
+9,2019,paper,Automatic Generation of Leveled Visual Assessments for Young Learners,Anjali Singh; Ruhi Sharma Mittal; Shubham Atreja; Mourvi Sharma; Seema Nagar; Prasenjit Dey; Mohit Jain,,,eaai2019.txt
+9,2019,paper,Automating Analysis and Feedback to Improve Mathematics Teachers' Classroom Discourse,Abhijit Suresh; Tamara Sumner; Jennifer Jacobs; Bill Foland; Wayne H. Ward,,,eaai2019.txt
+9,2019,paper,PopBots: Designing an Artificial Intelligence Curriculum for Early Childhood Education,Randi Williams; Hae Won Park; Lauren Oh; Cynthia Breazeal,,,eaai2019.txt
+9,2019,paper,A Preliminary Report of Integrating Science and Computing Teaching Using Logic Programming,Yuanlin Zhang; Jianlan Wang; Fox Bolduc; William G. Murray; Wendy Staffen,,,eaai2019.txt
+9,2019,paper,Artificial Intelligence Competencies for Data Science Undergraduate Curricula,Andrea Danyluk; Scott Buck,,,eaai2019.txt
+9,2019,paper,Predicting Unsolvable Deals in the Birds of a Feather Solitaire Game,Richard Hoshino; Maximilian Kahn,,,eaai2019.txt
+9,2019,paper,Model AI Assignments 2019,Todd W. Neller; Raja Sooriamurthi; Michael Guerzhoy; Lisa Zhang; Paul G. Talaga; Christopher Archibald; Adam Summerville; Joseph C. Osborn; Cinjon Resnick; Avital Oliver; Surya Bhupatiraju; Kumar Krishna Agrawal; Nate Derbinsky; Elena Strange; Marion Neumann; Jonathan Chen; Zac Christensen; Michael Wollowski; Oscar Youngquist,,,eaai2019.txt
+10,2020,paper,Semi-Supervised Learning to Perceive Children's Affective States in a Tablet Tutor,Mansi Agarwal; Jack Mostow,,,eaai2020.txt
+10,2020,paper,Geospatial Clustering for Balanced and Proximal Schools,Subhodip Biswas; Fanglan Chen; Andreea Sistrunk; Sathappan Muthiah; Zhiqian Chen; Nathan Self; Chang-Tien Lu; Naren Ramakrishnan,,,eaai2020.txt
+10,2020,paper,Teaching Constraint Programming Using Fable-Based Learning,Mavis Chan; Cecilia Chun; Holly Fung; Jimmy H. M. Lee; Peter J. Stuckey,,,eaai2020.txt
+10,2020,paper,Teaching Undergraduate Artificial Intelligence Classes: An Experiment with an Attendance Requirement,Sven Koenig; Tansel Uras; Liron Cohen,,,eaai2020.txt
+10,2020,paper,Zhorai: Designing a Conversational Agent for Children to Explore Machine Learning Concepts,Phoebe Lin; Jessica Van Brummelen; Galit Lukin; Randi Williams; Cynthia Breazeal,,,eaai2020.txt
+10,2020,paper,Multiple Data Augmentation Strategies for Improving Performance on Automatic Short Answer Scoring,Jiaqi Lun; Jia Zhu; Yong Tang; Min Yang,,,eaai2020.txt
+10,2020,paper,Lessons Learned from Teaching Machine Learning and Natural Language Processing to High School Students,Narges Norouzi; Snigdha Chaturvedi; Matthew Rutledge,,,eaai2020.txt
+10,2020,paper,Teaching Game AI as an Undergraduate Course in Computational Media,Adam M. Smith; Daniel G. Shapiro,,,eaai2020.txt
+10,2020,paper,Making High-Performance Robots Safe and Easy to Use For an Introduction to Computing,Joseph Spitzer; Joydeep Biswas; Arjun Guha,,,eaai2020.txt
+10,2020,paper,Using AI Techniques in a Serious Game for Socio-Moral Reasoning Development,Ange Tato; Roger Nkambou; Aude Dufresne,,,eaai2020.txt
+10,2020,paper,An Experimental Ethics Approach to Robot Ethics Education,Thomas Emrys Williams; Qin Zhu; Daniel H. Grollman,,,eaai2020.txt
+10,2020,paper,AISpace2: An Interactive Visualization Tool for Learning and Teaching Artificial Intelligence,Chenliang Zhou; Dominic Kuang; Jingru Liu; Hanbo Yang; Zijia Zhang; Alan K. Mackworth; David L. Poole,,,eaai2020.txt
+10,2020,paper,Using Cloud Tools for Literate Programming to Redesign an AI Course for Non-Traditional College Students,Maria L. Hwang; Calvin Williamson,,,eaai2020.txt
+10,2020,paper,Minecraft as a Platform for Project-Based Learning in AI,Sameer Singh,,,eaai2020.txt
+10,2020,paper,Coding in the Liberal Arts through Natural Language Processing and Machine Learning,Ursula Wolz; Jennifer Wilson,,,eaai2020.txt
+10,2020,paper,Model AI Assignments 2020,Todd W. Neller; Stephen Keeley; Michael Guerzhoy; Wolfgang Hönig; Jiaoyang Li; Sven Koenig; Ameet Soni; Krista Thomason; Lisa Zhang; Bibin Sebastian; Cinjon Resnick; Avital Oliver; Surya Bhupatiraju; Kumar Krishna Agrawal; James Allingham; Sejong Yoon; Jonathan Chen; Tom Larsen; Marion Neumann; Narges Norouzi; Ryan Hausen; Matthew Evett,,,eaai2020.txt
+11,2021,paper,A Heuristic Evaluation Function for Hand Strength Estimation in Gin Rummy,Aqib Ahmed; Joshua Leppo; Michal Lesniewski; Riken Patel; Jonathan Pérez; Jeremy Blum,,,eaai2021.txt
+11,2021,paper,What are GANs?: Introducing Generative Adversarial Networks to Middle School Students,Safinah Arshad Ali; Daniella DiPaola; Cynthia Breazeal,,,eaai2021.txt
+11,2021,paper,Visualizing NLP in Undergraduate Students' Learning about Natural Language,Cecilia O. Alm; Alex Hedges,,,eaai2021.txt
+11,2021,paper,Heisenbot: A Rule-Based Game Agent for Gin Rummy,Matthew Eicholtz; Savanna Moss; Matthew Traino; Christian Roberson,,,eaai2021.txt
+11,2021,paper,Opponent Hand Estimation in the Game of Gin Rummy,Peter E. Francis; Hoang A. Just; Todd W. Neller,,,eaai2021.txt
+11,2021,paper,Estimating Card Fitness for Discard in Gin Rummy,Jacob Gallucci; Richard Bowser; Sarah Kettell; Christian Overton,,,eaai2021.txt
+11,2021,paper,Evaluating Gin Rummy Hands Using Opponent Modeling and Myopic Meld Distance,Phoebe Goldman; Corey R. Knutson; Ryan Mahtab; Jack Maloney; Joseph B. Mueller; Richard G. Freedman,,,eaai2021.txt
+11,2021,paper,Extracting Learned Discard and Knocking Strategies from a Gin Rummy Bot,Benjamin Goldstein; Jean-Pierre Astudillo Guerra; Emily Haigh; Bryan Cruz Ulloa; Jeremy Blum,,,eaai2021.txt
+11,2021,paper,Learning Artificial Intelligence: Insights into How Youth Encounter and Build Understanding of AI Concepts,Eric Greenwald; Maxyn Leitner; Ning Wang,,,eaai2021.txt
+11,2021,paper,Deep Discourse Analysis for Generating Personalized Feedback in Intelligent Tutor Systems,Matt Grenander; Robert Belfer; Ekaterina Kochmar; Iulian Vlad Serban; François St-Hilaire; Jackie Chi Kit Cheung,,,eaai2021.txt
+11,2021,paper,Random Forests for Opponent Hand Estimation in Gin Rummy,Anthony Hein; May Jiang; Vydhourie Thiyageswaran; Michael Guerzhoy,,,eaai2021.txt
+11,2021,paper,PoseBlocks: A Toolkit for Creating (and Dancing) with AI,Brian Jordan; Nisha Devasia; Jenna Hong; Randi Williams; Cynthia Breazeal,,,eaai2021.txt
+11,2021,paper,Student Knowledge Prediction for Teacher-Student Interaction,Seonghun Kim; Woojin Kim; Yeonju Jang; Seongyune Choi; HeeSeok Jung; Hyeoncheol Kim,,,eaai2021.txt
+11,2021,paper,Why and What to Teach: AI Curriculum for Elementary School,Seonghun Kim; Yeonju Jang; Woojin Kim; Seongyune Choi; HeeSeok Jung; Soo-Hwan Kim; Hyeoncheol Kim,,,eaai2021.txt
+11,2021,paper,Modeling Expert Knowledge in a Heuristic-Based Gin Rummy Agent,Sarah Larkin; William Collicott; Jason Hiebel,,,eaai2021.txt
+11,2021,paper,The Contour to Classification Game,Irene Lee; Safinah Arshad Ali,,,eaai2021.txt
+11,2021,paper,AI-Infused Collaborative Inquiry in Upper Elementary School: A Game-Based Learning Approach,Seung Y. Lee; Bradford W. Mott; Anne T. Ottenbreit-Leftwich; J. Adam Scribner; Sandra Taylor; Kyungjin Park; Jonathan P. Rowe; Krista D. Glazewski; Cindy E. Hmelo-Silver; James C. Lester,,,eaai2021.txt
+11,2021,paper,Knocking in the Game of Gin Rummy,Ryzeson C. Maravich; Taylor C. Neller; Todd W. Neller,,,eaai2021.txt
+11,2021,paper,Opponent Hand Estimation in Gin Rummy Using Deep Neural Networks and Heuristic Strategies,Bhaskar Mishra; Ashish Aggarwal,,,eaai2021.txt
+11,2021,paper,A Highly-Parameterized Ensemble to Play Gin Rummy,Masayuki Nagai; Kavya Shrivastava; Kien Ta; Steven Bogaerts; Chad Byers,,,eaai2021.txt
+11,2021,paper,A Deterministic Neural Network Approach to Playing Gin Rummy,Viet Dung Nguyen; Dung Doan; Todd W. Neller,,,eaai2021.txt
+11,2021,paper,Introduction to Machine Learning with Robots and Playful Learning,Viktoriya Olari; Kostadin Cvejoski; Øyvind Eide,,,eaai2021.txt
+11,2021,paper,Designing a Hybrid AI Residency,Felipe Leno da Silva; Silvio Stanzani; Jefferson Fialho; Jorge Mondadori; Muriel Mazzetto; Felipe Sanches Couto; Raphael Cóbe,,,eaai2021.txt
+11,2021,paper,A Data-Driven Approach for Gin Rummy Hand Evaluation,Sang T. Truong; Todd W. Neller,,,eaai2021.txt
+11,2021,paper,Teaching Tech to Talk: K-12 Conversational Artificial Intelligence Literacy Curriculum and Development Tools,Jessica Van Brummelen; Tommy Heng; Viktoriya Tabunshchyk,,,eaai2021.txt
+11,2021,paper,GANs Unplugged,Patrick Virtue,,,eaai2021.txt
+11,2021,paper,"Educational Question Mining At Scale: Prediction, Analysis and Personalization",Zichao Wang; Sebastian Tschiatschek; Simon Woodhead; José Miguel Hernández-Lobato; Simon Peyton Jones; Richard G. Baraniuk; Cheng Zhang,,,eaai2021.txt
+11,2021,paper,Teacher Perspectives on How To Train Your Robot: A Middle School AI and Ethics Curriculum,Randi Williams; Stephen P. Kaputsos; Cynthia Breazeal,,,eaai2021.txt
+11,2021,paper,Web-based Platform for K-12 AI Education in China,Chao Wu; Yan Li; Junxiang Li; Qiongdan Zhang; Fei Wu,,,eaai2021.txt
+11,2021,paper,Applied Machine Learning for Games: A Graduate School Course,Yilei Zeng; Aayush Shah; Jameson Thai; Michael Zyda,,,eaai2021.txt
+11,2021,paper,Model AI Assignments 2021,Todd W. Neller; Nathan Sprague; John Maraist; Lisa Zhang; Pouria Fewzee; Duri Long; Jonathan Moon; Brian Magerko; Alex Leto; Toni Lefton; Thomas Emrys Williams,,,eaai2021.txt
+12,2022,paper,Towards an AI-Infused Interdisciplinary Curriculum for Middle-Grade Classrooms,Bita Akram; Spencer Yoder; Cansu Tatar; Sankalp Boorugu; Ifeoluwa Aderemi; Shiyan Jiang,,,eaai2022.txt
+12,2022,paper,College Student Retention Risk Analysis from Educational Database Using Multi-Task Multi-Modal Neural Fusion,Mohammad Arif Ul Alam,,,eaai2022.txt
+12,2022,paper,A Socially Relevant Focused AI Curriculum Designed for Female High School Students,Lauren Alvarez; Isabella Gransbury; Veronica Cateté; Tiffany Barnes; Ákos Lédeczi; Shuchi Grover,,,eaai2022.txt
+12,2022,paper,Game Design for Better Security of Combination Locks,Jean-Pierre Astudillo Guerra; Karim Ahmed; Ryan Maher; Eddie Ubri; Jeremy Blum,,,eaai2022.txt
+12,2022,paper,Interactive Visualizations of Word Embeddings for K-12 Students,Saptarashmi Bandyopadhyay; Jason Xu; Neel Pawar; David S. Touretzky,,,eaai2022.txt
+12,2022,paper,Fast Heuristic Detection of Offensive Words in Wordwheel Puzzles,Anand D. Blum; R. Mitchell Parry,,,eaai2022.txt
+12,2022,paper,Ludus: An Optimization Framework to Balance Auto Battler Cards,Nathaniel Budijono; Phoebe Goldman; Jack Maloney; Joseph B. Mueller; Phillip Walker; Jack Ladwig; Richard G. Freedman,,,eaai2022.txt
+12,2022,paper,Predictive Student Modelling in an Online Reading Platform,Effat Farhana; Teomara Rutherford; Collin F. Lynch,,,eaai2022.txt
+12,2022,paper,Game Balancing in Dominion: An Approach to Identifying Problematic Game Elements,Cassandra Ford; Merrick Ohata,,,eaai2022.txt
+12,2022,paper,I AM A.I. Gradient Descent - an Open-Source Digital Game for Inquiry-Based CLIL Learning,Carina Geldhauser; Andreas Daniel Matt; Christian Stussak,,,eaai2022.txt
+12,2022,paper,Smartphone-Based Game Development to Introduce K12 Students in Applied Artificial Intelligence,Sara Guerreiro-Santalla; Alma Mallo; Tamara Baamonde; Francisco Bellas,,,eaai2022.txt
+12,2022,paper,An Experience Report of Executive-Level Artificial Intelligence Education in the United Arab Emirates,David Johnson; Mohammad Alsharid; Rasheed El-Bouri; Nigel Mehdi; Farah Shamout; Alexandre Szenicer; David Toman; Saqr Binghalib,,,eaai2022.txt
+12,2022,paper,"Authentic Integration of Ethics and AI through Sociotechnical, Problem-Based Learning",Ari Krakowski; Eric Greenwald; Timothy Hurt; Brandie Nonnecke; Matthew A. Cannady,,,eaai2022.txt
+12,2022,paper,Preparing High School Teachers to Integrate AI Methods into STEM Classrooms,Irene Lee; Beatriz Perret,,,eaai2022.txt
+12,2022,paper,"Reproducibility as a Mechanism for Teaching Fairness, Accountability, Confidentiality, and Transparency in Artificial Intelligence",Ana Lucic; Maurits J. R. Bleeker; Sami Jullien; Samarth Bhargav; Maarten de Rijke,,,eaai2022.txt
+12,2022,paper,Introducing Variational Autoencoders to High School Students,Zhuoyue Lyu; Safinah Arshad Ali; Cynthia Breazeal,,,eaai2022.txt
+12,2022,paper,Interpretable Knowledge Tracing: Simple and Efficient Student Modeling with Causal Relations,Sein Minn; Jill-Jênn Vie; Koh Takeuchi; Hisashi Kashima; Feida Zhu,,,eaai2022.txt
+12,2022,paper,The Bullets Puzzle: A Paper-and-Pencil Minesweeper,Todd W. Neller; Hien G. Tran,,,eaai2022.txt
+12,2022,paper,DeepQR: Neural-Based Quality Ratings for Learnersourced Multiple-Choice Questions,Lin Ni; Qiming Bao; Xiaoxuan Li; Qianqian Qi; Paul Denny; Jim Warren; Michael Witbrock; Jiamou Liu,,,eaai2022.txt
+12,2022,paper,Using Sampling to Estimate and Improve Performance of Automated Scoring Systems with Guarantees,Yaman Kumar; Sriram Krishna; Rajiv Ratn Shah; Changyou Chen,,,eaai2022.txt
+12,2022,paper,Artificial Intelligence Approaches to Build Ticket to Ride Maps,Iain Nicholas Smith; Calin Anton,,,eaai2022.txt
+12,2022,paper,Paving the Way for Novices: How to Teach AI for K-12 Education in China,Jiachen Song; Linan Zhang; Jinglei Yu; Yan Peng; Anyao Ma; Yu Lu,,,eaai2022.txt
+12,2022,paper,Teaching AI with the Hands-On AI Projects for the Classroom Series,Nancye Blair Black,,,eaai2022.txt
+12,2022,paper,StoryQ - an Online Environment for Machine Learning of Text Classification,William Finzer; Jie Chao; Carolyn P. Rosé; Shiyan Jiang,,,eaai2022.txt
+12,2022,paper,"AI Snap! Blocks for Speech Input and Output, Computer Vision, Word Embeddings, and Neural Net Creation, Training, and Use",Ken Kahn; Ramana Prasad; Gayathri Veera,,,eaai2022.txt
+12,2022,paper,Model AI Assignments 2022,Todd W. Neller; Jazmin Collins; Daniel Schneider; Yim Register; Christopher Brooks; Chia-Wei Tang; Chao-Lin Liu; Roozbeh Aliabadi; Annabel Hasty; Sultan Albarakati; Haotian Fang; Harvey Yin; Joel Wilson,,,eaai2022.txt
+13,2023,paper,A Study of Students' Learning of Computing through an LP-Based Integrated Curriculum for Middle Schools,Joshua Archer; Rory Eckel; Joshua Hawkins; Jianlan Wang; Darrel Musslewhite; Yuanlin Zhang,,,eaai2023.txt
+13,2023,paper,AI and Parallelism in CS1: Experiences and Analysis,Steven Bogaerts,,,eaai2023.txt
+13,2023,paper,Shared Tasks as Tutorials: A Methodical Approach,Theresa Elstner; Frank Loebe; Yamen Ajjour; Christopher Akiki; Alexander Bondarenko; Maik Fröbe; Lukas Gienapp; Nikolay Kolyada; Janis Mohr; Stephan Sandfuchs; Matti Wiegmann; Jörg Frochte; Nicola Ferro; Sven Hofmann; Benno Stein; Matthias Hagen; Martin Potthast,,,eaai2023.txt
+13,2023,paper,Maestro: A Gamified Platform for Teaching AI Robustness,Margarita Geleta; Jiacen Xu; Manikanta Loya; Junlin Wang; Sameer Singh; Zhou Li; Sergio Gago Masagué,,,eaai2023.txt
+13,2023,paper,Exploring Social Biases of Large Language Models in a College Artificial Intelligence Course,Skylar Kolisko; Carolyn Jane Anderson,,,eaai2023.txt
+13,2023,paper,An Analysis of Engineering Students' Responses to an AI Ethics Scenario,Alexi Orchard; David Radke,,,eaai2023.txt
+13,2023,paper,Autonomous Agents: An Advanced Course on AI Integration and Deployment,Stephanie Rosenthal; Reid G. Simmons,,,eaai2023.txt
+13,2023,paper,AI Made by Youth: A Conversational AI Curriculum for Middle School Summer Camps,Yukyeong Song; Gloria Ashiya Katuka; Joanne R. Barrett; Xiaoyi Tian; Amit Kumar; Tom McKlin; Mehmet Celepkolu; Kristy Elizabeth Boyer; Maya Israel,,,eaai2023.txt
+13,2023,paper,Learning Affects Trust: Design Recommendations and Concepts for Teaching Children - and Nearly Anyone - about Conversational Agents,Jessica Van Brummelen; Mingyan Claire Tian; Maura Kelleher; Nghi Hoang Nguyen,,,eaai2023.txt
+13,2023,paper,FOLL-E: Teaching First Order Logic to Children,Simon Vandevelde; Joost Vennekens,,,eaai2023.txt
+13,2023,paper,Responsible Robotics: A Socio-Ethical Addition to Robotics Courses,Joshua Vekhter; Joydeep Biswas,,,eaai2023.txt
+13,2023,paper,Data Labeling for Machine Learning Engineers: Project-Based Curriculum and Data-Centric Competitions,Anastasia Zhdanovskaya; Daria Baidakova; Dmitry Ustalov,,,eaai2023.txt
+13,2023,paper,Does Knowing When Help Is Needed Improve Subgoal Hint Performance in an Intelligent Data-Driven Logic Tutor?,Nazia Alam; Mehak Maniktala; Behrooz Mostafavi; Min Chi; Tiffany Barnes,,,eaai2023.txt
+13,2023,paper,Ripple: Concept-Based Interpretation for Raw Time Series Models in Education,Mohammad Asadi; Vinitra Swamy; Jibril Frej; Julien Tuan Tu Vignoud; Mirko Marras; Tanja Käser,,,eaai2023.txt
+13,2023,paper,Exploring Tradeoffs in Automated School Redistricting: Computational and Ethical Perspectives,Fanglan Chen; Subhodip Biswas; Zhiqian Chen; Shuo Lei; Naren Ramakrishnan; Chang-Tien Lu,,,eaai2023.txt
+13,2023,paper,A Dataset for Learning University STEM Courses at Scale and Generating Questions at a Human Level,Iddo Drori; Sarah J. Zhang; Zad Chin; Reece Shuttleworth; Albert Lu; Linda Chen; Bereket Birbo; Michele He; Pedro Lantigua; Sunny Tran; Gregory Hunter; Bo Feng; Newman Cheng; Roman Wang; Yann Hicke; Saisamrit Surbehera; Arvind Raghavan; Alexander E. Siemenn; Nikhil Singh; Jayson Lynch; Avi Shporer; Nakul Verma; Tonio Buonassisi; Armando Solar-Lezama,,,eaai2023.txt
+13,2023,paper,Learning Logical Reasoning Using an Intelligent Tutoring System: A Hybrid Approach to Student Modeling,Roger Nkambou; Janie Brisson; Ange Tato; Serge Robert,,,eaai2023.txt
+13,2023,paper,Context-Aware Analysis of Group Submissions for Group Anomaly Detection and Performance Prediction,Narges Norouzi; Amir Mazaheri,,,eaai2023.txt
+13,2023,paper,CLGT: A Graph Transformer for Student Performance Prediction in Collaborative Learning,Tianhao Peng; Yu Liang; Wenjun Wu; Jian Ren; Zhao Pengrui; Yanjun Pu,,,eaai2023.txt
+13,2023,paper,H-AES: Towards Automated Essay Scoring for Hindi,Shubhankar Singh; Anirudh Pupneja; Shivaansh Mital; Cheril Shah; Manish Bawkar; Lakshman Prasad Gupta; Ajit Kumar; Yaman Kumar; Rushali Gupta; Rajiv Ratn Shah,,,eaai2023.txt
+13,2023,paper,Detecting Exclusive Language during Pair Programming,Solomon Ubani; Rodney Nielsen; Helen Li,,,eaai2023.txt
+13,2023,paper,Solving Math Word Problems concerning Systems of Equations with GPT-3,Mingyu Zong; Bhaskar Krishnamachari,,,eaai2023.txt
+13,2023,paper,AI Audit: A Card Game to Reflect on Everyday AI Systems,Safinah Arshad Ali; Vishesh Kumar; Cynthia Breazeal,,,eaai2023.txt
+13,2023,paper,Beyond Black-Boxes: Teaching Complex Machine Learning Ideas through Scaffolded Interactive Activities,Brian Broll; Shuchi Grover,,,eaai2023.txt
+13,2023,paper,Exploring Artificial Intelligence in English Language Arts with StoryQ,Jie Chao; Rebecca Ellis; Shiyan Jiang; Carolyn P. Rosé; William Finzer; Cansu Tatar; James Fiacco; Kenia Wiedemann,,,eaai2023.txt
+13,2023,paper,An Introduction to Rule-Based Feature and Object Perception for Middle School Students,Daniella DiPaola; Parker Malachowsky; Nancye Blair Black; Sharifa Alghowinem; Xiaoxue Du; Cynthia Breazeal,,,eaai2023.txt
+13,2023,paper,"Scratch for Sports: Athletic Drills as a Platform for Experiencing, Understanding, and Developing AI-Driven Apps",Vishesh Kumar; Marcelo Worsley,,,eaai2023.txt
+13,2023,paper,"""How Can I Code A.I. Responsibly?"": The Effect of Computational Action on K-12 Students Learning and Creating Socially Responsible A.I",H. Nicole Pang; Robert Parks; Cynthia Breazeal; Hal Abelson,,,eaai2023.txt
+13,2023,paper,Build-a-Bot: Teaching Conversational AI Using a Transformer-Based Intent Recognition and Question Answering Architecture,Kate Pearce; Sharifa Alghowinem; Cynthia Breazeal,,,eaai2023.txt
+13,2023,paper,Develop AI Teaching and Learning Resources for Compulsory Education in China,Jiachen Song; Jinglei Yu; Li Yan; Linan Zhang; Bei Liu; Yujin Zhang; Yu Lu,,,eaai2023.txt
+13,2023,paper,Guiding Students to Investigate What Google Speech Recognition Knows about Language,David S. Touretzky; Christina Gardner-McCune,,,eaai2023.txt
+13,2023,paper,Literacy and STEM Teachers Adapt AI Ethics Curriculum,Benjamin Walsh; Bridget Dalton; Stacey Forsyth; Tom Yeh,,,eaai2023.txt
+13,2023,paper,MoMusic: A Motion-Driven Human-AI Collaborative Music Composition and Performing System,Weizhen Bian; Yijin Song; Nianzhen Gu; Tin Yan Chan; Tsz To Lo; Tsun Sun Li; King Chak Wong; Wei Xue; Roberto Alonso Trillo,,,eaai2023.txt
+13,2023,paper,A Multi-User Virtual World with Music Recommendations and Mood-Based Virtual Effects,Charats Burch; Robert Sprowl; Mehmet Ergezer,,,eaai2023.txt
+13,2023,paper,Learning Adaptive Game Soundtrack Control,Aaron Dorsey; Todd W. Neller; Hien G. Tran; Veysel Yilmaz,,,eaai2023.txt
+13,2023,paper,Predicting Perceived Music Emotions with Respect to Instrument Combinations,Viet Dung Nguyen; Quan H. Nguyen; Richard G. Freedman,,,eaai2023.txt
+13,2023,paper,Emotion-Aware Music Recommendation,Hieu Tran; Tuan Le; Anh Do; Tram Vu; Steven Bogaerts; Brian Howard,,,eaai2023.txt
+13,2023,paper,Music-to-Facial Expressions: Emotion-Based Music Visualization for the Hearing Impaired,Yubo Wang; Fengzhou Pan; Danni Liu; Jiaxiong Hu,,,eaai2023.txt
+13,2023,paper,Model AI Assignments 2023,Todd W. Neller; Raechel Walker; Olivia Dias; Zeynep Yalçin; Cynthia Breazeal; Matthew E. Taylor; Michele Donini; Erin J. Talvitie; Charlie Pilgrim; Paolo Turrini; James Maher; Matthew Boutell; Justin Wilson; Narges Norouzi; Jonathan Scott,,,eaai2023.txt
+14,2024,paper,Does Any AI-Based Activity Contribute to Develop AI Conception? A Case Study with Italian Fifth and Sixth Grade Classes,Matteo Baldoni; Cristina Baroglio; Monica Bucciarelli; Sara Capecchi; Elena Gandolfi; Cristina Gena; Francesco Ianì; Elisa Marengo; Roberto Micalizio; Amon Rapp; Ivan Nabil Ras,,,eaai2024.txt
+14,2024,paper,A Framework for Approaching AI Education in Educator Preparation Programs,Nancye Blair Black; Stacy George; Amy Eguchi; J. Camille Dempsey; Elizabeth Langran; Lucretia Fraga; Stein Brunvand; Nicol Howard,,,eaai2024.txt
+14,2024,paper,Artificial Intelligence in the CS2023 Undergraduate Computer Science Curriculum: Rationale and Challenges,Eric Eaton; Susan L. Epstein,,,eaai2024.txt
+14,2024,paper,How Teachers Can Use Large Language Models and Bloom's Taxonomy to Create Educational Quizzes,Sabina Elkins; Ekaterina Kochmar; Jackie Chi Kit Cheung; Iulian Vlad Serban,,,eaai2024.txt
+14,2024,paper,Supporting Upper Elementary Students in Learning AI Concepts with Story-Driven Game-Based Learning,Anisha Gupta; Seung Y. Lee; Bradford W. Mott; Srijita Chakraburty; Krista D. Glazewski; Anne T. Ottenbreit-Leftwich; J. Adam Scribner; Cindy E. Hmelo-Silver; James C. Lester,,,eaai2024.txt
+14,2024,paper,ImageSTEAM: Teacher Professional Development for Integrating Visual Computing into Middle School Lessons,Suren Jayasuriya; Kimberlee Swisher; Joshua D. Rego; Sreenithy Chandran; John M. Mativo; Terri Kurz; Cerenity E. Collins; Dawn T. Robinson; Ramana Pidaparti,,,eaai2024.txt
+14,2024,paper,Practical Sentiment Analysis for Education: The Power of Student Crowdsourcing,Robert Kasumba; Marion Neumman,,,eaai2024.txt
+14,2024,paper,Addressing Digital and AI Skills Gaps in European Living Areas: A Comparative Analysis of Small and Large Communities,Long Pham; Barry O'Sullivan; Teresa Scantamburlo; Tai Tan Mai,,,eaai2024.txt
+14,2024,paper,A Toolbox for Modelling Engagement with Educational Videos,Yuxiang Qiu; Karim Djemili; Denis Elezi; Aaneel Shalman Srazali; María Pérez-Ortiz; Emine Yilmaz; John Shawe-Taylor; Sahan Bulathwela,,,eaai2024.txt
+14,2024,paper,Build Your Own Robot Friend: An Open-Source Learning Module for Accessible and Engaging AI Education,Zhonghao Shi; Amy O'Connell; Zongjian Li; Siqi Liu; Jennifer Ayissi; Guy Hoffman; Mohammad Soleymani; Maja J. Mataric,,,eaai2024.txt
+14,2024,paper,Co-designing AI Education Curriculum with Cross-Disciplinary High School Teachers,Benjamin Xie; Parth Sarin; Jacob Wolf; Raycelle C. C. Garcia; Victoria Delaney; Isabel Sieh; Anika Fuloria; Deepak Varuvel Dennison; Christine Bywater; Victor R. Lee,,,eaai2024.txt
+14,2024,paper,Detecting AI-Generated Code Assignments Using Perplexity of Large Language Models,Zhenyu Xu; Victor S. Sheng,,,eaai2024.txt
+14,2024,paper,CyberQ: Generating Questions and Answers for Cybersecurity Education Using Knowledge Graph-Augmented LLMs,Garima Agrawal; Kuntal Pal; Yuli Deng; Huan Liu; Ying-Chih Chen,,,eaai2024.txt
+14,2024,paper,Automatic Short Answer Grading for Finnish with ChatGPT,Li-Hsin Chang; Filip Ginter,,,eaai2024.txt
+14,2024,paper,A Chain-of-Thought Prompting Approach with LLMs for Evaluating Students' Formative Assessment Responses in Science,Clayton Cohn; Nicole M. Hutchins; Tuan Le; Gautam Biswas,,,eaai2024.txt
+14,2024,paper,Online Reinforcement Learning-Based Pedagogical Planning for Narrative-Centered Learning Environments,Fahmid Morshed Fahid; Jonathan P. Rowe; Yeo Jin Kim; Shashank Srivastava; James C. Lester,,,eaai2024.txt
+14,2024,paper,Towards Building a Language-Independent Speech Scoring Assessment,Shreyansh Gupta; Abhishek Unnam; Kuldeep Yadav; Varun Aggarwal,,,eaai2024.txt
+14,2024,paper,MineObserver 2.0: A Deep Learning & In-Game Framework for Assessing Natural Language Descriptions of Minecraft Imagery,Jay Mahajan; Samuel Hum; Jack Henhapl; Diya Yunus; Matthew Gadbury; Emi Brown; Jeffrey Ginger; H. Chad Lane,,,eaai2024.txt
+14,2024,paper,RetLLM-E: Retrieval-Prompt Strategy for Question-Answering on Student Discussion Forums,Chancharik Mitra; Mihran Miroyan; Rishi Jain; Vedant Kumud; Gireeja Ranade; Narges Norouzi,,,eaai2024.txt
+14,2024,paper,Mimicking the Maestro: Exploring the Efficacy of a Virtual AI Teacher in Fine Motor Skill Acquisition,Hadar Mulian; Segev Shlomov; Lior Limonad; Alessia Noccaro; Silvia Buscaglione,,,eaai2024.txt
+14,2024,paper,Enhancing Student Performance Prediction on Learnersourced Questions with SGNN-LLM Synergy,Lin Ni; Sijie Wang; Zeyu Zhang; Xiaoxuan Li; Xianda Zheng; Paul Denny; Jiamou Liu,,,eaai2024.txt
+14,2024,paper,From Raw Video to Pedagogical Insights: A Unified Framework for Student Behavior Analysis,Zefang Yu; Mingye Xie; Jingsheng Gao; Ting Liu; Yuzhuo Fu,,,eaai2024.txt
+14,2024,paper,Students' Perceptions and Preferences of Generative Artificial Intelligence Feedback for Programming,Zhengdong Zhang; Zihan Dong; Yang Shi; Thomas W. Price; Noboru Matsuda; Dongkuan Xu,,,eaai2024.txt
+14,2024,paper,A Picture Is Worth a Thousand Words: Co-designing Text-to-Image Generation Learning Materials for K-12 with Educators,Safinah Arshad Ali; Prerna Ravi; Katherine S. Moore; Hal Abelson; Cynthia Breazeal,,,eaai2024.txt
+14,2024,paper,Constructing Dreams Using Generative AI,Safinah Arshad Ali; Prerna Ravi; Randi Williams; Daniella DiPaola; Cynthia Breazeal,,,eaai2024.txt
+14,2024,paper,Foundations of Autonomous Vehicles: A Curriculum Model for Developing Competencies in Artificial Intelligence and the Internet of Things for Grades 7-10,Elham Buxton; Elahe Javadi; Matthew Hagaman,,,eaai2024.txt
+14,2024,paper,Unplugged K-12 AI Learning: Exploring Representation and Reasoning with a Facial Recognition Game,Hansol Lim; Wookhee Min; Jessica Vandenberg; Veronica Cateté; Bradford W. Mott,,,eaai2024.txt
+14,2024,paper,"AI, Ethics, and Education: The Pioneering Path of Sidekick Academy",Elizabeth A. Radday; Matt Mervis,,,eaai2024.txt
+14,2024,paper,"From Consumers to Critical Users: Prompty, an AI Literacy Tool for High School Students",Deepak Varuvel Dennison; Raycelle C. C. Garcia; Parth Sarin; Jacob Wolf; Christine Bywater; Benjamin Xie; Victor R. Lee,,,eaai2024.txt
+14,2024,paper,Dr. R.O. Bott Will See You Now: Exploring AI for Wellbeing with Middle School Students,Randi Williams; Sharifa Alghowinem; Cynthia Breazeal,,,eaai2024.txt
+14,2024,paper,An Effectiveness Study of Teacher-Led AI Literacy Curriculum in K-12 Classrooms,Helen Zhang; Irene Lee; Katherine S. Moore,,,eaai2024.txt
+14,2024,paper,"""Allot?"" is ""A Lot!"" Towards Developing More Generalized Speech Recognition System for Accessible Communication",Grisha Bandodkar; Shyam Agarwal; Athul Krishna Sughosh; Sahilbir Singh; Taeyeong Choi,,,eaai2024.txt
+14,2024,paper,EnColor: Improving Visual Accessibility with a Deep Encoder-Decoder Image Corrector for Color Vision Deficient Individuals,Satyam Goyal; Kavya Sasikumar; Rohan Sheth; Akash Seelam; Taeyeong Choi; Xin Liu,,,eaai2024.txt
+14,2024,paper,GPT4MTS: Prompt-based Large Language Model for Multimodal Time-series Forecasting,Furong Jia; Kevin Wang; Yixiang Zheng; Defu Cao; Yan Liu,,,eaai2024.txt
+14,2024,paper,LERMO: A Novel Web Game for AI-Enhanced Sign Language Recognition,Adilson Medronha; Luís Lima; Janaína Claudio; Lucas S. Kupssinskü; Rodrigo C. Barros,,,eaai2024.txt
+14,2024,paper,"Revitalizing Bahnaric Language through Neural Machine Translation: Challenges, Strategies, and Promising Outcomes",Hoang Nhat Khang Vo; Duc Dong Le; Tran Minh Dat Phan; Tan Sang Nguyen; Quoc Nguyen Pham; Ngoc Oanh Tran; Quang Duc Nguyen; Tran Minh Hieu Vo; Tho Quan,,,eaai2024.txt
+14,2024,paper,Model AI Assignments 2024,Todd W. Neller; Pia Bideau; David Bierbach; Wolfgang Hönig; Nir Lipovetzky; Christian Muise; Lino Coria; Claire Wong; Stephanie Rosenthal; Yu Lu; Ming Gao; Jingjing Zhang,,,eaai2024.txt
+15,2025,paper,Exploring Iterative Enhancement for Improving Learnersourced Multiple-Choice Question Explanations with Large Language Models,Qiming Bao; Juho Leinonen; Alex Yuxuan Peng; Wanjun Zhong; Gaël Gendron; Timothy Pistotti; Alice Huang; Paul Denny; Michael Witbrock; Jiamou Liu,,,eaai2025.txt
+15,2025,paper,Making Transparency Advocates: An Educational Approach Towards Better Algorithmic Transparency in Practice,Andrew Bell; Julia Stoyanovich,,,eaai2025.txt
+15,2025,paper,The Essentials of AI for Life and Society: An AI Literacy Course for the University Community,Joydeep Biswas; Don Fussell; Peter Stone; Kristin Patterson; Kristen Procko; Lea Sabatini; Zifan Xu,,,eaai2025.txt
+15,2025,paper,Developing a Postgraduate Program for AI in Medicine with Kern's Six-Step Curriculum Development Approach in Singapore,Chang Cai; Michelle Jong; Yih Yng Ng; Jo-Anne Elizabeth Manski-Nankervis; Kum Ying Tham; Preman Rajalingam; Boon Keong Ang; Jennifer Anne Cleland; Joseph Sung; Xiuyi Fan,,,eaai2025.txt
+15,2025,paper,Artificial Intelligence for Future Presidents: Teaching AI Literacy to Everyone,Kate Candon; Nicholas C. Georgiou; Rebecca Ramnauth; Jessie Cheung; E. Chandra Fincke; Brian Scassellati,,,eaai2025.txt
+15,2025,paper,Automated Assessment of Student Self-Explanation in Code Comprehension Using Pre-Trained Language Models,Jeevan Chapagain; Vasile Rus,,,eaai2025.txt
+15,2025,paper,Computational Thinking with Computer Vision: Developing AI Competency in an Introductory Computer Science Course,Tahiya Chowdhury,,,eaai2025.txt
+15,2025,paper,AI Toolkit: Libraries and Essays for Exploring the Technology and Ethics Behind AI,Levin Ho; Morgan McErlean; Zehua You; Douglas S. Blank; Lisa Meeden,,,eaai2025.txt
+15,2025,paper,Using Explainable AI and Hierarchical Planning for Outreach with Robots,Rushang Karia; Jayesh Nagpal; Daksh Dobhal; Pulkit Verma; Rashmeet Kaur Nayyar; Naman Shah; Siddharth Srivastava,,,eaai2025.txt
+15,2025,paper,Human-Computer Interaction for AI Systems Design: Reflections on an Online Course on Human-AI Interaction for Professionals,Per Ola Kristensson; Emily Patterson,,,eaai2025.txt
+15,2025,paper,Bridging the AI Gap: Evaluating the Impact of an AI Education Program for Caregivers on Parental Leave,Kristina L. Kupferschmidt; Flora Wan; Juan Carrasquilla Alvarez; Dora Gaviria Castaño; Graham W. Taylor; Sedef Akinli Koçak,,,eaai2025.txt
+15,2025,paper,Can LLMs Reliably Simulate Human Learner Actions? A Simulation Authoring Framework for Open-Ended Learning Environments,Amogh Mannekote; Adam Davies; Jina Kang; Kristy Elizabeth Boyer,,,eaai2025.txt
+15,2025,paper,Comparing Artificial Intelligence Curricula in Canadian and US Universities,Rose Niousha; Lexie Jingruo Guo; Rick Kaifeng Li; Narges Norouzi; Lisa Zhang,,,eaai2025.txt
+15,2025,paper,Using Case Studies to Teach Responsible AI to Industry Practitioners,Julia Stoyanovich; Rodrigo Kreis de Paula; Armanda Lewis; Chloe Zheng,,,eaai2025.txt
+15,2025,paper,We Are AI: Taking Control of Technology,Julia Stoyanovich; Armanda Lewis; Eric Corbett; Lucius E. J. Bynum; Lucas Rosenblatt; Falaah Arif Khan,,,eaai2025.txt
+15,2025,paper,Towards an AI Course Based on Neural Networks,Michael Wollowski,,,eaai2025.txt
+15,2025,paper,Developing Chatbots for Sustainability: Experiential Learning in an Undergraduate Business Course,Dailin Zheng; Yu Chen; Yee Kit Chan; Erica Lai; Leslie J. Albert,,,eaai2025.txt
+15,2025,paper,"""AlphAI"": Teaching AI Algorithms to K12 by Training Learning Robots and Visualizing How It Works",Marie Absalon; Thomas Deneux,,,eaai2025.txt
+15,2025,paper,Designing Characters with AI: An Art & AI Learning Activity,Safinah Arshad Ali; Sara Jakubowicz; Ayat Abodayeh; Amaan Zubairi; Dalal Aldossary; Cynthia Breazeal,,,eaai2025.txt
+15,2025,paper,Understanding K-12 Teachers' Needs for AI Education: A Survey-Based Study,Nazan Bautista; John Femiani; Daniela Inclezan,,,eaai2025.txt
+15,2025,paper,Advancing Research on Equitable AI Education Through a Focus on Implementation: Insights from a Middle School Computer Vision Module Beta-Test,Christina A. Bosch; Mary Cate Gustafson-Quiett; Samar Abu Hegly; Sarah Wharton; John Masla; Lydia Guterman; Calvin Macatantan; Eric Klopfer; Hal Abelson; Cynthia Breazeal,,,eaai2025.txt
+15,2025,paper,Smart Motor: A Low-Cost Hardware and Software Toolkit for Introducing Supervised Machine Learning to Elementary School Students,Tanushree Burman; Milan Dahal; Geling Xu; Chris Rogers; Jennifer L. Cross; Jivko Sinapov,,,eaai2025.txt
+15,2025,paper,Empowering Educators in AI: Insights from Co-Designing an AI Microcredential with and for K-12 Educators,Nicole M. Hutchins; Shan Zhang; Joanne R. Barrett; Maya Israel,,,eaai2025.txt
+15,2025,paper,"""From Unseen Needs to Classroom Solutions"": Exploring AI Literacy Challenges & Opportunities with Project-Based Learning Toolkit in K-12 Education",Hanqi Li; Ruiwei Xiao; Hsuan Nieu; Ying-Jui Tseng; Guan-Ze Liao,,,eaai2025.txt
+15,2025,paper,Shaping AI Interest in Rural Middle Schools with Unplugged Learning: Gender Differences and Teacher Insights,Hansol Lim; Danielle Boulden; Jessica Vandenberg; Veronica Cateté; Wookhee Min; Bradford W. Mott,,,eaai2025.txt
+15,2025,paper,A Versatile Low-Cost Kit for Teaching Novice Learners AI Using Robotics Components and a No-Code Development Playground,Anssi Lin; Anssi Salonen; Nicolas Pope; Henriikka Vartiainen; Matti Tedre,,,eaai2025.txt
+15,2025,paper,Fostering Epistemic Insights into AI Ethics through a Constructionist Pedagogy: An Interdisciplinary Approach to AI Literacy,Ziyan Lin; Yun Dai,,,eaai2025.txt
+15,2025,paper,Supporting AI Literacy Teaching Through the Development of Assessments for Classroom Use,John Masla; Christina A. Bosch; Prerna Ravi; Lydia Guterman; Sarah Wharton; Mary Cate Gustafson-Quiett; Samar Abu Hegly; Calvin Macatantan; Eric Klopfer; Cynthia Breazeal; Hal Abelson,,,eaai2025.txt
+15,2025,paper,Learning About Algorithm Auditing in Five Steps: Scaffolding How High School Youth Can Systematically and Critically Evaluate Machine Learning Applications,Luis Morales-Navarro; Yasmin B. Kafai; Lauren Vogelstein; Evelyn Yu; Danaë Metaxa,,,eaai2025.txt
+15,2025,paper,What Can Youth Learn About Artificial Intelligence and Machine Learning in One Hour? Examining How Hour of Code Activities Address the Five Big Ideas of AI,Luis Morales-Navarro; Yasmin B. Kafai; Eric Yang; Asep Suryana,,,eaai2025.txt
+15,2025,paper,"An XAI Social Media Platform for Teaching K-12 Students AI-Driven Profiling, Clustering, and Engagement-Based Recommending",Nicolas Pope; Juho Kahila; Henriikka Vartiainen; Mohammed Saqr; Sonsoles López-Pernas; Teemu Roos; Jari Laru; Matti Tedre,,,eaai2025.txt
+15,2025,paper,Learning to Think like a Neuron in Middle School,David S. Touretzky; Christina Gardner-McCune; William Hanna; Angela Chen; Neel Pawar,,,eaai2025.txt
+15,2025,paper,AI Chef Trainer: Introducing Students to the Importance of Data in Machine Learning,Saniya Vahedian Movahed; Fred Martin,,,eaai2025.txt
+15,2025,paper,Word2Vec4Kids: Interactive Challenges to Introduce Middle School Students to Word Embeddings,Nathan Wiatrek; Yash Verma; Fred Martin,,,eaai2025.txt
+15,2025,paper,Model AI Assignments 2025,Todd W. Neller; Rasika Bhalerao; Eun Kyung Ko; Vishodana Thamotharan; Lisa Zhang; Sonya Allin; Mahdi Haghifam; Michael Pawliuk; Rutwa Engineer; Florian Shkurti; Cunyan Ma; Daniella DiPaola; Cynthia Breazeal; Loreto Alonzi; Brian Wright; Ali Rivera; Kristin Fasiang; Duri Long; Shruthi Chockkalingam; Giulia Toti; Evan Shieh; Princewill Okoroafor; Thema Monroe-White; Mustafa Haiderbhai; Carolyn Quinlan; Ashwin R. Bharadwaj; Anio Zhang; Rajagopal Venkatesaramani; Sarah Wharton; John Masla; Lydia Guterman; Mary Cate Gustafson-Quiett; Christina A. Bosch; Samar Abu Hegley; Calvin Macatantan; Eric Klopfer; Hal Abelson; Shira Wein; Mercy Wairimu Gachoka; Li-Hsin Chang; Maryam Mirzaei; Mohammad Mahdi Ajallooeian,,,eaai2025.txt
+16,2026,paper,Exploring Cross-Cultural Perspectives on AI Education: Insights from Teachers in Nigeria and the USA,Cornelius Onimisi Adejoro; Oghenemaro Anuyah; Ali Raza; Karla Badillo-Urquiola; Tom Yeh,,,eaai2026.txt
+16,2026,paper,Sound-AI: A Pedagogical Tool for Exploring AI in Audio and Bioacoustic Research,Muhammad Azeem; Hoang D. Nguyen; Rosane Minghim,,,eaai2026.txt
+16,2026,paper,Unplugged Activities on Machine Learning and Their Evaluation Through Mental States Attribution,Matteo Baldoni; Cristina Baroglio; Monica Bucciarelli; Sara Capecchi; Leonardo Castellani; Elena Gandolfi; Francesco Ianì; Elisa Marengo; Roberto Micalizio,,,eaai2026.txt
+16,2026,paper,Bridging the Skills Gap: A Course Model for Modern Generative AI Education,Anya Bardach; Hamilton Murrah,,,eaai2026.txt
+16,2026,paper,Balancing Scaffolding and Autonomy: A Case Study in Designing a Scalable Undergraduate Machine Learning Research Course,Xinyue Chen; Sharon Jessica; Xu Wang; Sindhu Kutty,,,eaai2026.txt
+16,2026,paper,Integrating AI Competencies into Teacher Education Programs,Amy Eguchi; Stacy George; Lucretia Fraga; Nancye Blair Black; Alecia Blackwood; J. Camille Dempsey; G. Sue Kasun,,,eaai2026.txt
+16,2026,paper,Building AI Hardware Expertise: Edge AI Curriculum Design and Implementation in German Universities,Ann-Marie Gursch; Xuanshu Luo; Lilian Hasse; Carsten Trinitis; Ulrike Lucke; Martin Werner; Milos Krstic,,,eaai2026.txt
+16,2026,paper,MAGIC: Multi-Agent Argumentation and Grammar Integrated Critiquer,Joaquín Jordán; Xavier Yin; Melissa Fabros; Gireeja Ranade; Narges Norouzi,,,eaai2026.txt
+16,2026,paper,'What Do Children Think About AI?': Insights and Educational Implications from Primary School Students' Perceptions of AI,Maria Kasinidou; Styliani Kleanthous; Jahna Otterbacher,,,eaai2026.txt
+16,2026,paper,Educating the Public in Artificial Intelligence: Insights from a Large-Scale Course,Maria Kasinidou; Styliani Kleanthous; Jahna Otterbacher; Evgenia Christoforou,,,eaai2026.txt
+16,2026,paper,Brains vs. Algorithms? How Experts and Students See AI-Generated Distractors,Zifeng Liu; Hai Li; Jie Chao; Wanli Xing,,,eaai2026.txt
+16,2026,paper,Analysis of Motivations in Machine Learning Textbooks,Khushi Malik; Amber Richardson; Tingting Zhu; Lisa Zhang,,,eaai2026.txt
+16,2026,paper,Impact of a Data-driven Teaching Approach on 9th Graders Conceptual Understanding of Machine Learning,Erik Marx; Thiemo Leonhardt; Nadine Bergner,,,eaai2026.txt
+16,2026,paper,EduMod-LLM: A Modular Approach for Designing Flexible and Transparent Educational Assistants,Meenakshi Mittal; Rishi Khare; Mihran Miroyan; Chancharik Mitra; Narges Norouzi,,,eaai2026.txt
+16,2026,paper,Effective Strategies for Teaching Machine Learning,Firas Moosvi; Fraida Fund; Varada Kolhatkar; Meiying Qin; Thomas W. Price; Lisa Zhang,,,eaai2026.txt
+16,2026,paper,LeanTutor: Towards a Verified AI Mathematical Proof Tutor,Manooshree Patel; Rayna Bhattacharyya; Thomas Lu; Arnav Mehta; Niels Voss; Narges Norouzi; Gireeja Ranade,,,eaai2026.txt
+16,2026,paper,AI Unplugged: Embodied Interactions for AI Literacy in Higher Education,Jennifer M. Reddig; Scott Moon; Kaitlyn Crutcher; Christopher J. MacLellan,,,eaai2026.txt
+16,2026,paper,Understanding the Effects of GenAI as No-Code Alternative for Teaching Machine Learning Workflows,Martin Strobel,,,eaai2026.txt
+16,2026,paper,Beyond Prompting: AI Safety Education in the Generative AI Era,Phan Xuan Tan; Eiji Kamioka; Van Nguyen,,,eaai2026.txt
+16,2026,paper,AI Scholars Program: Scaling AI Literacy Through K-12 Outreach,Xiaoyi Tian; Yasitha Rajapaksha; Ally Limke; Clara DiMarco; Emily Bryans Dobar; Marnie Hill; Jamie Payton; Tiffany Barnes,,,eaai2026.txt
+16,2026,paper,Large Participation Experiential Learning Activity for Multiagent Systems,Alan Tsang,,,eaai2026.txt
+16,2026,paper,Learning to Use AI for Learning: Teaching Responsible Use of AI Chatbot to K-12 Students Through an AI Literacy Module,Ruiwei Xiao; Xinying Hou; Ying-Jui Tseng; Hsuan Nieu; Guan-Ze Liao; John C. Stamper; Kenneth R. Koedinger,,,eaai2026.txt
+16,2026,paper,The Essentials of AI for Life and Society: A Full-Scale AI Literacy Course Accessible to All,Zifan Xu; Kristen Procko; Michael J. Munje; Kristin Patterson; Lea Sabatini; Joydeep Biswas; Peter Stone,,,eaai2026.txt
+16,2026,paper,Situating Youth Agency in Designing AI & Art Policies,Safinah Arshad Ali; Ayat Abodayeh; Vishesh Kumar; Cynthia Breazeal,,,eaai2026.txt
+16,2026,paper,AI Education Across the Curriculum: Design and Pilot Study of a Cross-Disciplinary Module Set,Jie Chao; Rebecca Ellis; Shiyan Jiang; Daria Smyslova; Qiuqing Li; Amato Nocera; Christy Byrd; Zhen Wu; Carolyn P. Rosé; Stephen Callahan; Dianne O'Grady-Cunniff,,,eaai2026.txt
+16,2026,paper,Beetrap-MC: A Minecraft-Based AI Literacy Tool for Teaching Filter Bubbles to Middle School Students,Erfan Farhadi; Kenneth Fei; Yifan Jiang; Zhen Bai,,,eaai2026.txt
+16,2026,paper,Breakable Machine: A K-12 Classroom Game for Transformative AI Literacy Through Spoofing and eXplainable AI (XAI),Olli Hilke; Nicolas Pope; Juho Kahila; Henriikka Vartiainen; Teemu Roos; Tuomo Parkki; Matti Tedre,,,eaai2026.txt
+16,2026,paper,Games of Representation: Developing Card-Based Activities to Teach About Representation and Bias in AI Datasets,Katherine S. Moore; Helen Zhang; Irene Lee,,,eaai2026.txt
+16,2026,paper,Catching the First Light of Tomorrow: A Hackathon-Based Framework for Introducing High School Students to AI Agents,Long Nguyen; Duc Nguyen; Quan Bui; Dung Phan; Dung Le; Khanh Nguyen; Quynh Vo; Khang Vo; Nam Duong; Anh Dinh; Tri Trinh; Chi Phan; An Nguyen; Thai Nguyen; Dang Le; Quang-Vinh Dang; Tho Quan,,,eaai2026.txt
+16,2026,paper,Bot Blitz: A Scalable Hands-On Workshop for Teaching AI and Robotics Concepts Through Narrative-Driven Problem Solving,Sandra Roach; Karis Boyd-Sinkler; Visrut Sudhakar; Shaundra Daily; Miroslav Pajic; Whitney McCoy,,,eaai2026.txt
+16,2026,paper,Co-Designing Unplugged Learning Activities with K-2 Teachers for Early AI Literacy Education,Jessica Vandenberg; Keisha Bailey; Claire Aguiar; Cecilia Xuning Zhang; Danny Schmidt; Treshonda Rutledge; Bradford W. Mott; Joseph P. Wilson,,,eaai2026.txt
+16,2026,paper,From Embeddings to Chatbots: Playful NLP Activities for Middle School AI Literacy,Jessica Vandenberg; Alex Goslen; Claire Aguiar; Wookhee Min; Veronica Cateté; Bradford W. Mott,,,eaai2026.txt
+16,2026,paper,Speaker Anonymization for Children's Oral Reading Assessment,Sandipan Dhar; Srikanth Raj Chetupalli; Preeti Rao,,,eaai2026.txt
+16,2026,paper,An Explanation-Based Classroom Response System for Real-Time Analysis of Undergraduate Students' Natural Language Explanations,Jordan Esiason; Priyanka Khare; Claire Aguiar; Dan Carpenter; Wookhee Min; Seung Lee; Gamze Ozogul; Xiaoying Zheng; James C. Lester,,,eaai2026.txt
+16,2026,paper,Generalizable and Efficient Automated Scoring with a Knowledge-Distilled Multi-Task Mixture-of-Experts,Luyang Fang; Tao Wang; Ping Ma; Xiaoming Zhai,,,eaai2026.txt
+16,2026,paper,A Dialogue-Based Learning Analytics Framework for Collaborative Game-Based Learning,Yeo Jin Kim; Daeun Hong; Tianshu Wang; Wookhee Min; Snigdha Chaturvedi; Cindy E. Hmelo-Silver; James C. Lester,,,eaai2026.txt
+16,2026,paper,"""Debate Guru"": Honing Public Speaking Skills Among Secondary School Students with AI Tutoring Systems",Zachary Nadan; Nathan Goldberg; Roozbeh Aliabadi; Shuhan Li,,,eaai2026.txt
+16,2026,paper,Explain-from-Stroke: Capturing Invisible Learning Processes Through Handwriting Dynamics Analysis,Ryosuke Nakamoto; Brendan Flanagan; Kohei Nakamura; Hiroaki Ogata,,,eaai2026.txt
+16,2026,paper,Thinking Through the Hands: An Exploratory Study of Hand Movements to Assess Students Problem-Solving in Mechanistic Reasoning Tasks,Harshil Safi; Megha Bansal; Madhu Vadali; Barbara Bruno; Aditi Kothiyal,,,eaai2026.txt
+16,2026,paper,SAGE: A Compositional Multi-Agent LLM Framework with Pedagogical Reasoning for Structured Collaborative Problem Solving,Van-Khanh Tran; Van-Khai Dang; Duc-Huy Nguyen,,,eaai2026.txt
+16,2026,paper,How Does LLM-powered Coding Assistance Shape Incidental Learning? Exploring Cognitive Forcing Strategies in Programming Education,Ba-Thinh Tran-Le; Patrick Thomas; Nicholas M. Stiffler; Thuy Ngoc Nguyen,,,eaai2026.txt
+16,2026,paper,Generative AI as a Cognitive Co-Participant: Disciplinary Modulation of EFL Academic Reading Load and Motivation,Yingqi Wang; Xiaohang Luo,,,eaai2026.txt
+16,2026,paper,AutoSCORE: Enhancing Automated Scoring with Multi-Agent Large Language Models via Structured Component Recognition,Yun Wang; Zhaojun Ding; Xuansheng Wu; Siyue Sun; Ninghao Liu; Xiaoming Zhai,,,eaai2026.txt
+16,2026,paper,"SlideBot: A Multi-Agent Framework for Generating Informative, Reliable, Multi-Modal Presentations",Eric Xie; Danielle Waterfield; Michael Kennedy; Aidong Zhang,,,eaai2026.txt
+16,2026,paper,Graph RAG for Automated Short Answer Grading with Feedback: Bridging Pedagogical Needs and Technical Capabilities,Guoliang Xu; James E. Corter,,,eaai2026.txt
+16,2026,paper,Context Selection and Rewriting for Video-based Educational Question Generation,Mengxia Yu; Bang Nguyen; Olivia Zino; Meng Jiang,,,eaai2026.txt
+16,2026,paper,TacpAgent: Enhancing Student Engagement in Classroom Exercises Through LLM-Generated Feedback,Wanlu Zhang; Jia Zhu; Xi Yang; Weijie Shi; Yue Cui; Xinle Dai; Jiewen Sun,,,eaai2026.txt
+16,2026,paper,Model AI Assignments 2026,Todd W. Neller; Steve Geinitz; Kevin Wang; Zachary Dodds; Nicholas Dodds; Ryan O'Connor; Aimen Taha; Ananta Manoranjan; Saurabh Ray; Deepak Ajwani; Fang Sun; Paul Zhang; Pranav Subbaraman; Yizhou Sun; Lisa Dunlap; Taehan Kim; Deena Sun; Ishir Garg; Mark Ogata; Aakarsh Vermani; Narges Norouzi; Joseph Gonzalez; Varada Kolhatkar,,,eaai2026.txt

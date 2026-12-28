@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,A Happening-Based Encoding for Nonlinear PDDL+ Planning,Daniel Bryce,,,hybridplan2016.txt
+1,2016,paper,A Compilation of the Full PDDL+ Language into SMT,Michael Cashmore; Maria Fox; Derek Long; Daniele Magazzeni,,,hybridplan2016.txt
+1,2016,paper,An Architecture for Hybrid Planning and Execution,Robert P. Goldman; Daniel Bryce; Michael J. S. Pelican; David J. Musliner; Kyungmin Bae,,,hybridplan2016.txt
+1,2016,paper,Planning in Dynamic Environments Through Temporal Logic Monitoring,Bardh Hoxha; Georgios Fainekos,,,hybridplan2016.txt
+1,2016,paper,"Planning, Scheduling and Monitoring for Airport Surface Operations",Robert Morris; Corina S. Pasareanu; Kasper Søe Luckow; Waqar Malik; Hang Ma; T. K. Satish Kumar; Sven Koenig,,,hybridplan2016.txt
+1,2016,paper,Heuristic Planning for PDDL+ Domains,Wiktor Mateusz Piotrowski; Maria Fox; Derek Long; Daniele Magazzeni; Fabio Mercorio,,,hybridplan2016.txt
+1,2016,paper,SMT-Based Reasoning for Uncertain Hybrid Domains,Fedor Shmarov; Paolo Zuliani,,,hybridplan2016.txt
+1,2016,paper,Mixed Propositional Metric Temporal Logic: A New Formalism for Temporal Planning,Son Thanh To; Mark Roberts; Thomas Apker; Benjamin Johnson; David W. Aha,,,hybridplan2016.txt
+1,2016,paper,Explorations of Quantum-Classical Approaches to Scheduling a Mars Lander Activity Problem,Tony T. Tran; Zhihui Wang; Minh Do; Eleanor G. Rieffel; Jeremy Frank; Bryan O'Gorman; Davide Venturelli; J. Christopher Beck,,,hybridplan2016.txt
+1,2016,paper,"Active Control of Marine Vehicles in the Presence of Strong, Dynamic, Uncertain Currents",Martina Troesch; Steve A. Chien; Yi Chao; John D. Farrara,,,hybridplan2016.txt
+1,2016,session,Organizers,,,,hybridplan2016.txt
+1,2016,talk,Organizing committee,Daniele Magazzeni (organizer); Scott Sanner (organizer); Sylvie Thiébaux (organizer),Organizers,,hybridplan2016.txt

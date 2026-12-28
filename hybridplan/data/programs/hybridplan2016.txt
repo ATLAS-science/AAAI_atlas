@@ -1,0 +1,25 @@
+# Planning for Hybrid Systems 2016, held with AAAI 2016
+# source: http://www.aaai.org/Library/Workshops/ws16-12.php (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0148-16-12556/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0177-16-12589/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0192-16-12607/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0196-16-12611/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0207-16-12622/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0221-16-12637/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0226-16-12642/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0247-16-12664/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0250-16-12667/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0256-16-12674/ (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+A Happening-Based Encoding for Nonlinear PDDL+ Planning | Daniel Bryce {Daniel Bryce Dblpbexdadh}
+A Compilation of the Full PDDL+ Language into SMT | Michael Cashmore {Michael Cashmore Dblpbbixcgea}; Maria Fox {Maria Fox Dblpdfxcijf}; Derek Long {Derek Long Dblpfexdhgi}; Daniele Magazzeni {Daniele Magazzeni Dblpbexeghc}
+An Architecture for Hybrid Planning and Execution | Robert P. Goldman {Robert P. Goldman Dblpjdxcecd}; Daniel Bryce {Daniel Bryce Dblpbexdadh}; Michael J. S. Pelican {Michael J. S. Pelican Dblpjjxdgha}; David J. Musliner {David J. Musliner Dblpmxdavidjmusliner}; Kyungmin Bae {Kyungmin Bae Dblpadxhfgh}
+Planning in Dynamic Environments Through Temporal Logic Monitoring | Bardh Hoxha {Bardh Hoxha Dblpbcbxdjfg}; Georgios Fainekos {Georgios Fainekos Dblpdexedbe}
+Planning, Scheduling and Monitoring for Airport Surface Operations | Robert Morris {Robert Morris Dblpdcxcehcyb}; Corina S. Pasareanu {Corina S. Pasareanu Dblpadxedgi}; Kasper Søe Luckow {Kasper Søe Luckow Dblpbdxbbfcg}; Waqar Malik {Waqar Malik Dblpcbxccji}; Hang Ma {Hang Ma Dblpedxhbhfyb}; T. K. Satish Kumar {T. K. Satish Kumar Dblpccxgjdf}; Sven Koenig {Sven Koenig Dblpkxsvenkoenig}
+Heuristic Planning for PDDL+ Domains | Wiktor Mateusz Piotrowski {Wiktor Mateusz Piotrowski Dblpbhixifhb}; Maria Fox {Maria Fox Dblpdfxcijf}; Derek Long {Derek Long Dblpfexdhgi}; Daniele Magazzeni {Daniele Magazzeni Dblpbexeghc}; Fabio Mercorio {Fabio Mercorio Dblpgjxhfga}
+SMT-Based Reasoning for Uncertain Hybrid Domains | Fedor Shmarov {Fedor Shmarov Dblpbehxfdce}; Paolo Zuliani {Paolo Zuliani Dblpjdxfaga}
+Mixed Propositional Metric Temporal Logic: A New Formalism for Temporal Planning | Son Thanh To {Son Thanh To Dblpbhxhfgb}; Mark Roberts {Mark Roberts Dblphfxffbg}; Thomas Apker {Thomas Apker Dblpbfdxhejb}; Benjamin Johnson {Benjamin Johnson Dblpiexcbcgyd}; David W. Aha {David W. Aha Dblpcfxffh}
+Explorations of Quantum-Classical Approaches to Scheduling a Mars Lander Activity Problem | Tony T. Tran {Tony T. Tran Dblpbbgxjcie}; Zhihui Wang {Zhihui Wang Dblpgfxchejybc}; Minh Do {Minh Do Dblpbedxcaeb}; Eleanor G. Rieffel {Eleanor G. Rieffel Dblpgfxbdef}; Jeremy Frank {Jeremy Frank Dblpdcxgh}; Bryan O'Gorman {Bryan O'Gorman Dblpbejxchgf}; Davide Venturelli {Davide Venturelli Dblpbejxbcdg}; J. Christopher Beck {J. Christopher Beck Dblpedxcbgf}
+Active Control of Marine Vehicles in the Presence of Strong, Dynamic, Uncertain Currents | Martina Troesch {Martina Troesch Dblpbgfxdcfj}; Steve A. Chien {Steve A. Chien Dblpcxsteveachien}; Yi Chao {Yi Chao Dblpdexfedj}; John D. Farrara {John D. Farrara Dblpjixfcei}
+@session Organizers |
+@talk Organizing committee | Daniele Magazzeni {Daniele Magazzeni Dblpbexeghc} [organizer]; Scott Sanner {Scott Sanner Dblpiixddhe} [organizer]; Sylvie Thiébaux {Sylvie Thiébaux Dblpgexdbac} [organizer]

@@ -1,0 +1,310 @@
+# AAAI 1994
+# source: https://dblp.org/db/conf/aaai/ (dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# GAP: no sessions (the proceedings list the papers only).
+# GAP: no session chairs.
+# listed twice, kept once: Exploiting the Ordering of Observed Problem-Solving Steps for Knowledge Base Refinement: An Apprenticeship Approach
+# listed twice, kept once: HIPAIR: Interactive Mechanism Analysis and Design Using Configuration Spaces
+Criticism, Culture, and the Automatic Generation of Artworks | Lee Spector {Lee Spector Dblpgixede}; Adam Alpern {Adam Alpern Dblpgixghfi}
+Research Problems in the Use of a Shallow Artificial Intelligence Model of Personality and Emotion | Clark Elliot {Clark Elliot Dblpgdxdhhi}
+CHATTERBOTS, TINYMUDS, and the Turing Test: Entering the Loebner Prize Competition | Michael L. Mauldin {Michael L. Mauldin Dblpcdxbbgf}
+Social Interaction: Multimodal Conversation with Social Agents | Katashi Nagao {Katashi Nagao Dblpdexffcf}; Akikazu Takeuchi {Akikazu Takeuchi Dblpjdxbiji}
+Experience-Aided Diagnosis for Complex Devices | Michel P. Féret {Michel P. Féret Dblpbbxbgcg}; Janice I. Glasgow {Janice I. Glasgow Dblpgxjaniceiglasgow}
+Heuristic Harvesting of Information for Case-Based Argument | Edwina L. Rissland {Edwina L. Rissland Dblprxedwinalrissland}; David B. Skalak {David B. Skalak Dblpgcxbejd}; M. Timur Friedman {M. Timur Friedman Dblpgcxgaj}
+Case-Based Acquisition of User Preferences for Solution Improvement in Ill-Structured Domains | Katia P. Sycara {Katia P. Sycara Dblpsxkatiapsycara}; Kazuo Miyashita {Kazuo Miyashita Dblphjxfjjj}
+Towards More Creative Case-Based Design Systems | Linda M. Wills {Linda M. Wills Dblpjfxehgc}; Janet L. Kolodner {Janet L. Kolodner Dblpkxjlkolodner}
+Retrieving Semantically Distant Analogies with Knowledge-Directed Spreading Activation | Michael Wolverton {Michael Wolverton Dblpfgxddab}; Barbara Hayes-Roth {Barbara Hayes-Roth Dblphxbarbarahayesroth}
+A Reading Agent | Tamitha Carpenter {Tamitha Carpenter Dblphixeded}; Richard Alterman {Richard Alterman Dblpfixbcde}
+The Capacity of Convergence-Zone Episodic Memory | Mark Moll {Mark Moll Dblpedxebfe}; Risto Miikkulainen {Risto Miikkulainen Dblpmxristomiikkulainen}; Jonathan Abbey {Jonathan Abbey Dblphbxggaa}
+A Model of Creative Understanding | Kenneth Moorman {Kenneth Moorman Dblpbaxbfid}; Ashwin Ram {Ashwin Ram Dblprxashwinram}
+Ordering Relations in Human and Machine Planning | Lee Spector {Lee Spector Dblpgixede}; Mary Jo Rattermann {Mary Jo Rattermann Dblpebxcdbd}; Kristen Prentice {Kristen Prentice Dblpeaxfjed}
+Experimentally Evaluating Communicative Strategies: The Effect of the Task | Marilyn A. Walker {Marilyn A. Walker Dblpwxmarilynawalker}
+Automated Accompaniment of Musical Ensembles | Lorin Grubb {Lorin Grubb Dblpiexddef}; Roger B. Dannenberg {Roger B. Dannenberg Dblpfjxgebe}
+Auditory Stream Segregation in Auditory Scene Analysis with a Multi-Agent System | Tomohiro Nakatani {Tomohiro Nakatani Dblpdixfbhj}; Hiroshi G. Okuno {Hiroshi G. Okuno Dblpajxcccc}; Takeshi Kawabata {Takeshi Kawabata Dblpjjxfefg}
+Simulating Creativity in Jazz Performance | Geber L. Ramalho {Geber L. Ramalho Dblpbdxdgif}; Jean-Gabriel Ganascia {Jean-Gabriel Ganascia Dblpgxjgganascia}
+The Synergy of Music Theory and Al: Learning Multi-Level Expressive Interpretation | Gerhard Widmer {Gerhard Widmer Dblpwxgerhardwidmer}
+Knowledge Representation for Video | Marc Davis {Marc Davis Dblpbfxdfdi}
+Semi-Autonomous Animated Actors | Steve Strassmann {Steve Strassmann Dblpcexehbi}
+Rule Based Updates on Simple Knowledge Bases | Chitta Baral {Chitta Baral Dblpbxchittabaral}
+Recovering Software Specifications with Inductive Logic Programming | William W. Cohen {William W. Cohen Dblpcxwwcohen}
+Can We Enforce Full Compositionality in Uncertainty Calculi? | Didier Dubois {Didier Dubois Dblpdxdidierdubois}; Henri Prade {Henri Prade Dblppxhenriprade}
+An Empirical Evaluation of Knowledge Compilation by Theory Approximation | Henry A. Kautz {Henry A. Kautz Dblpkxhenryakautz}; Bart Selman {Bart Selman Dblpsxbartselman}
+ModGen: Theorem Proving by Model Generation | Sun Kim {Sun Kim Dblpfdxbbbe}; Hantao Zhang {Hantao Zhang Dblpchxcbbgyb}
+Small is Beautiful: A Brute-Force Approach to Learning First-Order Formulas | Steven Minton {Steven Minton Dblpmxsminton}; Ian Underwood {Ian Underwood Dblpjixbafa}
+Avoiding Tests for Subsumption | Anavai Ramesh {Anavai Ramesh Dblpbgxdffa}; Neil V. Murray {Neil V. Murray Dblpmxneilvmurray}
+On Kernel Rule's and Prime Implicants | Ron Rymon {Ron Rymon Dblpjaxfhef}
+Using Hundreds of Workstations to Solve First-Order Logic Problems | Alberto Maria Segre {Alberto Maria Segre Dblpcaaxhjcd}; David B. Sturgill {David B. Sturgill Dblpijxfebf}
+Termination Analysis of OPS5 Expert Systems | Hsiu-yen Tsai {Hsiu-yen Tsai Dblpbbxgdhe}; Albert Mo Kim Cheng {Albert Mo Kim Cheng Dblpcxamkcheng}
+Refining the Structure of Terminological Systems: Terminology = Schema + Views | Martin Buchheit {Martin Buchheit Dblpjhxfdbf}; Werner Nutt {Werner Nutt Dblpnxwernernutt}; Francesco M. Donini {Francesco M. Donini Dblpdxfrancescomdonini}; Andrea Schaerf {Andrea Schaerf Dblphdxcigb}
+Boosting the Correspondence between Description Logics and Propositional Dynamic Logics | Giuseppe De Giacomo {Giuseppe De Giacomo Dblpgxgdgiacomo}; Maurizio Lenzerini {Maurizio Lenzerini Dblplxmlenzerini}
+A Description Classifier for the Predicate Calculus | Robert M. MacGregor {Robert M. MacGregor Dblpjjxegfi}
+Forming Beliefs about a Changing World | Fahiem Bacchus {Fahiem Bacchus Dblpbxfahiembacchus}; Adam J. Grove {Adam J. Grove Dblpicxbcfg}; Joseph Y. Halpern {Joseph Y. Halpern Dblphxjosephyhalpern}; Daphne Koller {Daphne Koller Dblpkxdaphnekoller}
+Probabilistic Evaluation of Counterfactual Queries | Alexander Balke {Alexander Balke Dblpccxedai}; Judea Pearl {Judea Pearl Dblppxjudeapearl}
+Symbolic Causal Networks | Adnan Darwiche {Adnan Darwiche Dblppxadarwiche}; Judea Pearl {Judea Pearl Dblppxjudeapearl}
+Causal Default Reasoning: Principles and Algorithms | Hector Geffner {Hector Geffner Dblpgxhectorgeffner}
+Testing Physical Systems | Peter Struss {Peter Struss Dblpsxpeterstruss}
+Abstraction in Bayesian Belief Networks and Automatic Discovery from Past Inference Sessions | Wai Lam {Wai Lam Dblpeixbhah}
+Noise and Uncertainty Management in Intelligent Data Modeling | Xiaohui Liu {Xiaohui Liu Dblpiaxji}; Gongxian Cheng {Gongxian Cheng Dblpdcxfafc}; John Xingwang Wu {John Xingwang Wu Dblpidxeejd}
+Markov Chain Monte-Carlo Algorithms for the Calculation of Dempster-Shafer Belief | Serafín Moral {Serafín Moral Dblphdxddbc}; Nic Wilson {Nic Wilson Dblpaaxdjfg}
+Focusing on the Most Important Explanations: Decision-Theoretic Horn Abduction | Paul O'Rorke {Paul O'Rorke Dblpcaxgcdj}
+The Emergence of Ordered Belief from Initial Ignorance | Paul Snow {Paul Snow Dblpijxfigi}
+The Hazards of Fancy Backtracking | Andrew B. Baker {Andrew B. Baker Dblpdgxegif}
+Dead-End Driven Learning | Daniel Frost {Daniel Frost Dblpchxcibc}; Rina Dechter {Rina Dechter Dblpdxrdechter}
+In Search of the Best Constraint Satisfaction Search | Daniel Frost {Daniel Frost Dblpchxcibc}; Rina Dechter {Rina Dechter Dblpdxrdechter}
+Solution Reuse in Dynamic Constraint Satisfaction Problems | Gérard Verfaillie {Gérard Verfaillie Dblpiixccbd}; Thomas Schiex {Thomas Schiex Dblpihxgiei}
+Weak-Commitment Search for Solving Constraint Satisfaction Problems | Makoto Yokoo {Makoto Yokoo Dblpdcxcebg}
+Planning from First Principles for Geometric Constraint Satisfaction | Sanjay Bhansali {Sanjay Bhansali Dblpaaxegaj}; Glenn A. Kramer {Glenn A. Kramer Dblpgaxeejd}
+GENET: A Connectionist Architecture for Solving Constraint Satisfaction Problems by Iterative Improvement | Andrew J. Davenport {Andrew J. Davenport Dblpgixfeee}; Edward P. K. Tsang {Edward P. K. Tsang Dblpbixdgcf}; Chang J. Wang {Chang J. Wang Dblpbfxfeja}; Kangmin Zhu {Kangmin Zhu Dblpjaxciia}
+Expected Gains from Parallelizing Constraint Solving for Hard Problems | Tad Hogg {Tad Hogg Dblpbbxecjj}; Colin P. Williams {Colin P. Williams Dblphgxfbhi}
+Noise Strategies for Improving Local Search | Bart Selman {Bart Selman Dblpsxbartselman}; Henry A. Kautz {Henry A. Kautz Dblpkxhenryakautz}; Bram Cohen {Bram Cohen Dblpjdxbhih}
+Improving Repair-Based Constraint Satisfaction Methods by Value Propagation | Nobuhiro Yugami {Nobuhiro Yugami Dblpeaxbjec}; Yuiko Ohta {Yuiko Ohta Dblpfgxgage}; Hirotaka Hara {Hirotaka Hara Dblpcbxeeih}
+An Approach to Multiply Segmented Constraint Satisfaction Problems | Randall A. Helzerman {Randall A. Helzerman Dblpfcxdedj}; Mary P. Harper {Mary P. Harper Dblphxmpharper}
+Reasoning about Temporal Relations: A Maximal Tractable Subclass of Allen's Interval Algebra | Bernhard Nebel {Bernhard Nebel Dblpnxbernhardnebel}; Hans-Jürgen Bürckert {Hans-Jürgen Bürckert Dblpbxhjburckert}
+A Filtering Algorithm for Constraints of Difference in CSPs | Jean-Charles Régin {Jean-Charles Régin Dblpcaxgjbi}
+On the Inherent Level of Local Consistency in Constraint Networks | Peter van Beek {Peter van Beek Dblpbxpetervanbeek}
+Divide and Conquer in Multi-Agent Planning | Eithan Ephrati {Eithan Ephrati Dblpfexehhj}; Jeffrey S. Rosenschein {Jeffrey S. Rosenschein Dblprxjeffreysrosenschein}
+Progressive Negotiation for Resolving Conflicts among Distributed Heterogeneous Cooperating Agents | Taha Khedro {Taha Khedro Dblpfgxgdei}; Michael R. Genesereth {Michael R. Genesereth Dblpgxmrgenesereth}
+A Collaborative Parametric Design Agent | Daniel Kuokka {Daniel Kuokka Dblpfexgjce}; Brian Livezey {Brian Livezey Dblpghxehfa}
+Exploiting Meta-Level information in a Distributed Scheduling System | Daniel E. Neiman {Daniel E. Neiman Dblpabxgbif}; David W. Hildum {David W. Hildum Dblpidxbehe}; Victor R. Lesser {Victor R. Lesser Dblplxvrlesser}; Tuomas Sandholm {Tuomas Sandholm Dblpsxtuomassandholm}
+A Computational Market Model for Distributed Configuration Design | Michael P. Wellman {Michael P. Wellman Dblpwxmichaelpwellman}
+Emergent Coordination through the Use of Cooperative State-Changing Rules | Claudia V. Goldman {Claudia V. Goldman Dblpgfxfdh}; Jeffrey S. Rosenschein {Jeffrey S. Rosenschein Dblprxjeffreysrosenschein}
+Forming Coalitions in the Face of Uncertain Rewards | Steven P. Ketchpel {Steven P. Ketchpel Dblpafxbcj}
+The Impact of Locality and Authority on Emergent Conventions: Initial Observations | James E. Kittock {James E. Kittock Dblpggxeebi}
+Learning to Coordinate without Sharing Information | Sandip Sen {Sandip Sen Dblpbjxbaae}; Mahendra Sekaran {Mahendra Sekaran Dblpaixbhid}; John Hale {John Hale Dblphgxcabh}
+Coalition, Cryptography, and Stability: Mechanisms for Coalition Formation in Task Oriented Domains | Gilad Zlotkin {Gilad Zlotkin Dblpbdxchcc}; Jeffrey S. Rosenschein {Jeffrey S. Rosenschein Dblprxjeffreysrosenschein}
+An Experiment in the Design of Software Agents | Henry A. Kautz {Henry A. Kautz Dblpkxhenryakautz}; Bart Selman {Bart Selman Dblpsxbartselman}; Michael H. Coen {Michael H. Coen Dblpcxmichaelhcoen}; Steven P. Ketchpel {Steven P. Ketchpel Dblpafxbcj}; Chris Ramming {Chris Ramming Dblpiexdfja}
+Collaborative Interface Agents | Yezdi Lashkari {Yezdi Lashkari Dblpfixfegh}; Max Metral {Max Metral Dblpefxha}; Pattie Maes {Pattie Maes Dblpmxpattiemaes}
+Combining Left and Right Unlinking for Matching a Large Number of Learned Rules | Robert B. Doorenbos {Robert B. Doorenbos Dblpeexeihj}
+Discovering Procedural Executions of Rule-Based Programs | David Gadbois {David Gadbois Dblpcjxcgjd}; Daniel P. Miranker {Daniel P. Miranker Dblpmxdpmiranker}
+Mechanisms for Efficiency in Blackboard Systems | Micheal Hewett {Micheal Hewett Dblphxmichealhewett}; Rattikorn Hewett {Rattikorn Hewett Dblpegxbche}
+Model-Based Automated Generation of User Interfaces | Angel R. Puerta {Angel R. Puerta Dblpiaxgdci}; Henrik Eriksson {Henrik Eriksson Dblpjdxeibb}; John H. Gennari {John H. Gennari Dblpcexbadi}; Mark A. Musen {Mark A. Musen Dblpjbxfcbi}
+The Relationship between Architectures and Example-Retrieval Times | Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}; Naoya Nisiyama {Naoya Nisiyama Dblpefxcafc}; Hitoshi Iida {Hitoshi Iida Dblpebxfegf}
+An Instructional Environment for Practicing Argumentation Skills | Vincent Aleven {Vincent Aleven Dblpfaxjae}; Kevin D. Ashley {Kevin D. Ashley Dblpdjxbedj}
+Tailoring Retrieval to Support Case-Based Teaching | Robin D. Burke {Robin D. Burke Dblpfixcddh}; Alex Kass {Alex Kass Dblpfhxdfdi}
+Situated Plan Attribution for Intelligent Tutoring | Randall W. Hill Jr. {Randall W. Hill Jr. Dblpfjxdgig}; W. Lewis Johnson {W. Lewis Johnson Dblpfhxeced}
+Learning from Highly Flexible Tutorial Instruction | Scott B. Huffman {Scott B. Huffman Dblpaixcghi}; John E. Laird {John E. Laird Dblplxjohnelaird}
+Case-Based Retrieval Interface Adapted to Customer-Initiated Dialogues in Help Desk Operations | Hideo Shimazu {Hideo Shimazu Dblpgbxgdih}; Akihiro Shibata {Akihiro Shibata Dblpdexgdhe}; Katsumi Nihei {Katsumi Nihei Dblpafxgiff}
+Knowledge Refinement in a Reflective Architecture | Yolanda Gil {Yolanda Gil Dblpiixcgig}
+A User Interface for Knowledge Acquisition From Video | Henry Lieberman {Henry Lieberman Dblpdjxdaac}
+Building Non-Brittle Knowledge-Acquisition Tools | Jay T. Runkel {Jay T. Runkel Dblpefxcdgd}; William P. Birmingham {William P. Birmingham Dblpgjxbjcj}
+The Acquisition, Analysis and Evaluation of Imprecise Requirements for Knowledge-Based Systems | John Yen {John Yen Dblpggxdbai}; Xiaoqing Frank Liu {Xiaoqing Frank Liu Dblpeixcfbi}; Swee Hor Teh {Swee Hor Teh Dblpdjxfbfc}
+Extracting Viewpoints from Knowledge Bases | Liane Acker {Liane Acker Dblpdixeiii}; Bruce W. Porter {Bruce W. Porter Dblphexbahh}
+Using Induction to Refine Information Retrieval Strategies | Catherine Baudin {Catherine Baudin Dblpbexgcjb}; Barney Pell {Barney Pell Dblpfdxbcea}; Smadar Kedar {Smadar Kedar Dblpghxggjg}
+Formalizing Ontological Commitment | Nicola Guarino {Nicola Guarino Dblpgfxghhi}; Massimiliano Carrara {Massimiliano Carrara Dblpffxbdfa}; Pierdaniele Giaretta {Pierdaniele Giaretta Dblpjcxccec}
+Exploiting the Ordering of Observed Problem-Solving Steps for Knowledge Base Refinement: An Apprenticeship Approach | Steven K. Donoho {Steven K. Donoho Dblpchxdiii}; David C. Wilkins {David C. Wilkins Dblpidxhfe}
+Improving Learning Performance Through Rational Resource Allocation | Jonathan Gratch {Jonathan Gratch Dblphbxdjbb}; Steve A. Chien {Steve A. Chien Dblpcxsteveachien}; Gerald DeJong {Gerald DeJong Dblpahxbcjj}
+Learning Explanation-Based Search Control Rules for Partial Order Planning | Suresh Katukam {Suresh Katukam Dblpabxeajh}; Subbarao Kambhampati {Subbarao Kambhampati Dblpkxskambhampati}
+Creating Abstractions Using Relevance Reasoning | Alon Y. Levy {Alon Y. Levy Dblphxalonyhalevy}
+Flexible Strategy Learning: Analogical Replay of Problem Solving Episodes | Manuela M. Veloso {Manuela M. Veloso Dblpvxmanuelamveloso}
+Branching on Attribute Values in Decision Tree Generation | Usama M. Fayyad {Usama M. Fayyad Dblpfxusamamfayyad}
+Induction of Multivariate Regression Trees for Design Optimization | B. Forouraghi {B. Forouraghi Dblpfcxdd}; L. W. Schmerr {L. W. Schmerr Dblpfbxcbbg}; G. M. Prabhu {G. M. Prabhu Dblpdaxgbah}
+Bottom-Up Induction of Oblivious Read-Once Decision Graphs: Strengths and Limitations | Ron Kohavi {Ron Kohavi Dblpkxronkohavi}
+Learning Decision Lists Using Homogeneous Rules | Richard B. Segal {Richard B. Segal Dblphgxjaff}; Oren Etzioni {Oren Etzioni Dblpexoetzioni}
+Decision Tree Pruning: Biased or Optimal? | Sholom M. Weiss {Sholom M. Weiss Dblpwxsholommweiss}; Nitin Indurkhya {Nitin Indurkhya Dblpijxdcgd}
+An Implemented Model of Punning Riddles | Kim Binsted {Kim Binsted Dblpjcxhadh}; Graeme Ritchie {Graeme Ritchie Dblpadxbigd}
+Bootstrapping Training-Data Representations for Inductive Learning: A Case Study in Molecular Biology | Haym Hirsh {Haym Hirsh Dblphxhaymhirsh}; Nathalie Japkowicz {Nathalie Japkowicz Dblpjxnjapkowicz}
+A Discovery System for Trigonometric Functions | Tsuyoshi Murata {Tsuyoshi Murata Dblphhxbhad}; Masami Mizutani {Masami Mizutani Dblphjxehja}; Masamichi Shimura {Masamichi Shimura Dblpihxebad}
+Compositional Instance-Based Learning | Patrick S. Broos {Patrick S. Broos Dblpajxeiei}; Karl Branting {Karl Branting Dblpbxkarlbranting}
+Learning to Recognize Promoter Sequences in E. coli by Modeling Uncertainty in the Training Data | Steven W. Norton {Steven W. Norton Dblpfdxcefh}
+Inductive Learning For Abductive Diagnosis | Cynthia A. Thompson {Cynthia A. Thompson Dblpchxcahb}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+Learning Fault-Tolerant Speech Parsing with SCREEN | Stefan Wermter {Stefan Wermter Dblpadxdjbe}; Volker Weber {Volker Weber Dblpgaxdjcd}
+Pac-Learning Nondeterminate Clauses | William W. Cohen {William W. Cohen Dblpcxwwcohen}
+Learning to Reason | Roni Khardon {Roni Khardon Dblpgcxbhij}; Dan Roth {Dan Roth Dblprxdanroth}
+Catching a Baseball: A Reinforcement Learning Perspective Using a Neural Network | Rajarshi Das {Rajarshi Das Dblpbfxccag}; Sreerupa Das {Sreerupa Das Dblphaxfcaf}
+Incorporating Advice into Agents that Learn from Reinforcements | Richard Maclin {Richard Maclin Dblpghxhaag}; Jude W. Shavlik {Jude W. Shavlik Dblpsxjudewshavlik}
+Reinforcement Learning Algorithms for Average-Payoff Markovian Decision Processes | Satinder P. Singh {Satinder Singh Dblpajxdafi}
+Using Knowledge Acquisition and Representation Tools to Support Scientific Communities | Brian R. Gaines {Brian R. Gaines Dblpgxbrianrgaines}; Mildred L. G. Shaw {Mildred L. G. Shaw Dblpdbxbbg}
+Talking About AI: Socially Defined Linguistic Subcontexts in AI | Amy M. Steier {Amy M. Steier Dblpiaxghde}; Richard K. Belew {Richard K. Belew Dblpbxrkbelew}
+Some Advances in Transformation-Based Part of Speech Tagging | Eric Brill {Eric Brill Dblpbixdghh}
+Context-Sensitive Statistics For Improved Grammatical Language Models | Eugene Charniak {Eugene Charniak Dblpcxecharniak}; Glenn Carroll {Glenn Carroll Dblpiixbdbc}
+Toward the Essential Nature of Statistical Knowledge in Sense Resolution | Jill Fain Lehman {Jill Fain Lehman Dblpadxcdib}
+A Probabilistic Algorithm for Segmenting Non-Kanji Japanese Strings | Virginia Teller {Virginia Teller Dblpgbxfaag}; Eleanor Olds Batchelder {Eleanor Olds Batchelder Dblpaexeegf}
+Inducing Deterministic Prolog Parsers from Treebanks: A Machine Learning Approach | John M. Zelle {John M. Zelle Dblpafxgacb}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+The Ups and Downs of Lexical Acquisition | Peter M. Hastings {Peter M. Hastings Dblpiexfgcc}; Steven L. Lytinen {Steven L. Lytinen Dblpdhxdfjj}
+Lexical Acquisition in the Presence of Noise and Homonymy | Jeffrey Mark Siskind {Jeffrey Mark Siskind Dblpejxfddb}
+Kalos - A System for Natural Language Generation with Revision | Ben E. Cline {Ben E. Cline Dblpgaxbhac}; Jane Terry Nutter {Jane Terry Nutter Dblpcbxeaaa}
+Building a Large-Scale Knowledge Base for Machine Translation | Kevin Knight {Kevin Knight Dblphhxbgba}; Steve K. Luk {Steve K. Luk Dblpchxchha}
+Automated Postediting of Documents | Kevin Knight {Kevin Knight Dblphhxbgba}; Ishwar Chander {Ishwar Chander Dblpjdxbcdg}
+A Prototype Reading Coach that Listens | Jack Mostow {Jack Mostow Dblpmxjackmostow}; Steven F. Roth {Steven F. Roth Dblpbfxbfaf}; Alexander G. Hauptmann {Alexander G. Hauptmann Dblphxalexanderghauptmann}; Matthew Kane {Matthew Kane Dblpjfxfhhi}
+Visual Semantics: Extracting Visual information from Text Accompanying Pictures | Rohini K. Srihari {Rohini K. Srihari Dblpfjxgihh}; Debra T. Burhans {Debra T. Burhans Dblphixeihd}
+A Plan-Based Model for Response Generation in Collaborative Task-Oriented Dialogues | Jennifer Chu-Carroll {Jennifer Chu-Carroll Dblpgjxeejc}; Sandra Carberry {Sandra Carberry Dblpiexbbga}
+Classifying Cue Phrases in Text and Speech Using Machine Learning | Diane J. Litman {Diane J. Litman Dblplxdianejlitman}
+An Artificial Discourse Language for Collaborative Negotiation | Candace L. Sidner {Candace L. Sidner Dblpifxgahe}
+Emergent Linguistic Rules from inducing Decision Trees: Disambiguating Discourse Clue Words | Eric V. Siegel {Eric V. Siegel Dblpdixfbfa}; Kathleen R. McKeown {Kathleen R. McKeown Dblpmxkathleenmckeown}
+Corpus-Driven Knowledge Acquisition for Discourse Analysis | Stephen Soderland {Stephen Soderland Dblpjfxdeja}; Wendy G. Lehnert {Wendy G. Lehnert Dblplxwendyglehnert}
+Principled Multilingual Grammars for Large Corpora | Sharon Flank {Sharon Flank Dblpjdxeacb}; Paul Krause {Paul Krause Dblpeaxgaci}; Carol Van Ess-Dykema {Carol Van Ess-Dykema Dblpaexgefa}
+L* Parsing: A General Framework for Syntactic Analysis of Natural Language | Eric K. Jones {Eric K. Jones Dblphhxcdab}; Linton M. Miller {Linton M. Miller Dblpdgxegaf}
+Unclear Distinctions Lead to Unnecessary Shortcomings: Examining the Rule versus Fact, Role versus Filler, and Type versus Predicate Distinctions from a Connectionist Representation and Reasoning Perspective | Venkat Ajjanagadde {Venkat Ajjanagadde Dblpcfxffhb}
+Associative Memory in an Immune-Based System | Claude J. Gibert {Claude J. Gibert Dblpchbxdbgd}; Tom Routen {Tom Routen Dblpefxgcii}
+Parsing Embedded Clauses with Distributed Neural Networks | Risto Miikkulainen {Risto Miikkulainen Dblpmxristomiikkulainen}; Dennis Bijwaard {Dennis Bijwaard Dblpaexbjii}
+Spurious Symptom Reduction in Fault Monitoring Using a Neural Network and Knowledge Base Hybrid System | Roger M. Records {Roger M. Records Dblpbixdbff}; Jai J. Choi {Jai J. Choi Dblpgdxgjdb}
+Learning to Learn: Automatic Adaptation of Learning Bias | Steve G. Romaniuk {Steve G. Romaniuk Dblpadxffj}
+Neural Programming Language | Hava T. Siegelmann {Hava T. Siegelmann Dblpsxhavatsiegelmann}
+Multi-Recurrent Networks for Traffic Forecasting | Claudia Ulbricht {Claudia Ulbricht Dblphcxjgj}
+Knowledge Matrix - An Explanation & Knowledge Refinement Facility for a Rule Induced Neural Network | Daniel S. Yeung {Daniel S. Yeung Dblpdgxijg}; Hank-Shun Fong {Hank-Shun Fong Dblpihxggch}
+Epsilon-Transformation: Exploiting Phase Transitions to Solve Combinatorial Optimization Problems Initial Results | Weixiong Zhang {Weixiong Zhang Dblpfbxccie}; Joseph C. Pemberton {Joseph C. Pemberton Dblpgfxefei}
+A Preference-Based Approach to Default Reasoning: Preliminary Report | James P. Delgrande {James P. Delgrande Dblpdxjamespdelgrande}
+On the Relation between the Coherence and Foundations Theories of Belief Revision | Alvaro del Val {Alvaro del Val Dblpvxalvarodelval}
+Conditional Logics of Belief Change | Nir Friedman {Nir Friedman Dblpigxcej}; Joseph Y. Halpern {Joseph Y. Halpern Dblphxjosephyhalpern}
+Incremental Recompilation of Knowledge | Goran Gogic {Goran Gogic Dblpehxddef}; Christos H. Papadimitriou {Christos H. Papadimitriou Dblppxchpapadimitriou}; Martha Sideri {Martha Sideri Dblpggxcbfc}
+Qualitative Decision Theory | Sek-Wah Tan {Sek-Wah Tan Dblpgjxdiie}; Judea Pearl {Judea Pearl Dblppxjudeapearl}
+Soundness and Completeness of a Logic Programming Approach to Default Logic | Grigoris Antoniou {Grigoris Antoniou Dblpaxgrigorisantoniou}; Elmar Langetepe {Elmar Langetepe Dblphgxffja}
+Reasoning about Priorities in Default Logic | Gerhard Brewka {Gerhard Brewka Dblpbxgerhardbrewka}
+Is Intractability of Non-Monotonic Reasoning a Real Drawback? | Marco Cadoli {Marco Cadoli Dblpcxmarcocadoli}; Francesco M. Donini {Francesco M. Donini Dblpdxfrancescomdonini}; Marco Schaerf {Marco Schaerf Dblpaaxcjgd}
+A Knowledge Representation Framework Based on Autoepistemic Logic of Minimal Beliefs | Teodor C. Przymusinski {Teodor C. Przymusinski Dblppxtcprzymusinski}
+A New Approach to Tracking 3D Objects in 2D Image Sequences | Michael Chan {Michael Chan Dblphdxgabayb}; Dimitris N. Metaxas {Dimitris N. Metaxas Dblpmxdnmetaxas}; Sven J. Dickinson {Sven J. Dickinson Dblpdxsvenjdickinson}
+Automatic Symbolic Traffic Scene Analysis Using Belief Networks | Timothy Huang {Timothy Huang Dblpiixdhh}; Daphne Koller {Daphne Koller Dblpkxdaphnekoller}; Jitendra Malik {Jitendra Malik Dblpfixcjee}; Gary H. Ogasawara {Gary H. Ogasawara Dblpeixeeag}; Bobby S. Rao {Bobby S. Rao Dblpbcaxfghh}; Stuart Russell {Stuart Russell Dblprxsjrussell}; Joseph Weber {Joseph Weber Dblpijxfaia}
+Sensible Decisions: Toward a Theory of Decision-Theoretic Information Invariants | Keiji Kanazawa {Keiji Kanazawa Dblpggxcbbf}
+Topological Mapping for Mobile Robots Using a Combination of Sonar and Vision Sensing | David Kortenkamp {David Kortenkamp Dblpfgxfejd}; Terry E. Weymouth {Terry E. Weymouth Dblpjdxbaac}
+Applying VC-Dimension Analysis To 3D Object Recognition from Perspective Projections | Michael Lindenbaum {Michael Lindenbaum Dblpdfxgbic}; Shai Ben-David {Shai Ben-David Dblpbfxgdbj}
+Derivation Replay for Partial-Order Planning | Laurie H. Ihrig {Laurie H. Ihrig Dblpdexdgce}; Subbarao Kambhampati {Subbarao Kambhampati Dblpkxskambhampati}
+Tractable Planning with State Variables by Exploiting Structural Restrictions | Peter Jonsson {Peter Jonsson Dblpjxpeterjonsson}; Christer Bäckström {Christer Bäckström Dblpbxcbackstrom}
+Least-Cost Flaw Repair: A Plan Refinement Strategy for Partial-Order Planning | David Joslin {David Joslin Dblpfbxcgij}; Martha E. Pollack {Martha E. Pollack Dblppxmepollack}
+Temporal Planning with Continuous Change | J. Scott Penberthy {J. Scott Penberthy Dblpdhxfbec}; Daniel S. Weld {Daniel S. Weld Dblpwxdanielsweld}
+Using Abstractions for Decision-Theoretic Planning with Time Constraints | Craig Boutilier {Craig Boutilier Dblpbaxdebb}; Richard Dearden {Richard Dearden Dblpjhxbjhj}
+Acting Optimally in Partially Observable Stochastic Domains | Anthony R. Cassandra {Anthony R. Cassandra Dblpggxebfh}; Leslie Pack Kaelbling {Leslie Pack Kaelbling Dblpkxlesliepackkaelbling}; Michael L. Littman {Michael L. Littman Dblplxmllittman}
+Cost-Effective Sensing during Plan Execution | Eric A. Hansen {Eric A. Hansen Dblpacxghha}
+Using Abstraction and Nondeterminism to Plan Reaction Loops | David J. Musliner {David J. Musliner Dblpmxdavidjmusliner}
+The First Law of Robotics (A Call to Arms) | Daniel S. Weld {Daniel S. Weld Dblpwxdanielsweld}; Oren Etzioni {Oren Etzioni Dblpexoetzioni}
+Omnipotence Without Omniscience: Efficient Sensor Management for Planning | Keith Golden {Keith Golden Dblpcgxdgie}; Oren Etzioni {Oren Etzioni Dblpexoetzioni}; Daniel S. Weld {Daniel S. Weld Dblpwxdanielsweld}
+On the Nature of Modal Truth Criteria in Planning | Subbarao Kambhampati {Subbarao Kambhampati Dblpkxskambhampati}; Dana S. Nau {Dana S. Nau Dblpnxdanasnau}
+Causal Pathways of Rational Action | Charles L. Ortiz Jr. {Charles L. Ortiz Jr. Dblpefxdbed}
+Temporal Reasoning with Constraints on Fluents and Events | Eddie Schwalb {Eddie Schwalb Dblphcxfhjb}; Kalev Kask {Kalev Kask Dblpaexgbcc}; Rina Dechter {Rina Dechter Dblpdxrdechter}
+An Algorithm for Probabilistic Least-Commitment Planning | Nicholas Kushmerick {Nicholas Kushmerick Dblpadxfba}; Steve Hanks {Steve Hanks Dblpfgxcecf}; Daniel S. Weld {Daniel S. Weld Dblpwxdanielsweld}
+Control Strategies for a Stochastic Planner | Jonathan Tash {Jonathan Tash Dblpjdxhif}; Stuart Russell {Stuart Russell Dblprxsjrussell}
+Generating Feasible Schedules under Complex Metric Constraints | Cheng-Chung Cheng {Cheng-Chung Cheng Dblphfxgaea}; Stephen F. Smith {Stephen F. Smith Dblpsxstephenfsmith}
+Experimental Results on the Application of Satisfiability Algorithms to Scheduling Problems | James M. Crawford {James M. Crawford Dblpjhxgjib}; Andrew B. Baker {Andrew B. Baker Dblpdgxegif}
+Just-In-Case Scheduling | Mark Drummond {Mark Drummond Dblpegxeeec}; John L. Bresina {John L. Bresina Dblpiexedcg}; Keith Swanson {Keith Swanson Dblpcbxcfi}
+On the Utility of Bottleneck Reasoning for Scheduling | Nicola Muscettola {Nicola Muscettola Dblpccxfejd}
+A Constraint-Based Approach to High-School Timetabling Problems: A Case Study | Masazumi Yoshikawa {Masazumi Yoshikawa Dblpjgxcfh}; Kazuya Kaneko {Kazuya Kaneko Dblpffxcbgb}; Yuriko Nomura {Yuriko Nomura Dblpgbxhea}; Masanobu Watanabe {Masanobu Watanabe Dblphdxdiga}
+Task-Decomposition via Plan Parsing | Anthony Barrett {Anthony Barrett Dblpgcxcicd}; Daniel S. Weld {Daniel S. Weld Dblpwxdanielsweld}
+HTN Planning: Complexity and Expressivity | Kutluhan Erol {Kutluhan Erol Dblpdgxejce}; James A. Hendler {James A. Hendler Dblphxjamesahendler}; Dana S. Nau {Dana S. Nau Dblpnxdanasnau}
+The Use of Condition Types to Restrict Search in an AI Planner | Austin Tate {Austin Tate Dblpiaxgaae}; Brian Drabble {Brian Drabble Dblpfgxehhb}; Jeff Dalton {Jeff Dalton Dblpafxchgcyc}
+Prediction Sharing Across Time and Contexts | Oskar Dressler {Oskar Dressler Dblpfhxggij}; Hartmut Freitag {Hartmut Freitag Dblpecxicb}
+An Operational Semantics for Knowledge Bases | Ronald Fagin {Ronald Fagin Dblpfxronaldfagin}; Joseph Y. Halpern {Joseph Y. Halpern Dblphxjosephyhalpern}; Yoram Moses {Yoram Moses Dblpibxej}; Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}
+Reasoning with Models | Roni Khardon {Roni Khardon Dblpgcxbhij}; Dan Roth {Dan Roth Dblprxdanroth}
+Representing Multiple Theories | P. Pandurang Nayak {P. Pandurang Nayak Dblpfhxcdga}
+How Things Appear to Work: Predicting Behaviors from Device Diagrams | N. Hari Narayanan {N. Hari Narayanan Dblpcixfbhe}; Masaki Suwa {Masaki Suwa Dblpfaxeicc}; Hiroshi Motoda {Hiroshi Motoda Dblpaixgfcf}
+A Qualitative Physics Compiler | Adam Farquhar {Adam Farquhar Dblpgbxdgbi}
+Using Qualitative Physics to Build Articulate Software for Thermodynamics Education | Kenneth D. Forbus {Kenneth D. Forbus Dblpfxkdforbus}; Peter B. Whalley {Peter B. Whalley Dblphjxhjj}
+Automated Model Selection for Simulation | Yumi Iwasaki {Yumi Iwasaki Dblpidxcdi}; Alon Y. Levy {Alon Y. Levy Dblphxalonyhalevy}
+Automated Modeling for Answering Prediction Questions: Selecting the Time Scale and System Boundary | Jeff Rickel {Jeff Rickel Dblpihxbeih}; Bruce W. Porter {Bruce W. Porter Dblphexbahh}
+Decompositional Modeling through Caricatural Reasoning | Brian C. Williams {Brian C. Williams Dblpddxcbfdyb}; Olivier Raiman {Olivier Raiman Dblpedxfhia}
+Comparative Simulation | Michael Neitzke {Michael Neitzke Dblpdexeba}; Bernd Neumann {Bernd Neumann Dblpnxberndneumann}
+Qualitative Reasoning for Automated Exploration for Chaos | Toyoaki Nishida {Toyoaki Nishida Dblpijxbfdi}
+Activity Analysis: The Qualitative Analysis of Stationary Points for Optimal Reasoning | Brian C. Williams {Brian C. Williams Dblpddxcbfdyb}; Jonathan Cagan {Jonathan Cagan Dblpeixcdhd}
+Intelligent Automated Grid Generation for Numerical Simulations | Ke-Thia Yao {Ke-Thia Yao Dblpbbxgcaa}; Andrew Gelsey {Andrew Gelsey Dblpejxbgbe}
+Structured Circuit Semantics for Reactive Plan Execution Systems | Jaeho Lee {Jaeho Lee Dblphixgaiayc}; Edmund H. Durfee {Edmund H. Durfee Dblpdxehdurfee}
+Estimating Reaction Plan Size | Marcel Schoppers {Marcel Schoppers Dblpiexchjf}
+Results on Controlling Action with Projective Visualization | Marc Goodman {Marc Goodman Dblpigxccjf}
+Learning to Select Useful Landmarks | Russell Greiner {Russell Greiner Dblpgxrussellgreiner}; Ramana Isukapalli {Ramana Isukapalli Dblpixramanaisukapalli}
+Agents that Learn to Explain Themselves | W. Lewis Johnson {W. Lewis Johnson Dblpfhxeced}
+Learning to Explore and Build Maps | David Pierce {David Pierce Dblpibxgaed}; Benjamin Kuipers {Benjamin Kuipers Dblpkxbenjaminkuipers}
+High Dimension Action Spaces in Robot Skill Learning | Jeff G. Schneider {Jeff G. Schneider Dblpdixceh}
+Robot Behavior Conflicts: Can Intelligence Be Modularized? | Amol Dattatraya Mali {Amol Dattatraya Mali Dblpmxadmali}; Amitabha Mukerjee {Amitabha Mukerjee Dblpmxamitabhamukerjee}
+Merging Path Planners and Controllers through Local Context | Sundar Narasimhan {Sundar Narasimhan Dblpdjxjda}
+Teleassistance: Contextual Guidance for Autonomous Manipulation | Polly K. Pook {Polly K. Pook Dblphexgjch}; Dana H. Ballard {Dana H. Ballard Dblpgixgecj}
+Automatically Tuning Control Systems for Simulated Legged Robots | Robert Ringrose {Robert Ringrose Dblpdcxcecayb}
+Reactive Deliberation: An Architecture for Real-Time Intelligent Control in Dynamic Environments | Michael K. Sahota {Michael K. Sahota Dblpiexgfeg}
+Exploiting Problem Structure in Genetic Algorithms | Scott H. Clearwater {Scott H. Clearwater Dblpddxgaff}; Tad Hogg {Tad Hogg Dblpbbxecjj}
+Increasing The Efficiency of Simulated Annealing Search by Learning to Recognize (Un)Promising Runs | Yoichiro Nakakuki {Yoichiro Nakakuki Dblpdcxcjhh}; Norman M. Sadeh {Norman M. Sadeh Dblpbixffac}
+Improving Search through Diversity | Peter Shell {Peter Shell Dblpfcxfaaa}; Juan Antonio Hernandez Rubio {Juan Antonio Hernandez Rubio Dblpfaxdiha}; Gonzalo Quiroga Barro {Gonzalo Quiroga Barro Dblpbdxgigf}
+Genetic Programming and AI Planning Systems | Lee Spector {Lee Spector Dblpgixede}
+Hierarchical Chunking in Classifier Systems | Gerhard Weiß {Gerhard Weiss Dblpahxcaff}
+Exploiting Algebraic Structure in Parallel State Space Search | Jonathan Bright {Jonathan Bright Dblpbhxfj}; Simon Kasif {Simon Kasif Dblpkxsimonkasif}; Lewis Stiller {Lewis Stiller Dblpfhxiah}
+The Trailblazer Search: A New Method for Searching and Capturing Moving Targets | Fumihiko Chimura {Fumihiko Chimura Dblpfhxjfh}; Mario Tokoro {Mario Tokoro Dblptxmariotokoro}
+ITS: An Efficient Limited-Memory Heuristic Tree Search Algorithm | Subrata Ghosh {Subrata Ghosh Dblpjgxfb}; Ambuj Mahanti {Ambuj Mahanti Dblpdbxbajc}; Dana S. Nau {Dana S. Nau Dblpnxdanasnau}
+Memory-Bounded Bidirectional Search | Hermann Kaindl {Hermann Kaindl Dblpkxhermannkaindl}; Aliasghar Khorsand {Aliasghar Khorsand Dblpfixejfj}
+Best-First Minimax Search: Othello Results | Richard E. Korf {Richard E. Korf Dblpbixcbci}; David Maxwell Chickering {David Maxwell Chickering Dblpcxdavidmaxwellchickering}
+Evolving Neural Networks to Focus Minimax Search | David E. Moriarty {David E. Moriarty Dblpjbxejjd}; Risto Miikkulainen {Risto Miikkulainen Dblpmxristomiikkulainen}
+A Strategic Metagame Player for General Chesslike Games | Barney Pell {Barney Pell Dblpfdxbcea}
+An Analysis of Forward Pruning | Stephen J. J. Smith {Stephen J. J. Smith Dblpcdxbgef}; Dana S. Nau {Dana S. Nau Dblpnxdanasnau}
+Basic Meanings of Spatial Relations: Computation and Evaluation in 3D Space | Klaus-Peter Gapp {Klaus-Peter Gapp Dblpbcxgeeg}
+Spatial Reasoning in Indeterminate Worlds | Janice I. Glasgow {Janice I. Glasgow Dblpgxjaniceiglasgow}
+Automatic Depiction of Spatial Descriptions | Patrick Olivier {Patrick Olivier Dblpgaxdjh}; Toshiyuki Maeda {Toshiyuki Maeda Dblpcjxdaac}; Jun'ichi Tsujii {Jun'ichi Tsujii Dblptxjunichitsujii}
+A Model for Integrated Qualitative Spatial and Dynamic Reasoning about Physical Systems | Raman Rajagopalan {Raman Rajagopalan Dblpbjxdaai}
+A Theory for Qualitative Spatial Reasoning Based on Order Relations | Ralf Röhrig {Ralf Röhrig Dblpfgxedcf}
+@track poster Student Abstracts
+Classification of Noun Phrases into Concepts or Individuals | Saliha Azzam {Saliha Azzam Dblpcdxfijh}
+Regression Based Causal Induction with Latent Variable Models | Lisa Ballesteros {Lisa Ballesteros Dblpggxeehd}
+Probabilistic Knowledge of External Events in Planning | Jim Blythe {Jim Blythe Dblpbxjimblythe}
+DANIEL: Integrating Case-Based and Rule-Based Reasoning in Law | Stefanie Brüninghaus {Stefanie Brüninghaus Dblpbbxchia}
+Decision-Theoretic Plan Failure Debugging and Repair | Lisa J. Burnell {Lisa J. Burnell Dblpaaxghh}
+Decidability of Contextual Reasoning | Vanja Buvac {Vanja Buvac Dblpfbxdbee}
+Simplifying Bayesian Belief Nets while Preserving MPE or MPGE Ordering | YaLing Chang {YaLing Chang Dblpiexbfhg}
+Abstract of the Forest Management Advisory Systems | Yousong Chang {Yousong Chang Dblpihxggab}; Donald Nute {Donald Nute Dblpjhxeaha}
+SodaBot: A Software Agent Environment and Construction System | Michael H. Coen {Michael H. Coen Dblpcxmichaelhcoen}
+Empirical Knowledge Representation Generation Using N-Gram Clustering | Robin Collier {Robin Collier Dblpacxeeid}
+Case-Based Introspection | Michael T. Cox {Michael T. Cox Dblpdbxbhfi}
+Time Units and Calendars | Diana Cukierman {Diana Cukierman Dblpfcxbdg}; James P. Delgrande {James P. Delgrande Dblpdxjamespdelgrande}
+Local Search in the Coordination of Intelligent Agents | Daniel E. Damouth {Daniel E. Damouth Dblpjixfdie}; Edmund H. Durfee {Edmund H. Durfee Dblpdxehdurfee}
+GKR: A Generic Model of Knowledge Representation | Angélica de Antonio {Angélica de Antonio Dblpjxangelicadeantoniojimenez}; Jesús Cardeñosa Lera {Jesús Cardeñosa Lera Dblpffxdgdb}; Loïc Martínez Normand {Loïc Martínez Normand Dblpiexcge}
+Experiments Towards Robotic Learning by Imitation | John Demiris {John Demiris Dblpeixgcfe}
+Goal-Clobbering Avoidance in Non-Linear Planners | Rujith de Silva {Rujith de Silva Dblpchxdggj}
+Dynamically Adjusting Categories to Accommodate Changing Contexts | Mark Devaney {Mark Devaney Dblpjdxecca}; Ashwin Ram {Ashwin Ram Dblprxashwinram}
+Substructure Discovery Using Minimum Description Length Principle and Background Knowledge | Surnjani Djoko {Surnjani Djoko Dblpdjxeffh}
+The KM / KnEd System: An Integrated Approach to Building Large-Scale Multifunctional Knowledge Bases | Erik Eilerts {Erik Eilerts Dblpeixeabh}
+Situated Agents Can Have Plans | Mark Fasciano {Mark Fasciano Dblphcxbbjg}
+Introspective Reasoning in a Case-Based Planner | Susan Fox {Susan Fox Dblpjhxdgba}; David B. Leake {David B. Leake Dblpgbxgehf}
+A Statistical Method for Handling Unknown Words | Alexander Franz {Alexander Franz Dblpiexedji}
+Low Computation Vision-Based Navigation for a Martian Rover | Andrew S. Gavin {Andrew S. Gavin Dblpiixgeb}
+Learning About Software Errors Via Systematic Experimentation | Terrance Goan {Terrance Goan Dblpbjxcceg}; Oren Etzioni {Oren Etzioni Dblpexoetzioni}
+Reasoning about What to Plan | Richard Goodwin {Richard Goodwin Dblpeexgebi}
+The Crystallographer's Assistant | Vanathi Gopalakrishnan {Vanathi Gopalakrishnan Dblpdcxbegh}; Daniel N. Hennessy {Daniel N. Hennessy Dblpajxbfaf}; Bruce G. Buchanan {Bruce G. Buchanan Dblpbxbgbuchanan}; Devika Subramanian {Devika Subramanian Dblpjjxffah}
+Time-Critical Scheduling in Stochastic Domains | Lloyd G. Greenwald {Lloyd G. Greenwald Dblpbjxeaii}; Thomas Dean {Thomas Dean Dblpdxthomasdean}
+Planning for Component-Based Configurations | Gail Haddock {Gail Haddock Dblpfjxgfhj}
+The Epistemology of Physical System Modeling | Kyungsook Han {Kyungsook Han Dblpgcxgicb}; Andrew Gelsey {Andrew Gelsey Dblpejxbgbe}
+Testing a KBS Using a Conceptual Model | Corinne Haouche {Corinne Haouche Dblpfixccbh}
+A Dynamic Organization in Distributed Constraint Satisfaction | Katsutoshi Hirayama {Katsutoshi Hirayama Dblphxkatsutoshihirayama}; Seiji Yamada {Seiji Yamada Dblpihxbhfg}; Jun'ichi Toyoda {Jun'ichi Toyoda Dblpjfxbgfi}
+Tractable Anytime Temporal Constraint Propagation | Louis J. Hoebel {Louis J. Hoebel Dblpbjxgdca}
+Processing Pragmatics for Computer-Assisted Language Instruction | Keiko Horiguchi {Keiko Horiguchi Dblpfexj}
+Generating Rhythms with Genetic Algorithms | Damon Horowitz {Damon Horowitz Dblpjexejjj}
+The Automated Mapping of Plans for Plan Recognition | Marcus J. Huber {Marcus J. Huber Dblpgfxghid}; Edmund H. Durfee {Edmund H. Durfee Dblpdxehdurfee}; Michael P. Wellman {Michael P. Wellman Dblpwxmichaelpwellman}
+Preliminary Studies in Agent Design in Simulated Environments | Scott B. Hunter {Scott B. Hunter Dblpfhxcgic}
+Dempster-Shafer and Bayesian Network for CAD-Based Feature Extraction: A Comparative Investigation and Analysis | Qiang Ji {Qiang Ji Dblpecxdfig}; Michael M. Marefat {Michael M. Marefat Dblpijxhfh}; Paul J. A. Lever {Paul J. A. Lever Dblpjixcifa}
+Finding Multivariate Splits in Decision Trees Using Function Optimization | George H. John {George H. John Dblpicxgiae}
+When the Best Move Isn't Optimal: Q-learning with Exploration | George H. John {George H. John Dblpicxgiae}
+HIPAIR: Interactive Mechanism Analysis and Design Using Configuration Spaces | Leo Joskowicz {Leo Joskowicz Dblpggxcgjj}; Elisha Sacks {Elisha Sacks Dblpijxgiaj}
+Learning Sorting Networks By Grammars | Thomas E. Kammeyer {Thomas E. Kammeyer Dblpddxdbah}; Richard K. Belew {Richard K. Belew Dblpbxrkbelew}
+The Formation of Coalitions Among Self-Interested Agents | Steven P. Ketchpel {Steven P. Ketchpel Dblpafxbcj}
+Learning From Ambiguous Examples | Stephen V. Kowalski {Stephen V. Kowalski Dblpbaxcgdi}
+Exploiting the Environment: Urban Navigation as a Case Study | Nicholas Kushmerick {Nicholas Kushmerick Dblpadxfba}
+Quantitative Evaluation of the Exploration Strategies of a Mobile Robot | David Lee {David Lee Dblphgxbgda}; Michael Recce {Michael Recce Dblpddxcchc}
+Everyday Reasoning Meets Geometry Theorem-Proving | Thomas F. McDougal {Thomas F. McDougal Dblpahxfdi}
+Determination of Machine Condition Using Neural Networks | John MacIntyre {John MacIntyre Dblpjgxgda}; Peter Smith {Peter Smith Dblpaixfcfc}; John Tait {John Tait Dblptxjohntait}
+Building a Parser That can Afford to Interact with Semantics | Kavi Mahesh {Kavi Mahesh Dblpjhxgagd}
+Using Errors to Create Piecewise Learnable Partitions | Oded Maron {Oded Maron Dblpdgxcibj}
+Development of an Intelligent Forensic System for Hair Analysis and Comparison | C. Medina {C. Medina Dblpajxdedb}; L. Pratt {L. Pratt Dblpijxcffh}; C. Ganesh {C. Ganesh Dblphfxbgdg}
+Model-Based Sensor Diagnosis: When Monitoring Should Be Monitored | Joël Milgram {Joël Milgram Dblpdixbdj}
+Theoreticai and Experimental Studies of Temporal Constraint Satisfaction Problem | Debasis Mitra {Debasis Mitra Dblpbibxbieeyd}
+A Theory of Reading | Kenneth Moorman {Kenneth Moorman Dblpbaxbfid}; Ashwin Ram {Ashwin Ram Dblprxashwinram}
+A Hybrid Parallel IDA Search | Shubha S. Nerur {Shubha S. Nerur Dblpdbxcicc}
+Time-Situated Reasoning within Tight Deadlines and Realistic Space and Computation Bounds | Madhura Nirkhe {Madhura Nirkhe Dblpicxejag}
+Integrating Induction & Instruction: Connectionist Advice Taking | David C. Noelle {David C. Noelle Dblpijxgaie}; Garrison W. Cottrell {Garrison W. Cottrell Dblpcxgwcottrell}
+A Comparison of Reinforcement Learning Methods for Automatic Guided Vehicle Scheduling | DoKyeong Ok {DoKyeong Ok Dblpbbxbhdc}
+Making the Most of What You've Got: Using Models and Data to Improve Learning Rate and Prediction Accuracy | Julio Ortega {Julio Ortega Dblpfcxcbee}
+Learning Quality-Enhancing Control Knowledge | M. Alicia Pérez {M. Alicia Pérez Dblpfexegad}
+Database Learning for Software Agents | Mike Perkowitz {Mike Perkowitz Dblpeixbgha}; Oren Etzioni {Oren Etzioni Dblpexoetzioni}
+Diagnosing Multiple Interacting Defects with Combination Descriptions | Nancy E. Reed {Nancy E. Reed Dblpgaxgefb}
+Building Emotional Characters for Interactive Drama | W. Scott Reilly {W. Scott Reilly Dblpbexjfe}
+On the Computation of Point of View | Warren Sack {Warren Sack Dblpggxeedb}
+Multi-Agent Learning in Non-Cooperative Domains | Mahendra Sekaran {Mahendra Sekaran Dblpaixbhid}; Sandip Sen {Sandip Sen Dblpbjxbaae}
+Coalition Formation Methods in Multi-Agent Environments | Onn Shehory {Onn Shehory Dblpcaxbdia}
+Integrating Specialized Procedures in Proof Systems | Vishal Sikka {Vishal Sikka Dblpihxbaff}
+Towards Situated Explanation | Raja Sooriamurthi {Raja Sooriamurthi Dblpabxdagg}; David B. Leake {David B. Leake Dblpgbxgehf}
+Reflective Reasoning and Learning | Eleni Stroulia {Eleni Stroulia Dblpggxdfbj}
+Case-Based Reasoning for Weather Prediction | C. Vasudevan {C. Vasudevan Dblpaixgbjc}
+Agent Modeling Methods Using Limited Rationality | José M. Vidal {José M. Vidal Dblpvxjosemvidal}; Edmund H. Durfee {Edmund H. Durfee Dblpdxehdurfee}
+Learning by Observation and Practice: A Framework for Automatic Acquisition of Planning Operators | Xuemei Wang {Xuemei Wang Dblpgdxffce}
+A Modular Visual Tracking System | Mike Wessler {Mike Wessler Dblpgjxbgah}
+Utility-Directed Planning | Mike Williamson {Mike Williamson Dblpbjxfjg}; Steve Hanks {Steve Hanks Dblpfgxcecf}
+Fuzzy Irrigation Decision Support System | Hong Xiang {Hong Xiang Dblphjxbejd}; Brahm P. Verma {Brahm P. Verma Dblpffxdfaj}; Gerrit Hoogenboom {Gerrit Hoogenboom Dblpebxbbfc}
+Synthetic Robot Language Development | Holly A. Yanco {Holly A. Yanco Dblpcgxgfde}
+Computer Simulation of Statistics and Educational Measurement StatSim: An Intelligent Tutoring System for Statistics | Liu Zhang {Liu Zhang Dblpddxeadc}; Donald Potter {Donald Potter Dblpbixdfbc}
+@track
+@track demo Video Program
+Guardian: A Prototype Intelligent Agent for Intensive-Care Monitoring | Barbara Hayes-Roth {Barbara Hayes-Roth Dblphxbarbarahayesroth}; N. Serdar Uckun {N. Serdar Uckun Dblpdhxdgbb}; Jan Eric Larsson {Jan Eric Larsson Dblphexhca}; David M. Gaba {David M. Gaba Dblpfaxhjef}; Juliana Barr {Juliana Barr Dblpebxbbeg}; Jane Chien {Jane Chien Dblphhxcdec}
+Dynamic Generation of Complex Behavior | Randolph M. Jones {Randolph M. Jones Dblpejxecad}
+ALIVE: Artificial Life Interactive Video Environment | Pattie Maes {Pattie Maes Dblpmxpattiemaes}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}; Bruce Blumberg {Bruce Blumberg Dblpcexbgdb}; Alex Pentland {Alex Pentland Dblppxalexpentland}
+A Reading Coach that Listens: (Edited) Video Transcript | Jack Mostow {Jack Mostow Dblpmxjackmostow}; Alexander G. Hauptmann {Alexander G. Hauptmann Dblphxalexanderghauptmann}; Steven F. Roth {Steven F. Roth Dblpbfxbfaf}; Matthew Kane {Matthew Kane Dblpjfxfhhi}; Adam Swift {Adam Swift Dblpibxfaaj}; Lin Lawrence Chase {Lin Lawrence Chase Dblpfjxfjad}; Bob Weide {Bob Weide Dblpfgxefhd}
+Machine Rhythm | David Rosenthal {David Rosenthal Dblpagxeagd}
+@track

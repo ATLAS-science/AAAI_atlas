@@ -1,0 +1,5 @@
+# AI for Smart Grids 2017, held with AAAI 2017
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2755 (read 2026-12-28)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Rodney Martin {Rodney Martin Dblpacxbajai} [organizer]; Enrico Pontelli {Enrico Pontelli Dblppxenricopontelli} [organizer]; Son Cao Tran {Son Cao Tran Dblpcjixhgig} [organizer]; Long Tran-Thanh {Long Tran-Thanh Dblpegxiddd} [organizer]

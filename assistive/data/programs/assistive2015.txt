@@ -1,0 +1,31 @@
+# Assistive Technologies 2015, held with AAAI 2015
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10057 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10061 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10091 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10113 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10129 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10147 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10186 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10197 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10204 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/9663 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/9697 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/9732 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/9894 (read 2026-12-28)
+# source: http://www.aaai.org/Library/Workshops/ws15-03.php (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+I Prefer to Eat ... | Thomas E. Allen {Thomas E. Allen Dblpbdhxeijg}
+Identifying Hearing Deficiencies from Statistically Learned Speech Features for Personalized Tuning of Cochlear Implants | Bonny Banerjee {Bonny Banerjee Dblpefxdifg}; Lisa Lucks Mendel {Lisa Lucks Mendel Dblpbigxbgcb}; Jayanta Kumar Dutta {Jayanta Kumar Dutta Dblpbddxideg}; Hasti Shabani {Hasti Shabani Dblpbigxbfec}; Shamima Najnin {Shamima Najnin Dblpbddxedid}
+A Minimax Robust Approach for Learning to Assist Users with Pointing Tasks | Sima Behpour {Sima Behpour Dblpbhfxbahj}; Brian D. Ziebart {Brian D. Ziebart Dblpdjxbaeib}
+Companion-Based Ambient Robust Intelligence (CARING) | Bonnie J. Dorr {Bonnie J. Dorr Dblpdxbonniejdorr}; Lucian Galescu {Lucian Galescu Dblpbaxbafj}; Edward J. Golob {Edward J. Golob Dblpbfhxfhae}; K. Brent Venable {K. Brent Venable Dblpvxkristenbrentvenable}; Yorick Wilks {Yorick Wilks Dblpwxyorickwilks}
+Deterioration of Speech as an Indicator of Physiological Degeneration (DESIPHER) | Bonnie J. Dorr {Bonnie J. Dorr Dblpdxbonniejdorr}; Ian Perera {Ian Perera Dblpbcxjhbh}; Samuel Phillips {Samuel Phillips Dblpbigxbgia}; Jan M. Jasiewicz {Jan M. Jasiewicz Dblpbfgxbfai}
+Evaluating Assistance to Individuals with Autism in Reasoning about Mental World | Boris A. Galitsky {Boris A. Galitsky Dblpbdhxdgbb}; Igor Spitsberg {Igor Spitsberg Dblpfgxbajai}
+Reconfiguration Control and Decision, Application to Smart Environments | Sébastien Guillet {Sébastien Guillet Dblpicxjigb}; Bruno Bouchard {Bruno Bouchard Dblpgdxcbiayb}; Abdenour Bouzouane {Abdenour Bouzouane Dblpbaxchfd}
+Efficient Appliances Recognition in Smart Homes Based on Active and Reactive Power, Fast Fourier Transform and Decision Trees | Julien Maitre {Julien Maitre Dblpbgjxcgda}; Guillaume Glon {Guillaume Glon Dblpbigxbgah}; Sébastien Gaboury {Sébastien Gaboury Dblpbbhxbhcj}; Bruno Bouchard {Bruno Bouchard Dblpgdxcbiayb}; Abdenour Bouzouane {Abdenour Bouzouane Dblpbaxchfd}
+An Exploratory Study into the Use of an Emotionally Aware Cognitive Assistant | Aarti Malhotra {Aarti Malhotra Dblpbfdxgfec}; Lifei Yu {Lifei Yu Dblpbfdxghdf}; Tobias Schröder {Tobias Schröder Dblpidxbfaa}; Jesse Hoey {Jesse Hoey Dblpdfxbccc}
+Robotic Crawling Assistance for Infants with Cerebral Palsy | David P. Miller {David P. Miller Dblpfbxfhda}; Andrew H. Fagg {Andrew H. Fagg Dblpfhxecjf}; Lei Ding {Lei Ding Dblpfjxcdfdye}; Thubi H. A. Kolobe {Thubi H. A. Kolobe Dblpbhbxhdhh}; Mustafa A. Ghazi {Mustafa A. Ghazi Dblpbhjxafie}
+Robotic Framework for Music-Based Emotional and Social Engagement with Children with Autism | Chung Hyuk Park {Chung Hyuk Park Dblpdfxfjbi}; Neetha Pai {Neetha Pai Dblpbigxbhbe}; Jayahasan Bakthachalam {Jayahasan Bakthachalam Dblpbigxbgci}; Yaojie Li {Yaojie Li Dblpbigxbfga}; Myounghoon Jeon {Myounghoon Jeon Dblpcexhfcb}; Ayanna M. Howard {Ayanna M. Howard Dblpbbxdjj}
+Exploiting Environmental Sounds for Activity Recognition in Smart Homes | Sébastien Tremblay {Sébastien Tremblay Dblpihxhjfi}; Dany Fortin-Simard {Dany Fortin-Simard Dblpbchxdafa}; Erika Blackburn-Verreault {Erika Blackburn-Verreault Dblpbigxbfge}; Sébastien Gaboury {Sébastien Gaboury Dblpbbhxbhcj}; Bruno Bouchard {Bruno Bouchard Dblpgdxcbiayb}; Abdenour Bouzouane {Abdenour Bouzouane Dblpbaxchfd}
+The Implementation of a Planning and Scheduling Architecture for Multiple Robots Assisting Multiple Users in a Retirement Home Setting | Tiago Stegun Vaquero {Tiago Stegun Vaquero Dblphjxfbjj}; Sharaf Christopher Mohamed {Sharaf Christopher Mohamed Dblpbigxbgdc}; Goldie Nejat {Goldie Nejat Dblpbexdidf}; J. Christopher Beck {J. Christopher Beck Dblpedxcbgf}
+@session Organizers |
+@talk Organizing committee | Bruno Bouchard {Bruno Bouchard Dblpgdxcbiayb} [organizer]; Sylvain Giroux {Sylvain Giroux Dblpdixedei} [organizer]; Abdenour Bouzouane {Abdenour Bouzouane Dblpbaxchfd} [organizer]; Sébastien Guillet {Sébastien Guillet Dblpicxjigb} [organizer]

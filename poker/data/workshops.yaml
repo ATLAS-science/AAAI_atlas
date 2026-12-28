@@ -1,0 +1,18 @@
+# All Computer Poker workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2013, dates: "July 14-18, 2013", place: "Bellevue, WA, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2511", program: "poker2013.txt", checked: true, host: aaai}
+- {n: 2, year: 2014, dates: "July 27-31, 2014", place: "Québec City, Canada", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2575", program: "poker2014.txt", checked: true, host: aaai}
+- {n: 3, year: 2015, dates: "January 25-30, 2015", place: "Austin, TX, USA", web: "http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10201", program: "poker2015.txt", checked: true, host: aaai}
+- {n: 4, year: 2016, dates: "February 12-17, 2016", place: "Phoenix, AZ, USA", web: "https://aaai.org/papers/aaaiw-ws0231-16-12647/", program: "poker2016.txt", checked: true, host: aaai}
+- {n: 5, year: 2017, dates: "February 4-9, 2017", place: "San Francisco, CA, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2755", program: "poker2017.txt", checked: true, host: aaai}
+- {n: 6, year: 2018, dates: "February 2-7, 2018", place: "New Orleans, LA, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2823", program: "poker2018.txt", checked: true, host: aaai}

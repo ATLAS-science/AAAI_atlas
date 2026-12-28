@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,Toward Ensuring Ethical Behavior from Autonomous Systems: A Case-Supported Principle-Based Paradigm,Michael Anderson; Susan Leigh Anderson,,,aiethicsaaai2015.txt
+1,2015,paper,Motivated Value Selection for Artificial Agents,Stuart Armstrong,,,aiethicsaaai2015.txt
+1,2015,paper,Dealing with Ethical Conflicts in Autonomous Agents and Multi-Agent Systems,Aline Belloni; Alain Berger; Olivier Boissier; Grégory Bonnet; Gauvain Bourgne; Pierre-Antoine Chardel; Jean-Pierre Cotton; Nicolas Evreux; Jean-Gabriel Ganascia; Philippe Jaillon; Bruno Mermet; Gauthier Picard; Bernard Rever; Gaële Simon; Thibault de Swarte; Catherine Tessier; François Vexler; Robert Voyer; Antoine Zimmermann,,,aiethicsaaai2015.txt
+1,2015,paper,"Economic Possibilities for Our Children: Artificial Intelligence and the Future of Work, Education, and Leisure",Miles Brundage,,,aiethicsaaai2015.txt
+1,2015,paper,Teaching AI Ethics Using Science Fiction,Emanuelle Burton; Judy Goldsmith; Nicholas Mattei,,,aiethicsaaai2015.txt
+1,2015,paper,Human-Robot Systems Facing Ethical Conflicts: A Preliminary Experimental Protocol,Julien Collart; Thibault Gateau; Eve Fabre; Catherine Tessier,,,aiethicsaaai2015.txt
+1,2015,paper,Towards Verifiably Ethical Robot Behaviour,Louise Abigail Dennis; Michael Fisher; Alan F. T. Winfield,,,aiethicsaaai2015.txt
+1,2015,paper,Is It Morally Acceptable for a System to Lie to Persuade Me?,Marco Guerini; Fabio Pianesi; Oliviero Stock,,,aiethicsaaai2015.txt
+1,2015,paper,Self-Modeling Agents and Reward Generator Corruption,Bill Hibbard,,,aiethicsaaai2015.txt
+1,2015,paper,On Keeping Secrets: Intelligent Agents and the Ethics of Information Hiding,Aaron Hunter,,,aiethicsaaai2015.txt
+1,2015,paper,When Robots Play Dice: The Flameless Fire - It's Never Been Easier to Burn Books,Jennifer Seitzer,,,aiethicsaaai2015.txt
+1,2015,paper,Corrigibility,Nate Soares; Benja Fallenstein; Stuart Armstrong; Eliezer Yudkowsky,,,aiethicsaaai2015.txt
+1,2015,paper,Concept Learning for Safe Autonomous AI,Kaj Sotala,,,aiethicsaaai2015.txt
+1,2015,paper,Friendly Artificial Intelligence: The Physics Challenge,Max Tegmark,,,aiethicsaaai2015.txt
+1,2015,session,Organizers,,,,aiethicsaaai2015.txt
+1,2015,talk,Organizing committee,Toby Walsh (organizer),Organizers,,aiethicsaaai2015.txt
+2,2016,paper,Reinforcement Learning as a Framework for Ethical Decision Making,David Abel; James MacGlashan; Michael L. Littman,,,aiethicsaaai2016.txt
+2,2016,paper,Formalizing Convergent Instrumental Goals,Tsvi Benson-Tilsen; Nate Soares,,,aiethicsaaai2016.txt
+2,2016,paper,Modeling Progress in AI,Miles Brundage,,,aiethicsaaai2016.txt
+2,2016,paper,"Using ""The Machine Stops"" for Teaching Ethics in Artificial Intelligence and Computer Science",Emanuelle Burton; Judy Goldsmith; Nicholas Mattei,,,aiethicsaaai2016.txt
+2,2016,paper,Playing Games Across the Superintelligence Divide,Aaron Isaksen; Julian Togelius; Frank Lantz; Andy Nealen,,,aiethicsaaai2016.txt
+2,2016,paper,Human-Like Morality and Ethics for Robots,Benjamin Kuipers,,,aiethicsaaai2016.txt
+2,2016,paper,Using Stories to Teach Human Values to Artificial Agents,Mark O. Riedl; Brent Harrison,,,aiethicsaaai2016.txt
+2,2016,paper,Defining Human Values for Value Learners,Kaj Sotala,,,aiethicsaaai2016.txt
+2,2016,paper,Quantilizers: A Safer Alternative to Maximizers for Limited Optimization,Jessica Taylor,,,aiethicsaaai2016.txt
+2,2016,paper,Relational Enhancement: A Framework for Evaluating and Designing Human-Robot Relationships,Jason R. Wilson; Thomas Arnold; Matthias Scheutz,,,aiethicsaaai2016.txt
+2,2016,paper,Taxonomy of Pathways to Dangerous Artificial Intelligence,Roman V. Yampolskiy,,,aiethicsaaai2016.txt
+2,2016,session,Organizers,,,,aiethicsaaai2016.txt
+2,2016,talk,Organizing committee,Blai Bonet (organizer); Sven Koenig (organizer); Benjamin Kuipers (organizer); Illah R. Nourbakhsh (organizer); Stuart Russell (organizer); Moshe Y. Vardi (organizer); Toby Walsh (organizer),Organizers,,aiethicsaaai2016.txt
+3,2017,session,Organizers,,,,aiethicsaaai2017.txt
+3,2017,talk,Organizing committee,Toby Walsh (organizer),Organizers,,aiethicsaaai2017.txt

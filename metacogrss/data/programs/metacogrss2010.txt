@@ -1,0 +1,23 @@
+# Metacognition 2010, held with AAAI 2010
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/1994 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/1996 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/1998 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2009 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2014 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2021 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2030 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2032 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2050 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2318 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Envisioning a Robust, Scalable Metacognitive Architecture Built on Dimensionality Reduction | Jason Bernardino Alonso {Jason Bernardino Alonso Dblpejxhchc}; Kenneth C. Arnold {Kenneth C. Arnold Dblpgexhgbe}; Catherine Havasi {Catherine Havasi Dblpfaxbfgi}
+Multiagent Meta-Level Control for Predicting Meteorological Phenomena | Shanjun Cheng {Shanjun Cheng Dblphgxidjj}; Anita Raja {Anita Raja Dblpjdxfije}; Victor R. Lesser {Victor R. Lesser Dblplxvrlesser}
+Toward Spoken Dialogue as Mutual Agreement | Susan L. Epstein {Susan L. Epstein Dblphjxedfd}; Joshua B. Gordon {Joshua B. Gordon Dblpiixibff}; Rebecca J. Passonneau {Rebecca J. Passonneau Dblpaexgjg}; Tiziana Ligorio {Tiziana Ligorio Dblpddxdgbd}
+Robotic Self-Models Inspired by Human Development | Justin W. Hart {Justin W. Hart Dblpcjxfhce}; Brian Scassellati {Brian Scassellati Dblpdcxibi}
+Metacognition for Detecting and Resolving Conflicts in Operational Policies | Darsana P. Josyula {Darsana Josyula Dblpiaxfbb}; Bette J. Donahue {Bette J. Donahue Dblpbhxjdce}; Matthew McCaslin {Matthew McCaslin Dblpdixbbaec}; Michelle Snowden {Michelle Snowden Dblpgbxjibf}; Michael L. Anderson {Michael L. Anderson Dblpadxbgic}; Tim Oates {Tim Oates Dblpdexdice}; Matthew D. Schmill {Matthew D. Schmill Dblpbexhff}; Donald Perlis {Donald Perlis Dblppxdperlis}
+Decentralised Metacognition in Context-Aware Autonomic Systems: Some Key Challenges | Catriona M. Kennedy {Catriona M. Kennedy Dblpajxjbhj}
+Metarepresentational Versus Control Theories of Metacognition | Santiago Arango Munoz {Santiago Arango Munoz Dblpjexbbaec}
+A Human-Inspired Cognitive Architecture Supporting Self Regulated Learning in Problem Solving | Alexei V. Samsonovich {Alexei V. Samsonovich Dblphgxdehj}
+IsisWorld: An Open Source Commonsense Simulator for AI Researchers | Dustin A. Smith {Dustin A. Smith Dblpajxgigi}; Bo Morgan {Bo Morgan Dblpjexbgga}
+@session Organizers |
+@talk Organizing committee | Anita Raja {Anita Raja Dblpjdxfije} [organizer]; Darsana Josyula {Darsana Josyula Dblpiaxfbb} [organizer]

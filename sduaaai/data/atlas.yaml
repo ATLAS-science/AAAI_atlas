@@ -1,0 +1,23 @@
+# Settings of the SDU atlas. It has no repository of its own: it lives in
+# the folder sduaaai/ of this conference atlas, and its page is docs/sduaaai/
+# (build: ATLAS_SUB=sduaaai). Made by tools/import_workshops.py.
+id: sduaaai
+short: "SDU"
+name: "Workshop on Scientific Document Understanding"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/AAAI_atlas
+site: https://atlas-science.github.io/AAAI_atlas/sduaaai/
+intro: >-
+  Every circle is a person who took part in SDU (Workshop on Scientific Document Understanding).
+  It is about programs that read scientific papers, for example find what an abbreviation means.
+  It was held together with AAAI, the AAAI Conference on Artificial Intelligence (2021-2023), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

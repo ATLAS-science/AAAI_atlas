@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,1997,paper,Compromise Strategies for Constraint Agents,Eugene C. Freuder; Peggy S. Eaton,,,constragents1997.txt
+1,1997,paper,Dynamic Prioritization of Complex Agents in Distributed Constraint Satisfaction Problems,Aaron A. Armstrong; Edmund H. Durfee,,,constragents1997.txt
+1,1997,paper,An Incomplete Method for Solving Distributed Valued Constraint Satisfaction Problems,Michael Lemaître; Gérard Verfaillie,,,constragents1997.txt
+1,1997,paper,Java Constraint Library: bringing constraints technology on the Internet using the Java language,Marc Torrens; Rainer Weigel; Boi Faltings,,,constragents1997.txt
+1,1997,paper,NoGood Caching for MultiAgent Backtrack Search,William S. Havens,,,constragents1997.txt
+1,1997,paper,A Testbed for the Evaluation of Multi-Agent Communication and Problem-Solving Strategies,Dorothy L. Mammen; Victor R. Lesser,,,constragents1997.txt
+1,1997,paper,Constraints and Agents for a Decentralized Network Infrastructure,Jean-Marc Andreoli; Uwe M. Borghoff; Remo Pareschi; Stefano Bistarelli; Ugo Montanari; Francesca Rossi,,,constragents1997.txt
+1,1997,paper,Constraint-Based Agents,Alexander Nareyek,,,constragents1997.txt
+1,1997,paper,Constraint-based specification of reactive multi-agent systems,Amol Dattatraya Mali,,,constragents1997.txt
+1,1997,paper,Controlling Agents in Smart Matter with Global Constraints,Björn Carlson; Vineet Gupta; Tad Hogg,,,constragents1997.txt
+1,1997,paper,Technology of Active Objects,Igor Shvetsov; Tatyana Nesterenko; Serge Starovit,,,constragents1997.txt
+1,1997,paper,Waffler: A Constraint-Directed Approach to Intelligent Agent Design,John Anderson,,,constragents1997.txt
+1,1997,paper,Combining Constraint Propagation and Backtracking for Distributed Engineering,Charles Petrie; Heecheol Jeon; Mark R. Cutkosky,,,constragents1997.txt
+1,1997,paper,Constraints and Agents in MADE-smart,Leo Obrst,,,constragents1997.txt
+1,1997,paper,Constraint-Based Discourse Agents,Toby Donaldson; Robin Cohen,,,constragents1997.txt
+1,1997,paper,Distributed Component-Centered Design as Agent-Based Distributed Constraint Optimization,H. Van Dyke Parunak; Allen C. Ward; Mitchell Fleischer; John A. Sauter; Tzyy-Chuh Chang,,,constragents1997.txt
+1,1997,paper,Multi-agent Planning via Mutually Constraining the Space of Behaviour,Austin Tate,,,constragents1997.txt
+1,1997,paper,Suggestion Strategies for Constraint-Based Matchmaker Agents,Eugene C. Freuder; Richard J. Wallace,,,constragents1997.txt
+1,1997,paper,Agent-Based Cooperative Scheduling,Seshashayee S. Murthy; John Rachlin; Rama Akkiraju; Frederick Y. Wu,,,constragents1997.txt
+1,1997,paper,Contract-Based Distributed Scheduling for Distributed Processing,David J. Musliner; Mark S. Boddy,,,constragents1997.txt
+1,1997,paper,Distributed Medical Evacuation Planning: What Problem Should Each Agent Solve?,Victor Saks; Gretchen Braidic; Alexander Kott; Corey Kirschner,,,constragents1997.txt
+1,1997,paper,Iterative Constraint-based Repair for Multiagent Scheduling,Kazuo Miyashita,,,constragents1997.txt
+1,1997,paper,Producing and Improving Time Tables by Means of Constraint and Multi-agent Systems,Kay Anke; Rainer Staudte; Werner Dilger,,,constragents1997.txt
+1,1997,paper,Solving a Real-life Nurses Time Tabling and Transportation Problem Using Distributed CSP Techniques,Gadi Solotorvsky; Ehud Gudes,,,constragents1997.txt
+1,1997,session,Organizers,,,,constragents1997.txt
+1,1997,talk,Organizing committee,Eugene C. Freuder (organizer),Organizers,,constragents1997.txt

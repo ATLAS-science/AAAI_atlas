@@ -1,0 +1,37 @@
+# AAP 2011, held with AAAI 2011
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3810 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3818 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3821 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3822 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3830 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3850 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3852 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3855 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3870 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3885 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3916 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3917 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3918 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3969 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3981 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3982 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2390 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Dynamic User Task Scheduling for Mobile Robots | Brian Coltin {Brian Coltin Dblpejxjjcd}; Manuela M. Veloso {Manuela M. Veloso Dblpvxmanuelamveloso}; Rodrigo Ventura {Rodrigo Ventura Dblpddxjjf}
+Optimization and Coordinated Autonomy in Mobile Fulfillment Systems | John Enright {John Enright Dblpjgxehca}; Peter R. Wurman {Peter R. Wurman Dblphjxfhgi}
+Designing Reactive Robot Controllers with LTLMoP | Cameron Finucane {Cameron Finucane Dblpigxbaaag}; Gangyuan Jing {Gangyuan Jing Dblpjgxbaaae}; Hadas Kress-Gazit {Hadas Kress-Gazit Dblpdgxedif}
+Using Gaussian Process Regression for Efficient Motion Planning in Environments with Deformable Objects | Barbara Frank {Barbara Frank Dblpcbxbaih}; Cyrill Stachniss {Cyrill Stachniss Dblpsxcyrillstachniss}; Nichola Abdo {Nichola Abdo Dblpibxbaddf}; Wolfram Burgard {Wolfram Burgard Dblpbxwolframburgard}
+A Unified Framework for Planning and Execution-Monitoring of Mobile Robots | Mario Gianni {Mario Gianni Dblpffxbaija}; Panagiotis Papadakis {Panagiotis Papadakis Dblpjcxgbdg}; Fiora Pirri {Fiora Pirri Dblppxfiorapirri}; Ming Liu {Ming Liu Dblpcaxcadjyb}; François Pomerleau {François Pomerleau Dblphbxcbci}; Francis Colas {Francis Colas Dblpgdxhgcb}; Karel Zimmermann {Karel Zimmermann Dblpagxbbg}; Tomás Svoboda {Tomás Svoboda Dblpcdxfcij}; Tomás Petrícek {Tomás Petrícek Dblpfaxibggyc}; Geert-Jan M. Kruijff {Geert-Jan M. Kruijff Dblpcixdjbd}; Harmish Khambhaita {Harmish Khambhaita Dblpehxbaija}; Hendrik Zender {Hendrik Zender Dblpecxjjg}
+A Planning Approach to Active Visual Search in Large Environments | Moritz Göbelbecker {Moritz Göbelbecker Dblpegxgjjg}; Alper Aydemir {Alper Aydemir Dblpfcxeed}; Andrzej Pronobis {Andrzej Pronobis Dblpdjxbeee}; Kristoffer Sjöö {Kristoffer Sjöö Dblpsxkristoffersjoo}; Patric Jensfelt {Patric Jensfelt Dblpgaxeabf}
+Improvement of Multi-AUV Cooperation through Teammate Verification | Michael Misha Novitzky {Michael Misha Novitzky Dblpbihxbgha}
+Continual HTN Robot Task Planning in Open-Ended Domains: A Case Study | Dominik Off {Dominik Off Dblpehxidha}; Jianwei Zhang {Jianwei Zhang Dblpzxjianweizhangb}
+How to Plan When Being Deliberately Misled | Maurice Pagnucco {Maurice Pagnucco Dblppxmauricepagnucco}; David Rajaratnam {David Rajaratnam Dblpfjxeghh}; Hannes Strass {Hannes Strass Dblpfcxecdc}; Michael Thielscher {Michael Thielscher Dblptxmichaelthielscher}
+Autonomous Mobile Robot Control and Learning with the PELEA Architecture | Ezequiel Quintero {Ezequiel Quintero Dblphexbajbj}; Vidal Alcázar {Vidal Alcázar Dblpjbxicca}; Daniel Borrajo {Daniel Borrajo Dblpafxchda}; Juan Fernández-Olivares {Juan Fernández-Olivares Dblpifxedih}; Fernando Fernández {Fernando Fernández Dblpbehxdgjg}; Angel García Olaya {Angel García Olaya Dblpfdxbidf}; Cesar Guzman {Cesar Guzman Dblpddxdicf}; Eva Onaindia {Eva Onaindia Dblpiexfbcb}; David Prior {David Prior Dblpefxicbi}
+Self-Reconfiguration in Modular Robots Using Coalition Games with Uncertainty | Zachary Ramaekers {Zachary Ramaekers Dblpghxbajbj}; Raj Dasgupta {Raj Dasgupta Dblpdxprithvirajdasgupta}; Vladimir Ufimtsev {Vladimir Ufimtsev Dblpejxfgec}; S. G. M. Hossain {S. G. M. Hossain Dblphdxbajbj}; Carl A. Nelson {Carl A. Nelson Dblpiixgjig}
+Task Behavior and Interaction Planning for a Mobile Service Robot that Occasionally Requires Help | Stephanie Rosenthal {Stephanie Rosenthal Dblpccxebij}; Manuela M. Veloso {Manuela M. Veloso Dblpvxmanuelamveloso}; Anind K. Dey {Anind K. Dey Dblpaexegfc}
+NeuroNavigator: A Hippocampus-Inspired Cognitive Architecture for Spiking Network Implementation | Alexei V. Samsonovich {Alexei V. Samsonovich Dblphgxdehj}; Giorgio A. Ascoli {Giorgio A. Ascoli Dblpbbxdffh}
+Execution and Representation of Actions and Plans in ActionPool Method | Tapio Taipalus {Tapio Taipalus Dblpigxbachh}
+Dynamic Temporal Planning for Multirobot Systems | Ugur C. Usug {Ugur C. Usug Dblpjhxbajbj}; Sanem Sariel Talay {Sanem Sariel Talay Dblpbhxidjj}
+Visual Search and Multirobot Collaboration Based on Hierarchical Planning | Shiqi Zhang {Shiqi Zhang Dblpadxjjgeyb}; Mohan Sridharan {Mohan Sridharan Dblpdcxgbjh}
+@session Organizers |
+@talk Organizing committee | Sanem Sariel-Talay {Sanem Sariel Talay Dblpbhxidjj} [organizer]; Stephen F. Smith {Stephen F. Smith Dblpsxstephenfsmith} [organizer]; Nilufer Onder {Nilufer Onder Dblpeaxghde} [organizer]

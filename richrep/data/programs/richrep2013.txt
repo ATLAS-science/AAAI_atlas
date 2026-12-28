@@ -1,0 +1,31 @@
+# Rich Representations 2013, held with AAAI 2013
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7014 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7024 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7041 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7056 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7075 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7095 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7096 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7097 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7147 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7163 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7164 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7349 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7350 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2511 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# front matter or no authors, left out: Preface
+Rates for Inductive Learning of Compositional Models | Adrian Barbu {Adrian Barbu Dblpfjxdgaa}; Maria Pavlovskaia {Maria Pavlovskaia Dblpbdixffjh}; Song Chun Zhu {Song Chun Zhu Dblpbaxbadbd}
+Learning Perceptual Causality from Video | Amy Sue Fire {Amy Sue Fire Dblpbdixfgbd}; Song-Chun Zhu {Song Chun Zhu Dblpbaxbadbd}
+Symbol Acquisition for Task-Level Planning | George Dimitri Konidaris {George Dimitri Konidaris Dblpfgxghgc}; Leslie Pack Kaelbling {Leslie Pack Kaelbling Dblpkxlesliepackkaelbling}; Tomás Lozano-Pérez {Tomás Lozano-Pérez Dblpjaxhfc}
+Learning Behavior Hierarchies via High-Dimensional Sensor Projection | Simon D. Levy {Simon D. Levy Dblphhxgbec}; Suraj Bajracharya {Suraj Bajracharya Dblpbdixfgai}; Ross W. Gayler {Ross W. Gayler Dblpbaxefed}
+Representation Search through Generate and Test | Ashique Rupam Mahmood {Ashique Rupam Mahmood Dblpbcaxgjdf}; Richard S. Sutton {Richard S. Sutton Dblpeixgaha}
+The Construction of Reality in a Cognitive System | Michael S. P. Miller {Michael S. P. Miller Dblpbbhxiahf}
+Two Perspectives on Learning Rich Representations from Robot Experience | Joseph Modayil {Joseph Modayil Dblpagxgjfb}
+Top-Down Abstraction Learning Using Prediction as a Supervisory Signal | Jonathan Mugan {Jonathan Mugan Dblpjixheeb}
+Organizers | Marc Pickett {Marc Pickett Dblpbcxcdbe}
+Building on Deep Learning | Marc Pickett {Marc Pickett Dblpbcxcdbe}
+Events, Interest, Segmentation, Binding and Hierarchy | Richard James Rohwer {Richard James Rohwer Dblpbdixfgac}
+Autonomous Hierarchical POMDP Planning from Low-Level Sensors | Shawn Squire {Shawn Squire Dblpbdixffjb}; Marie desJardins {Marie desJardins Dblpjhxbijd}
+@session Organizers |
+@talk Organizing committee | Marc Pickett {Marc Pickett Dblpbcxcdbe} [organizer]; Benjamin Kuipers {Benjamin Kuipers Dblpkxbenjaminkuipers} [organizer]; Yann LeCun {Yann LeCun Dblplxyannlecun} [organizer]; Clayton Morrison {Clayton Morrison Dblpdifxbbgb} [organizer]

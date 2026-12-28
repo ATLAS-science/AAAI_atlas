@@ -1,0 +1,12 @@
+# StreamingCL 2026, held with AAAI 2026
+# source: https://ceur-ws.org/Vol-4183 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Towards Streaming Continual Learning for Earth Observation Multimodal Foundation Models | Marcello Matteo Declich {Marcello Matteo Declich Dblpebaxfagj}
+Online Learning for Energy Consumption Forecasting in Heavy-Duty Electric Vehicles | Yuantao Fan {Yuantao Fan Dblpbhaxabjg}; Zhenkan Wang {Zhenkan Wang Dblpdgcxaicg}; Slawomir Nowaczyk {Slawomir Nowaczyk Dblpddxefei}
+Tracking Adaptation Time: Metrics for Temporal Distribution Shift | Lorenzo Iovine {Lorenzo Iovine Dblpebjxgici}; Giacomo Ziffer {Giacomo Ziffer Dblpcifxhaga}; Emanuele Della Valle {Emanuele Della Valle Dblpjbxefcg}
+Bridging Streaming Continual Learning via In-Context Large Tabular Models | Afonso Lourenço {Afonso Lourenço Dblpddbxbfig}; João Gama {João Gama Dblpgxjgama}; Eric P. Xing {Eric P. Xing Dblpdgxdiff}; Goreti Marreiros {Goreti Marreiros Dblpgixffih}
+Online Learning Supported by Foundation Models for Anomaly Detection in Industrial Settings | Aurora Esteban Toscano {Aurora Esteban Toscano Dblpedexgede}; Sepideh Pashami {Sepideh Pashami Dblphcxeaah}; Felix Nilsson {Felix Nilsson Dblpcgdxhdbi}; Luka Smeets {Luka Smeets Dblpedexgedd}; Slawomir Nowaczyk {Slawomir Nowaczyk Dblpddxefei}
+Human-Pedagogy Inspired LLM Fine-Tuning Paradigm for Lifelong Leaning and Continual Adaptation | Nitin Vetcha {Nitin Vetcha Dblpecgxiaih}
+SOLAR : A Self-Optimizing Open-Ended Autonomous Agent for Lifelong Learning and Continual Adaptation | Nitin Vetcha {Nitin Vetcha Dblpecgxiaih}; Dianbo Liu {Dianbo Liu Dblpcadxjbcg}
+@session Organizers |
+@talk Organizing committee | Heitor Murilo Gomes {Heitor Murilo Gomes Dblpbdjxdafb} [organizer]; Andrea Cossu {Andrea Cossu Dblpcgcxgcgc} [organizer]; Federico Giannini {Federico Giannini Dblpdeixdhje} [organizer]; Anton Lee {Anton Lee Dblpddaxhfcb} [organizer]; Nuwan Gunasekara {Nuwan Gunasekara Dblphfxihci} [organizer]; Emanuele Della Valle {Emanuele Della Valle Dblpjbxefcg} [organizer]

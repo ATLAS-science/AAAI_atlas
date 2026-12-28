@@ -1,0 +1,57 @@
+# Computational Sustainability 2015, held with AAAI 2015
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10065 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10066 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10070 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10071 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10080 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10081 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10099 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10101 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10104 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10115 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10122 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10133 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10145 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10146 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10154 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10165 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10170 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10180 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10181 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10193 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10198 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10200 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10203 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10205 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10209 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/9625 (read 2026-12-28)
+# source: http://www.aaai.org/Library/Workshops/ws15-06.php (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Recognition of In-Field Frog Chorusing Using Bayesian Nonparametric Microphone Array Processing | Yoshiaki Bando {Yoshiaki Bando Dblpbdjxdggg}; Takuma Otsuka {Takuma Otsuka Dblpigxhhef}; Ikkyu Aihara {Ikkyu Aihara Dblpfgxedgf}; Hiromitsu Awano {Hiromitsu Awano Dblpfixihed}; Katsutoshi Itoyama {Katsutoshi Itoyama Dblphhxeief}; Kazuyoshi Yoshii {Kazuyoshi Yoshii Dblpiexejjd}; Hiroshi Gitchang Okuno {Hiroshi Gitchang Okuno Dblpajxcccc}
+Modeling Ecological Integrity with Bayesian Belief Networks | Juan M. Barrios {Juan M. Barrios Dblpbigxgfbe}; Raúl Sierra-Alcocer {Raúl Sierra-Alcocer Dblpbigxggjg}; Constantino González-Salazar {Constantino González-Salazar Dblpbigxgheg}; Franz E. Mora {Franz E. Mora Dblpbigxgged}; Mariana Munguía {Mariana Munguía Dblpbigxghcc}; Octavio M. Pérez-Maqueo {Octavio M. Pérez-Maqueo Dblpbigxghje}; Isabel Trejo {Isabel Trejo Dblpbigxgfjb}
+Formulating LUTI Calibration as an Optimisation Problem: Estimation of Tranus Shadow Price and Substitution Parameters | Thomas Capelle {Thomas Capelle Dblpbigxgfbd}; Peter F. Sturm {Peter F. Sturm Dblpsxpeterfsturm}; Arthur Vidard {Arthur Vidard Dblpdaxdfjj}; Brian J. Morton {Brian J. Morton Dblpbigxghdf}
+Estimating Reduced Consumption for Dynamic Demand Response | Charalampos Chelmis {Charalampos Chelmis Dblphcxhgji}; Saima Aman {Saima Aman Dblpebxgbai}; Muhammad Rizwan Saeed {Muhammad Rizwan Saeed Dblpbfixjahf}; Marc Frîncu {Marc Frîncu Dblpijxcba}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
+Toward Social Media Opinion Mining for Sustainability Research | Rundong Du {Rundong Du Dblpbigxggig}; Zhongming Lu {Zhongming Lu Dblpbhfxegeg}; Arka Pandit {Arka Pandit Dblpbhjxaced}; Da Kuang {Da Kuang Dblphjxcjhj}; John Crittenden {John Crittenden Dblpfcxejab}; Haesun Park {Haesun Park Dblphixfdcc}
+An Additive Autoregressive Hidden Markov Model for Energy Disaggregation | Kirstin Early {Kirstin Early Dblpbiexcedg}; J. Zico Kolter {J. Zico Kolter Dblpghxcfcg}
+Interactive Multi-Consumer Power Cooperatives with Learning and Axiomatic Cost and Risk Disaggregation | Abbas Ehsanfar {Abbas Ehsanfar Dblpbifxajhd}; Babak Heydari {Babak Heydari Dblpgbxfdjc}
+Privacy-Utility Trade-Off for Time-Series with Application to Smart-Meter Data | Murat A. Erdogdu {Murat A. Erdogdu Dblpbdjxbcjc}; Nadia Fawaz {Nadia Fawaz Dblpfdxejdi}; Andrea Montanari {Andrea Montanari Dblpidxfaje}
+Game Theoretic Considerations for Optimizing Efficiency of Taxi Systems | Jiarui Gan {Jiarui Gan Dblpbddxbjhf}; Bo An {Bo An Dblpecxgbhiyb}
+Solving Large Sustainable Supply Chain Networks Using Variational Inequalities | Ian Gemp {Ian Gemp Dblpggxbajjg}; Sridhar Mahadevan {Sridhar Mahadevan Dblpjhxdieh}; Bo Liu {Bo Liu Dblpfixcghayg}
+Sustainable Building Design: A Challenge at the Intersection of Machine Learning and Design Optimization | Siamak Safarzadegan Gilan {Siamak Safarzadegan Gilan Dblpfhxbagie}; Bistra Dilkina {Bistra Dilkina Dblpdaxfhbi}
+Biologically Inspired Design: A New Paradigm for AI Research on Computational Sustainability? | Ashok K. Goel {Ashok K. Goel Dblpgxashokkgoel}
+On Heterogeneous Machine Learning Ensembles for Wind Power Prediction | Justin Heinermann {Justin Heinermann Dblpbddxcfeh}; Oliver Kramer {Oliver Kramer Dblpdexehhg}
+A Solution Alternative to Achieve Parcel Connectivity in the Dynamic Reserve Design Problem | Nahid Jafari {Nahid Jafari Dblpbdcxbgcg}; Clinton T. Moore {Clinton T. Moore Dblpbidxhegh}; Jeffrey Hepinstall-Cymerman {Jeffrey Hepinstall-Cymerman Dblpgjxjfje}
+Coarse Models for Bird Migrations Using Clustering and Non-Stationary Markov Chains | Nitin Jain {Nitin Jain Dblpbgxejeb}; Bistra Dilkina {Bistra Dilkina Dblpdaxfhbi}
+Flexibility Meets Variability: A Multiagent Constraint Based Approach for Incorporating Renewables into the Power Grid | Xiaoyue Jiang {Xiaoyue Jiang Dblpahxfgii}; Ramgopal Mettu {Ramgopal Mettu Dblpfexdbge}; K. Brent Venable {K. Brent Venable Dblpvxkristenbrentvenable}; Geoffrey G. Parker {Geoffrey G. Parker Dblpigxbgij}
+Effectiveness of Probability Perception Modeling and Defender Strategy Generation Algorithms in Repeated Stackelberg Games: An Initial Report | Debarun Kar {Debarun Kar Dblpcexeedc}; Fei Fang {Fei Fang Dblpfhxcihiyb}; Francesco Maria Delle Fave {Francesco Maria Delle Fave Dblpiexidjj}; Nicole D. Sintov {Nicole D. Sintov Dblpbgfxhccg}; Milind Tambe {Milind Tambe Dblpghxcggh}; Arlette van Wissen {Arlette van Wissen Dblpjfxhbbg}
+NOTES2: Networks-of-Traces for Epidemic Spread Simulations | Sicong Liu {Sicong Liu Dblpeexjiae}; Yash Garg {Yash Garg Dblpbigxggjd}; K. Selçuk Candan {K. Selçuk Candan Dblpcxkselcukcandan}; Maria Luisa Sapino {Maria Luisa Sapino Dblpsxmarialuisasapino}; Gerardo Chowell-Puente {Gerardo Chowell-Puente Dblpbigxggfd}
+A Noise Scaled Semi Parametric Gaussian Process Model for Real Time Water Network Leak Detection in the Presence of Heteroscedasticity | Obaid Malik {Obaid Malik Dblpabxfaeh}; Siddhartha Ghosh {Siddhartha Ghosh Dblpdixfeef}; Alex Rogers {Alex Rogers Dblpdhxeiej}
+Agents Vote for the Environment: Designing Energy-Efficient Architecture | Leandro Soriano Marcolino {Leandro Soriano Marcolino Dblpdfxbbcg}; David Jason Gerber {David Jason Gerber Dblpbfbxabce}; Boian Kolev {Boian Kolev Dblpbicxjjbh}; Samori Price {Samori Price Dblpbicxjjej}; Evangelos Pantazis {Evangelos Pantazis Dblpbgfxejic}; Ye Tian {Ye Tian Dblpdcxfejf}; Milind Tambe {Milind Tambe Dblpghxcggh}
+Discovering Hotspots and Coldspots of Species Richness in eBird Data | Travis Moore {Travis Moore Dblpfbxihhb}; Weng-Keen Wong {Weng-Keen Wong Dblpbjxbabf}
+A Benchmarking Tool for the International Climate Negotiations | Emmanuel Prados {Emmanuel Prados Dblpcgxgbgd}; Patrick Criqui {Patrick Criqui Dblpbigxggaa}; Constantin Ilasca {Constantin Ilasca Dblpbigxggid}
+Automatic Land Use and Land Cover Classification Using RapidEye Imagery in Mexico | Raúl Sierra-Alcocer {Raúl Sierra-Alcocer Dblpbigxggjg}; Enrique-Daniel Zenteno-Jimenez {Enrique-Daniel Zenteno-Jimenez Dblpbigxgffa}; Juan M. Barrios {Juan M. Barrios Dblpbigxgfbe}
+Predicting Bike Usage for New York City's Bike Sharing System | Divya Singhvi {Divya Singhvi Dblpbigxghch}; Somya Singhvi {Somya Singhvi Dblpbigxgiae}; Peter I. Frazier {Peter I. Frazier Dblpddxbhbb}; Shane G. Henderson {Shane G. Henderson Dblpbexfgic}; Eoin O'Mahony {Eoin O'Mahony Dblpbixbbdj}; David B. Shmoys {David B. Shmoys Dblpsxdavidbshmoys}; Dawn B. Woodard {Dawn B. Woodard Dblphhxicja}
+Forecasting Uncertainty in Electricity Demand | Tri Kurniawan Wijaya {Tri Kurniawan Wijaya Dblpbcgxcfec}; Mathieu Sinn {Mathieu Sinn Dblpdexijci}; Bei Chen {Bei Chen Dblpbbxifff}
+Uncovering Hidden Structure through Parallel Problem Decomposition for the Set Basis Problem | Yexiang Xue {Yexiang Xue Dblpbbhxejad}; Stefano Ermon {Stefano Ermon Dblpehxibdf}; Carla P. Gomes {Carla P. Gomes Dblpgxcarlapgomes}; Bart Selman {Bart Selman Dblpsxbartselman}
+@session Organizers |
+@talk Organizing committee | Bistra Dilkina {Bistra Dilkina Dblpdaxfhbi} [organizer]; Stefano Ermon {Stefano Ermon Dblpehxibdf} [organizer]; Rebecca A. Hutchinson {Rebecca A. Hutchinson Dblpicxjacd} [organizer]; Daniel Sheldon {Daniel Sheldon Dblpfixhgg} [organizer]

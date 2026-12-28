@@ -1,0 +1,24 @@
+# Settings of the W3PHI atlas. It has no repository of its own: it lives in
+# the folder w3phi/ of this conference atlas, and its page is docs/w3phi/
+# (build: ATLAS_SUB=w3phi). Made by tools/import_workshops.py.
+id: w3phi
+short: "W3PHI"
+name: "AAAI Workshop on World Wide Web and Population Health Intelligence"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/AAAI_atlas
+site: https://atlas-science.github.io/AAAI_atlas/w3phi/
+intro: >-
+  Every circle is a person who took part in W3PHI (AAAI Workshop on World Wide Web and Population Health Intelligence).
+  It is about watching the health of a whole country with data from the internet.
+  It was held together with AAAI, the AAAI Conference on Artificial Intelligence (2014-2019), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2014, 2017-2019 (the page of the workshop does not name them or their authors).
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

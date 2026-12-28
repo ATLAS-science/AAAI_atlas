@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Lina-Speech: Gated Linear Attention and Initial-State Tuning for Multi-Sample Prompting Text-To-Speech Synthesis,Théodor Lemerle; Téo Guichoux; Axel Roebel; Nicolas Obin,,,audioaaai2026.txt
+1,2026,paper,AudioBERTScore: Objective Evaluation of Environmental Sound Synthesis Based on Similarity of Audio Embedding Sequences,Minoru Kishi; Ryosuke Sakai; Shinnosuke Takamichi; Yusuke Kanamori; Yuki Okamoto,,,audioaaai2026.txt
+1,2026,paper,Semi-supervised Acoustic Scene Classification under Spatial-Temporal Variability with a CRNN-based Model,Haowen Li; Mou Wang; Zhengding Luo; Ee-Leng Tan; Ziyi Yang; Woon-Seng Gan,,,audioaaai2026.txt
+1,2026,paper,Online Independent Low-Rank Matrix Analysis as a Lightweight and Trainable Model for Real-Time Multichannel Music Source Separation,Taishi Nakashima; Nobutaka Ono,,,audioaaai2026.txt
+1,2026,paper,Train multi-modal LLM to understand diverse speech paralinguistics by distilling from teacher with meta-information prompt,Jeremy Wong; Muhammad Huzaifah; Hardik Sailor; Shuo Sun; Kye Min Tan; Bin Wang; Qiongqiong Wang; Wenyu Zhang; Xunlong Zou; Nancy F. Chen; Ai Ti Aw,,,audioaaai2026.txt
+1,2026,paper,Latent-RQ: Enhancing Speech Pre-training with Latent Representations and Random Quantization,Muhammad Huzaifah; Hardik Sailor; Jeremy Wong; Nancy F. Chen; Ai Ti Aw,,,audioaaai2026.txt
+1,2026,paper,Can You Hear Naples? Building and Benchmarking a Neapolitan Speech Corpus,Michael Cacioli; Liam Eggleston; Jatin Sarabu; Kevin Zhu,,,audioaaai2026.txt
+1,2026,paper,AudioRAG: A Challenging Benchmark for Audio Reasoning and Information Retrieval,Jingru Lin; Chen Zhang; Tianrui Wang; Haizhou Li,,,audioaaai2026.txt
+1,2026,session,Organizers,,,,audioaaai2026.txt
+1,2026,talk,Organizing committee,Tatsuya Komatsu (organizer); Keisuke Imoto (organizer); Xiaoxue Gao (organizer); Nobutaka Ono (organizer); Nancy F. Chen (organizer),Organizers,,audioaaai2026.txt

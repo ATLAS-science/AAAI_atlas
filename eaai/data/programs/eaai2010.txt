@@ -1,0 +1,14 @@
+# EAAI 2010, held with AAAI 2010
+# source: https://dblp.org/rec/conf/eaai/2010 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Leveraging Mixed Reality Infrastructure for Robotics and Applied AI Instruction | Jacky Baltes {Jacky Baltes Dblpbxjackybaltes}; John Anderson {John Anderson Dblpfexhcei}
+Teaching Introductory Artificial Intelligence with Pac-Man | John DeNero {John DeNero Dblpjbxedba}; Dan Klein {Dan Klein Dblpjdxgaifyb}
+An Action Research Report from a Multi-Year Approach to Teaching Artificial Intelligence at the K-6 Level | Clinton Heinze {Clinton Heinze Dblpfdxgja}; Janet Haase {Janet Haase Dblpdfgxeifb}; Helen Higgins {Helen Higgins Dblpdfgxehjd}
+A Course-Long Information Retrieval Project | David Kauchak {David Kauchak Dblphbxghec}
+Designing the Finch: Creating a Robot Aligned to Computer Science Concepts | Tom Lauwers {Tom Lauwers Dblpaaxbiag}; Illah R. Nourbakhsh {Illah R. Nourbakhsh Dblpdexcfba}
+The Tekkotsu "Crew": Teaching Robot Programming at a Higher Level | David S. Touretzky {David S. Touretzky Dblpefxeceg}; Ethan J. Tira-Thompson {Ethan J. Tira-Thompson Dblpgexedja}
+A Simulator for Teaching Robotics Programming Using the iRobot Create | Andrew Hettlinger {Andrew Hettlinger Dblpdfgxfdej}; Matthew R. Boutell {Matthew R. Boutell Dblpbxmatthewrboutell}
+Teaching Artificial Intelligence and Robotics Via Games | Daniel Wong {Daniel Wong Dblpdaxejfeyb}; Ryan Zink {Ryan Zink Dblpbbgxidbd}; Sven Koenig {Sven Koenig Dblpkxsvenkoenig}
+Model AI Assignments | Todd W. Neller {Todd W. Neller Dblpabxfhaj}; John DeNero {John DeNero Dblpjbxedba}; Dan Klein {Dan Klein Dblpjdxgaifyb}; Sven Koenig {Sven Koenig Dblpkxsvenkoenig}; William Yeoh {William Yeoh Dblpjhxecidyb}; Xiaoming Zheng {Xiaoming Zheng Dblpbgxdbia}; Kenny Daniel {Kenny Daniel Dblpfcxgfba}; Alex Nash {Alex Nash Dblpdbxeabc}; Zachary Dodds {Zachary Dodds Dblpejxhee}; Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje}; David Poole {David L. Poole Dblppxdavidpoole}; Christopher Brooks {Christopher Brooks Dblpdaxciej}
+@session Organizers |
+@talk Organizing committee | Mehran Sahami {Mehran Sahami Dblpjgxeib} [organizer]

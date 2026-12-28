@@ -1,0 +1,11 @@
+# EAAI 2011, held with AAAI 2011
+# source: https://dblp.org/rec/conf/eaai/2011 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Science Fiction as an Introduction to AI Research | Judy Goldsmith {Judy Goldsmith Dblpgxjudygoldsmith}; Nicholas Mattei {Nicholas Mattei Dblpfexhbbf}
+Introducing Uninformed Search with Tangible Board Games | Fred G. Martin {Fred Martin Dblpjbxcahb}
+Teaching Introductory Artificial Intelligence through Java-Based Games | Amy McGovern {Amy McGovern Dblpgbxcaa}; Zachery Tidwel {Zachery Tidwel Dblpdfgxegif}; Derek Rushing {Derek Rushing Dblpdfgxfbjd}
+Teaching Reinforcement Learning with Mario: An Argument and Case Study | Matthew Edmund Taylor {Matthew E. Taylor Dblpegxecih}
+Playing to Program: Towards an Intelligent Programming Tutor for RUR-PLE | Marie desJardins {Marie desJardins Dblpjhxbijd}; Amy Ciavolino {Amy Ciavolino Dblpeexbafdg}; Robert Deloatch {Robert Deloatch Dblpbhfxgejh}; Eliana Feasley {Eliana Feasley Dblpbbgxhfhj}
+Model AI Assignments 2011 | Todd W. Neller {Todd W. Neller Dblpabxfhaj}; Marie desJardins {Marie desJardins Dblpjhxbijd}; Tim Oates {Tim Oates Dblpdexdice}; Matthew E. Taylor {Matthew E. Taylor Dblpegxecih}
+@session Organizers |
+@talk Organizing committee | Marie desJardins {Marie desJardins Dblpjhxbijd} [organizer]

@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrea-bonarini-dblpeixdfjc, dblp: "48/3592"}
+  - {id: name:anne-schauder-dblphbxgfia, dblp: "71/6580"}
+  - {id: name:beverly-park-woolf-dblpwxbeverlyparkwoolf, dblp: "w/BeverlyParkWoolf"}
+  - {id: name:bradley-a-goodman-dblpaixbbad, dblp: "08/1103"}
+  - {id: name:carlton-j-sparrell-dblpcaxbbgc, dblp: "20/1162"}
+  - {id: name:daniel-d-suthers-dblpidxfhce, dblp: "83/5724"}
+  - {id: name:david-b-koons-dblpjcxbaff, dblp: "92/1055"}
+  - {id: name:diane-j-litman-dblplxdianejlitman, dblp: "l/DianeJLitman"}
+  - {id: name:eduard-h-hovy-dblpehxcefe, dblp: "47/2454"}
+  - {id: name:elisabeth-andre-dblpaxeandre, dblp: "a/EAndre"}
+  - {id: name:john-d-burger-dblpicxbagd, dblp: "82/1063"}
+  - {id: name:jurgen-krause-dblpffxfhieyb, dblp: "55/5784-1"}
+  - {id: name:kathleen-r-mckeown-dblpmxkathleenmckeown, dblp: "m/KathleenMcKeown"}
+  - {id: name:kristinn-r-thorisson-dblptxkrthorisson, dblp: "t/KRThorisson"}
+  - {id: name:mark-t-maybury-dblpbjxcec, dblp: "19/242"}
+  - {id: name:matthew-cornell-dblpcxmatthewcornell, dblp: "c/MatthewCornell"}
+  - {id: name:mike-halasz-dblpebxdh, dblp: "41/37"}
+  - {id: name:mira-vossers-dblpfexfhii, dblp: "54/5788"}
+  - {id: name:oliviero-stock-dblpsxolivierostock, dblp: "s/OlivieroStock"}
+  - {id: name:ralph-j-marshall-dblpeaxfhih, dblp: "40/5787"}
+  - {id: name:rebecca-j-passonneau-dblpaexgjg, dblp: "04/696"}
+  - {id: name:sieu-phan-dblpbdxefhi, dblp: "13/4578"}
+  - {id: name:steven-f-roth-dblpbfxbfaf, dblp: "15/1505"}
+  - {id: name:steven-feiner-dblpfxstevenfeiner, dblp: "f/StevenFeiner"}
+  - {id: name:suhayya-abu-hakima-dblpcgxcbbb, dblp: "26/2111"}
+  - {id: name:thomas-rist-dblpibxccj, dblp: "81/229"}
+  - {id: name:william-e-hefley-dblphxbillhefley, dblp: "h/BillHefley"}
+  - {id: name:winfried-graf-dblpjbxehge, dblp: "91/4764"}
+  - {id: name:wolfgang-finkler-dblpddxechc, dblp: "33/4272"}
+  - {id: name:wolfgang-wahlster-dblpwxwolfgangwahlster, dblp: "w/WolfgangWahlster"}
+  - {id: name:yigal-arens-dblpaxyigalarens, dblp: "a/YigalArens"}

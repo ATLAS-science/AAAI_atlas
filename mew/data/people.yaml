@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:angelica-lim-dblpdbxbaaai, dblp: "31/10008"}
+  - {id: name:aran-nayebi-dblpedxhggb, dblp: "43/7661"}
+  - {id: name:aritra-das-dblpeexcijd, dblp: "44/2893"}
+  - {id: name:caryn-tran-dblpcfbxfffa, dblp: "251/5550"}
+  - {id: name:daniele-nardi-dblpnxdanielenardi, dblp: "n/DanieleNardi"}
+  - {id: name:elizaveta-tennant-dblpddixgfjc, dblp: "338/6592"}
+  - {id: name:francesco-giarrusso-dblpecaxaffe, dblp: "420/0554"}
+  - {id: name:hiroshi-yamakawa-dblpcbxfaeb, dblp: "21/5041"}
+  - {id: name:jessica-tang-dblpeaixeiig, dblp: "408/4886"}
+  - {id: name:katie-sun-dblpecdxibeg, dblp: "423/8146"}
+  - {id: name:louise-a-dennis-dblpfixbhfa, dblp: "58/1750"}
+  - {id: name:marija-slavkovik-dblpeaxchje, dblp: "40/2794"}
+  - {id: name:masashi-takeshita-dblpdbfxjbea, dblp: "315/9140"}
+  - {id: name:maureen-herbert-dblpecdxhbgj, dblp: "423/7169"}
+  - {id: name:max-kanwal-dblpebcxcfgh, dblp: "412/2567"}
+  - {id: name:mayank-goel-dblphcxbbcjj, dblp: "72/11299"}
+  - {id: name:michael-fisher-dblpfxmichaelfisher, dblp: "f/MichaelFisher"}
+  - {id: name:misaki-inoue-dblpedexgedc, dblp: "434/6432"}
+  - {id: name:olga-e-sorokoletova-dblpdiixaaee, dblp: "388/0044"}
+  - {id: name:paras-chopra-dblpfbxjbde, dblp: "51/9134"}
+  - {id: name:patrick-mineault-dblpebaxehdi, dblp: "410/4738"}
+  - {id: name:rafal-rzepka-dblpbhxdejd, dblp: "17/3493"}
+  - {id: name:raynaldio-limarga-dblpchjxeiei, dblp: "279/4848"}
+  - {id: name:ryutaro-ichise-dblpcexfdic, dblp: "24/5382"}
+  - {id: name:sheila-a-mcilraith-dblpggxdccb, dblp: "66/3221"}
+  - {id: name:silviu-pitis-dblpcbcxbceb, dblp: "212/1241"}
+  - {id: name:taichiro-endo-dblpeaaxieaa, dblp: "400/8400"}
+  - {id: name:vincenzo-suriani-dblpcadxiibe, dblp: "203/8814"}
+  - {id: name:yasaman-etesam-dblpdcixhjdd, dblp: "328/7933"}

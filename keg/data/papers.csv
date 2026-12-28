@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,session,Organizers,,,,keg2018.txt
+1,2018,talk,Organizing committee,Joseph C. Osborn (organizer); Matthew Guzdial (organizer); Adam Summerville (organizer),Organizers,,keg2018.txt
+2,2019,paper,Extracting Policies from Replays to Improve MCTS in Real Time Strategy Games,Zuozhi Yang; Santiago Ontañón,,,keg2019.txt
+2,2019,paper,Extracting CCGs for Plan Recognition in RTS Games,Pavan Kantharaju; Santiago Ontañón; Christopher W. Geib,,,keg2019.txt
+2,2019,paper,Unsupervised Methods For Subgoal Discovery During Intrinsic Motivation in Model-Free Hierarchical Reinforcement Learning,Jacob Rafati; David C. Noelle,,,keg2019.txt
+2,2019,paper,Taking the Scenic Route: Automatic Exploration for Videogames,Zeping Zhan; Batu Aytemiz; Adam M. Smith,,,keg2019.txt
+2,2019,paper,Intuitive Rules Design Evaluation Methods and Case Study,Joseph Alexander Brown; Hamna Aslam; Munir Makhmutov; Giancarlo Succi,,,keg2019.txt
+2,2019,paper,"Kwiri - What, When, Where and Who: Everything You Ever Wanted to Know About Your Game But Didn't Know How to Ask",Tiago Machado; Daniel Gopstein; Andy Nealen; Julian Togelius,,,keg2019.txt
+2,2019,paper,GenerationMania: Learning to Semantically Choreograph,Zhiyu Lin; Mark O. Riedl; Kyle Xiao,,,keg2019.txt
+2,2019,paper,Exploring EPCG in The Witness,Nathan R. Sturtevant,,,keg2019.txt
+2,2019,paper,Clustering Player Strategies from Variable-Length Game Logs in Dominion,Henry Bendekgey,,,keg2019.txt
+2,2019,paper,Strategic Features for General Games,Cameron Browne; Dennis J. N. J. Soemers; Éric Piette,,,keg2019.txt
+2,2019,paper,Discretization of Game Space by Environment Attributes,Alexander Braylan; Risto Miikkulainen,,,keg2019.txt
+2,2019,session,Organizers,,,,keg2019.txt
+2,2019,talk,Organizing committee,Matthew Guzdial (organizer); Joseph C. Osborn (organizer); Sam Snodgrass (organizer),Organizers,,keg2019.txt

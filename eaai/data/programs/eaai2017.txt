@@ -1,0 +1,16 @@
+# EAAI 2017, held with AAAI 2017
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Model AI Assignments 2017 | Todd W. Neller {Todd W. Neller Dblpabxfhaj}; Joshua Eckroth {Joshua Eckroth Dblpbbhxeiga}; Sravana Reddy {Sravana Reddy Dblpadxjabe}; Joshua Ziegler {Joshua Ziegler Dblpbjfxicbg}; Jason M. Bindewald {Jason M. Bindewald Dblpbejxbeca}; Gilbert L. Peterson {Gilbert L. Peterson Dblpfjxhcc}; Thomas P. Way {Thomas P. Way Dblpbfxdeg}; Paula Matuszek {Paula Matuszek Dblpbicxgjic}; Lillian N. Cassel {Lillian N. Cassel Dblpcxlillianncassel}; Mary-Angela Papalaskari {Mary-Angela Papalaskari Dblpgixgcge}; Carol Weiss {Carol Weiss Dblpbjfxibcj}; Ariel Anders {Ariel Anders Dblpbgfxbcic}; Sertac Karaman {Sertac Karaman Dblpefxbhbi}
+Open-Ended Robotics Exploration Projects for Budding Researchers | David R. Musicant {David R. Musicant Dblpfgxcbjf}; Abha Laddha {Abha Laddha Dblpbjfxibfe}; Tom Choi {Tom Choi Dblpbjfxibih}
+Cornhole: A Widely-Accessible AI Robotics Task | Nate Derbinsky {Nate Derbinsky Dblpdfxhbfa}; Tyler M. Frasca {Tyler M. Frasca Dblpbhixigig}
+Creating Serious Robots That Improve Society | Susan P. Imberman {Susan P. Imberman Dblpefxbdff}; Jean McManus {Jean McManus Dblpbjfxibge}; Gina Otts {Gina Otts Dblpbjfxicfa}
+A Summer Research Experience in Robotics | Cindy M. Grimm {Cindy M. Grimm Dblpgxcindygrimm}; Alicia Lyman-Holt {Alicia Lyman-Holt Dblpbjfxicci}; William D. Smart {William D. Smart Dblpfexbded}
+Dude, Where's My Robot?: A Localization Challenge for Undergraduate Robotics | Paul Ruvolo {Paul Ruvolo Dblpajxgbbh}
+Recovering Concept Prerequisite Relations from University Course Dependencies | Chen Liang {Chen Liang Dblpdfxdccbyb}; Jianbo Ye {Jianbo Ye Dblpcixhjff}; Zhaohui Wu {Zhaohui Wu Dblpfexgcfcyc}; Bart Pursel {Bart Pursel Dblpbgaxbfej}; C. Lee Giles {C. Lee Giles Dblpgxcleegiles}
+An Image Wherever You Look! Making Vision Just Another Sensor for AI/Robotics Projects | Andy Zhang {Andy Zhang Dblpbjfxibhi}; John Lee {John Lee Dblpbhixijaa}; Ciante Jones {Ciante Jones Dblpbjfxibea}; Zachary Dodds {Zachary Dodds Dblpejxhee}
+ARTY: Fueling Creativity through Art, Robotics and Technology for Youth | Debra T. Burhans {Debra T. Burhans Dblphixeihd}; Karthik Dantu {Karthik Dantu Dblpijxbgbe}
+A Monte Carlo Localization Assignment Using a Neato Vacuum with ROS | Zuozhi Yang {Zuozhi Yang Dblpbhixigag}; Todd W. Neller {Todd W. Neller Dblpabxfhaj}
+Online SPARC for Drawing and Animation | Elias Marcopoulos {Elias Marcopoulos Dblpbjfxibjd}; Maede Rayatidamavandi {Maede Rayatidamavandi Dblpbidxajdg}; Crisel Suárez {Crisel Suárez Dblpdfaxfeff}; Yuanlin Zhang {Yuanlin Zhang Dblpzxyuanlinzhang}
+AI Projects for Computer Science Capstone Classes (Extended Abstract) | Matthew E. Taylor {Matthew E. Taylor Dblpegxecih}; Sakire Arslan Ay {Sakire Arslan Ay Dblpggxbcej}
+Application for AI-OCR Module: Auto Detection of Emails/Letter Images | Kelsey Fargas {Kelsey Fargas Dblpbjfxicdb}; Bingjie Zhou {Bingjie Zhou Dblpbjfxicbf}; Elizabeth Staruk {Elizabeth Staruk Dblpbgjxdceb}; Sheila Tejada {Sheila Tejada Dblpjaxfcba}
+Exploring Artificial Intelligence Through Image Recognition | Kelsey Fargas {Kelsey Fargas Dblpbjfxicdb}; Bingjie Zhou {Bingjie Zhou Dblpbjfxicbf}; Elizabeth Staruk {Elizabeth Staruk Dblpbgjxdceb}; Sheila Tejada {Sheila Tejada Dblpjaxfcba}

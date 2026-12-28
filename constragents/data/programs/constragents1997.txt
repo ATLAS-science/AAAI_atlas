@@ -1,0 +1,29 @@
+# Constraints & Agents 1997, held with AAAI 1997
+# source: https://dblp.org/rec/conf/aaai/1997ca (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Compromise Strategies for Constraint Agents | Eugene C. Freuder {Eugene C. Freuder Dblpfxeugenecfreuder}; Peggy S. Eaton {Peggy S. Eaton Dblpbbxeeeg}
+Dynamic Prioritization of Complex Agents in Distributed Constraint Satisfaction Problems | Aaron A. Armstrong {Aaron A. Armstrong Dblpifxdeih}; Edmund H. Durfee {Edmund H. Durfee Dblpdxehdurfee}
+An Incomplete Method for Solving Distributed Valued Constraint Satisfaction Problems | Michael Lemaître {Michael Lemaître Dblpdehxeieg}; Gérard Verfaillie {Gérard Verfaillie Dblpiixccbd}
+Java Constraint Library: bringing constraints technology on the Internet using the Java language | Marc Torrens {Marc Torrens Dblpgfxedbd}; Rainer Weigel {Rainer Weigel Dblphixbfea}; Boi Faltings {Boi Faltings Dblpfxboifaltings}
+NoGood Caching for MultiAgent Backtrack Search | William S. Havens {William S. Havens Dblphxwshavens}
+A Testbed for the Evaluation of Multi-Agent Communication and Problem-Solving Strategies | Dorothy L. Mammen {Dorothy L. Mammen Dblpigxbahb}; Victor R. Lesser {Victor R. Lesser Dblplxvrlesser}
+Constraints and Agents for a Decentralized Network Infrastructure | Jean-Marc Andreoli {Jean-Marc Andreoli Dblpijxecjj}; Uwe M. Borghoff {Uwe M. Borghoff Dblpbxumborghoff}; Remo Pareschi {Remo Pareschi Dblpdhxeaij}; Stefano Bistarelli {Stefano Bistarelli Dblpfdxgdia}; Ugo Montanari {Ugo Montanari Dblpmxugomontanari}; Francesca Rossi {Francesca Rossi Dblprxfrancescarossi}
+Constraint-Based Agents | Alexander Nareyek {Alexander Nareyek Dblphixgegg}
+Constraint-based specification of reactive multi-agent systems | Amol Dattatraya Mali {Amol Dattatraya Mali Dblpmxadmali}
+Controlling Agents in Smart Matter with Global Constraints | Björn Carlson {Björn Carlson Dblpbexeccc}; Vineet Gupta {Vineet Gupta Dblpgxvineetgupta}; Tad Hogg {Tad Hogg Dblpbbxecjj}
+Technology of Active Objects | Igor Shvetsov {Igor Shvetsov Dblpjexccjf}; Tatyana Nesterenko {Tatyana Nesterenko Dblpfexeidd}; Serge Starovit {Serge Starovit Dblpcgxgfge}
+Waffler: A Constraint-Directed Approach to Intelligent Agent Design | John Anderson {John Anderson Dblpdhxcggg}
+Combining Constraint Propagation and Backtracking for Distributed Engineering | Charles Petrie {Charles Petrie Dblpaexcdbc}; Heecheol Jeon {Heecheol Jeon Dblpegxehab}; Mark R. Cutkosky {Mark R. Cutkosky Dblpdexciig}
+Constraints and Agents in MADE-smart | Leo Obrst {Leo Obrst Dblphcxbff}
+Constraint-Based Discourse Agents | Toby Donaldson {Toby Donaldson Dblpcdxebi}; Robin Cohen {Robin Cohen Dblpcexeeb}
+Distributed Component-Centered Design as Agent-Based Distributed Constraint Optimization | H. Van Dyke Parunak {H. Van Dyke Parunak Dblppxhvdparunak}; Allen C. Ward {Allen C. Ward Dblpfexbahe}; Mitchell Fleischer {Mitchell Fleischer Dblpfgxghe}; John A. Sauter {John A. Sauter Dblpjjxefed}; Tzyy-Chuh Chang {Tzyy-Chuh Chang Dblpdehxegfg}
+Multi-agent Planning via Mutually Constraining the Space of Behaviour | Austin Tate {Austin Tate Dblpiaxgaae}
+Suggestion Strategies for Constraint-Based Matchmaker Agents | Eugene C. Freuder {Eugene C. Freuder Dblpfxeugenecfreuder}; Richard J. Wallace {Richard J. Wallace Dblpeexejae}
+Agent-Based Cooperative Scheduling | Seshashayee S. Murthy {Seshashayee S. Murthy Dblpgexcbeh}; John Rachlin {John Rachlin Dblpbixfbdc}; Rama Akkiraju {Rama Akkiraju Dblpafxciii}; Frederick Y. Wu {Frederick Y. Wu Dblpfbxcjbd}
+Contract-Based Distributed Scheduling for Distributed Processing | David J. Musliner {David J. Musliner Dblpmxdavidjmusliner}; Mark S. Boddy {Mark S. Boddy Dblpjdxfgic}
+Distributed Medical Evacuation Planning: What Problem Should Each Agent Solve? | Victor Saks {Victor Saks Dblphdxcjj}; Gretchen Braidic {Gretchen Braidic Dblpdehxeeia}; Alexander Kott {Alexander Kott Dblpcjxbbgd}; Corey Kirschner {Corey Kirschner Dblpdehxefai}
+Iterative Constraint-based Repair for Multiagent Scheduling | Kazuo Miyashita {Kazuo Miyashita Dblphjxfjjj}
+Producing and Improving Time Tables by Means of Constraint and Multi-agent Systems | Kay Anke {Kay Anke Dblpdehxeefa}; Rainer Staudte {Rainer Staudte Dblphjxcjcf}; Werner Dilger {Werner Dilger Dblpdxwdilger}
+Solving a Real-life Nurses Time Tabling and Transportation Problem Using Distributed CSP Techniques | Gadi Solotorvsky {Gadi Solotorvsky Dblpdehxeifa}; Ehud Gudes {Ehud Gudes Dblpgxehudgudes}
+@session Organizers |
+@talk Organizing committee | Eugene C. Freuder {Eugene C. Freuder Dblpfxeugenecfreuder} [organizer]

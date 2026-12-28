@@ -1,0 +1,8 @@
+# EAAI 2014, held with AAAI 2014
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Model AI Assignments 2014 | Todd W. Neller {Todd W. Neller Dblpabxfhaj}; Laura E. Brown {Laura E. Brown Dblpgexgjhi}; Roger L. West {Roger L. West Dblpbejxbcdc}; James E. Heliotis {James E. Heliotis Dblpagxccjf}; Sean Strout {Sean Strout Dblpjcxgje}; Ivona Bezáková {Ivona Bezáková Dblphbxbia}; Bikramjit Banerjee {Bikramjit Banerjee Dblpbixggje}; Daniel Lucas Thompson {Daniel Lucas Thompson Dblpbhixigff}
+Jim: A Platform for Affective AI in an Interdisciplinary Setting | Robert Selkowitz {Robert Selkowitz Dblphjxjjcc}; Michael Heilemann {Michael Heilemann Dblpihxidee}; Jon Mrowczynski {Jon Mrowczynski Dblpbejxbdgj}
+Easychair as a Pedagogical Tool: Engaging Graduate Students in the Reviewing Process | Kartik Talamadupula {Kartik Talamadupula Dblpjjxcejh}; Subbarao Kambhampati {Subbarao Kambhampati Dblpkxskambhampati}
+Teaching With Watson | Michael Wollowski {Michael Wollowski Dblpbbxeaci}
+Shallow Blue: Lego-Based Embodied AI as a Platform for Cross-Curricular Project Based Learning | Robert Selkowitz {Robert Selkowitz Dblphjxjjcc}; Debra T. Burhans {Debra T. Burhans Dblphixeihd}
+DOROTHY: Enhancing Bidirectional Communication between a 3D Programming Interface and Mobile Robots | Emilie Featherston {Emilie Featherston Dblpbejxbcdf}; Mohan Sridharan {Mohan Sridharan Dblpdcxgbjh}; Susan Darling Urban {Susan Darling Urban Dblpgcxbbjc}; Joseph E. Urban {Joseph E. Urban Dblpuxjosepheurban}

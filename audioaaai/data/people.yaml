@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ai-ti-aw-dblpeaxdfh, dblp: "40/357"}
+  - {id: name:axel-roebel-dblpdexdhac, dblp: "34/3702"}
+  - {id: name:chen-zhang-dblpjexeaieyff, dblp: "94/4084-55"}
+  - {id: name:ee-leng-tan-dblpjjxcjfj, dblp: "99/2959"}
+  - {id: name:haizhou-li-dblpdgxebbi, dblp: "36/4118"}
+  - {id: name:haowen-li-dblpbbjxfjfcyb, dblp: "119/5952-1"}
+  - {id: name:hardik-sailor-dblpdcbxdfgh, dblp: "321/3567"}
+  - {id: name:jatin-sarabu-dblpdjbxccei, dblp: "391/2248"}
+  - {id: name:jeremy-wong-dblpgixdgja, dblp: "68/3690"}
+  - {id: name:jingru-lin-dblpddbxghia, dblp: "331/6780"}
+  - {id: name:keisuke-imoto-dblpbeaxciag, dblp: "140/2806"}
+  - {id: name:kevin-zhu-dblpchxghbg, dblp: "27/6716"}
+  - {id: name:kye-min-tan-dblpcgdxeijd, dblp: "263/4893"}
+  - {id: name:minoru-kishi-dblpebcxfagg, dblp: "412/5066"}
+  - {id: name:mou-wang-dblpcbdxghig, dblp: "213/6786"}
+  - {id: name:nancy-f-chen-dblpiexihgb, dblp: "84/8761"}
+  - {id: name:nicolas-obin-dblpfhxhicd, dblp: "57/7823"}
+  - {id: name:nobutaka-ono-dblpihxdhff, dblp: "87/3755"}
+  - {id: name:qiongqiong-wang-dblpibxbaabd, dblp: "81/10013"}
+  - {id: name:ryosuke-sakai-dblpcdfxabif, dblp: "235/0185"}
+  - {id: name:shinnosuke-takamichi-dblpbcexjccb, dblp: "124/9221"}
+  - {id: name:shuo-sun-dblpaexeejd, dblp: "04/4493"}
+  - {id: name:taishi-nakashima-dblpbefxjhhe, dblp: "145/9774"}
+  - {id: name:tatsuya-komatsu-dblpbdgxfbbd, dblp: "136/5113"}
+  - {id: name:teo-guichoux-dblpdiaxgedh, dblp: "380/6437"}
+  - {id: name:theodor-lemerle-dblpdibxeace, dblp: "381/4024"}
+  - {id: name:tianrui-wang-dblpchgxhgdg, dblp: "276/7636"}
+  - {id: name:woon-seng-gan-dblpgxwoonsenggan, dblp: "g/WoonSengGan"}
+  - {id: name:xiaoxue-gao-dblpcdexbcji, dblp: "234/1298"}
+  - {id: name:xunlong-zou-dblpdiaxgdfc, dblp: "380/6352"}
+  - {id: name:yuki-okamoto-dblpchxhhdf, dblp: "27/7735"}
+  - {id: name:yusuke-kanamori-dblpdfdxfefd, dblp: "353/5453"}
+  - {id: name:zhengding-luo-dblpcfixhbia, dblp: "258/7180"}

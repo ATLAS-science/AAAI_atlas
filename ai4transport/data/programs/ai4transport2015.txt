@@ -1,0 +1,23 @@
+# AI for Transportation 2015, held with AAAI 2015
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10062 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10064 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10075 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10097 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10112 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10130 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10194 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10210 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/9832 (read 2026-12-28)
+# source: http://www.aaai.org/Library/Workshops/ws15-05.php (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+A Study of Proxies for Shapley Allocations of Transport Costs | Haris Aziz {Haris Aziz Dblpghxcjgh}; Casey Cahan {Casey Cahan Dblpbfaxgbea}; Charles Gretton {Charles Gretton Dblpdexfjia}; Philip Kilby {Philip Kilby Dblpggxfgah}; Nicholas Scott Mattei {Nicholas Scott Mattei Dblpfexhbbf}; Toby Walsh {Toby Walsh Dblpigxcfhg}
+Optimal Planning Strategy for Ambush Avoidance | Emmanuel Boidot {Emmanuel Boidot Dblpbbhxjcbd}; Aude Marzuoli {Aude Marzuoli Dblpbcexcbif}; Eric Feron {Eric Feron Dblphgxdigg}
+Pricing Procedure in Accordance with Characteristic of Parking Utilization - Analysis Example of Massive Parking Accounting Data | Yuichi Enoki {Yuichi Enoki Dblpbfdxiaab}; Ryo Kanamori {Ryo Kanamori Dblpjaxbbahh}; Takayuki Ito {Takayuki Ito Dblpcexbfdfyb}
+Viewing Traffic Signal Control as a Market-Driven Economy | Isaac K. Isukapati {Isaac K. Isukapati Dblpbigxgahg}; Stephen F. Smith {Stephen F. Smith Dblpsxstephenfsmith}
+Self-Driving Aircraft Towing Vehicles: A Preliminary Report | Robert Morris {Robert A. Morris Dblpdcxcehcyb}; Mai Lee Chang {Mai Lee Chang Dblpbigxgdbi}; Ronald Archer {Ronald Archer Dblpbigxgbbj}; Ernest Vincent Cross II {Ernest Vincent Cross II Dblpijxcehb}; Shelby Thompson {Shelby Thompson Dblpbigxgech}; Jerry L. Franke {Jerry L. Franke Dblpjexjcff}; Robert Christopher Garrett {Robert Christopher Garrett Dblpcjxbbafa}; Waqar Malik {Waqar Malik Dblpcbxccji}; Kerry McGuire {Kerry McGuire Dblpbgexfadf}; Garrett Hemann {Garrett Hemann Dblpdixidgg}
+Optimizing Rotorcraft Approach Trajectories with Acoustic and Land Use Models | Robert A. Morris {Robert A. Morris Dblpdcxcehcyb}; K. Brent Venable {K. Brent Venable Dblpvxkristenbrentvenable}; Matthew Johnson {Matthew Johnson Dblpjxmatthewjohnsonb}
+Adaptive Advice in Automobile Climate Control Systems | Ariel Rosenfeld {Ariel Rosenfeld Dblpbgbxaahd}; Amos Azaria {Amos Azaria Dblpbixjjcd}; Sarit Kraus {Sarit Kraus Dblpkxsaritkraus}; Claudia V. Goldman {Claudia V. Goldman Dblpgfxfdh}; Omer Tsimhoni {Omer Tsimhoni Dblpicxbbc}
+Concept of a Data Thread Based Parking Space Occupancy Prediction in a Berlin Pilot Region | Tim Tiedemann {Tim Tiedemann Dblpbigxgdif}; Thomas Vögele {Thomas Vögele Dblpvxthomasjvogele}; Mario Michael Krell {Mario Michael Krell Dblpbecxeabg}; Jan Hendrik Metzen {Jan Hendrik Metzen Dblpjdxbhbc}; Frank Kirchner {Frank Kirchner Dblpdjxfadi}
+Multi-View Actionable Patterns for Managing Traffic Bottleneck | Xiaodong Yue {Xiaodong Yue Dblpdgxehbgyc}; Longbing Cao {Longbing Cao Dblpbexcfij}; Yufei Chen {Yufei Chen Dblphjxeeijyc}; Bin Xu {Bin Xu Dblpgjxhace}
+@session Organizers |
+@talk Organizing committee | Adi Botea {Adi Botea Dblphdxdeda} [organizer]; Sebastiaan A. Meijer {Sebastiaan A. Meijer Dblpdbxgfjg} [organizer]

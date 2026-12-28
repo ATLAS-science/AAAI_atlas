@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Prevailing Research Areas for Music AI in the Era of Foundation Models,Megan Wei; Mateusz Modrzejewski; Aswin Sivaraman; Dorien Herremans,,,eaim2026.txt
+1,2026,paper,Low-Resource Rhythm Learning of South Asian Beat Structures: Machine Learning Approaches to Nattuvangam,Ankitha Sudarshan; Atharva Vikas Jadhav; Rohini Srihari,,,eaim2026.txt
+1,2026,paper,Artificial Dancing Intelligence: Neural Cellular Automata for Visual Performance of Music,Carlos Mariano Salcedo; Eran Egozy,,,eaim2026.txt
+1,2026,paper,The Circle of Fifths as Latent Geometry in Bach’s Well-Tempered Clavier,Najla Sadek; Joseph Bakarji,,,eaim2026.txt
+1,2026,paper,Silence as Music: Controllable and Interpretable AI for Strategic Silence Placement,Gokul Srinath Seetha Ram,,,eaim2026.txt
+1,2026,paper,Neural Codec Language Model for Controllable Timbre Transfer in Music Synthesis,Sheldon Liu; Tianyu Liu; Deepak Dalakoti; Adithya Suresh; Yueying Teng; Xuefeng Liu; Atanu Roy; Randeep Bhatia; Daniel Hatadi; Prabhjeet Ghuman,,,eaim2026.txt
+1,2026,paper,TS-RaMIA: Membership Inference Attacks for Symbolic Music Generation Models,Yuxuan Liu; Rui Sang; Peihong Zhang; Zhixin Li; Kunyang Zhang; Shengyuan He; Ye Li; Kaiyi Xu; Shengchen Li,,,eaim2026.txt
+1,2026,paper,Encoder-Only Transformers for Melodic Harmonization: Representation Emergence and Inference Strategies,Maximos Kaliakatsos-Papakostas; Dimos Makris; Konstantinos Soiledis; Konstantinos-Theodoros Tsamis,,,eaim2026.txt
+1,2026,paper,Conditional Vocal Timbral Technique Conversion via Embedding-Guided Dual Attribute Modulation,Ting-Chao Hsu; Yi-Hsuan Yang,,,eaim2026.txt
+1,2026,paper,A Novel Diffusion Model Based Approach for Sleep Therapeutic Music Generation,Timo Hromadka; Kevin Monteiro; Sam Nallaperuma,,,eaim2026.txt
+1,2026,paper,Investigating Timbre Representations in CLAP Across Modalities via Perturbations,Devyani Hebbar; Brian McFee,,,eaim2026.txt
+1,2026,paper,SingingSDS: A Singing-Capable Spoken Dialogue System for Conversational Roleplay Applications,Jionghao Han; Jiatong Shi; Masao Someki; Yuxun Tang; Lan Liu; Yiwen Zhao; Wenhao Feng; Shinji Watanabe,,,eaim2026.txt
+1,2026,paper,Postscript on the Musics of Control,Yinuo Chen,,,eaim2026.txt
+1,2026,paper,"LLMs can read music, but struggle to hear it. An evaluation of core music perception tasks",Brandon James Carone; Iran R. Roman; Pablo Ripollés,,,eaim2026.txt
+1,2026,paper,"Emerging AI Technologies for Music: Towards Controllable, Collaborative, and Creative Systems",Keshav Bhandari; Abhinaba Roy; Dorien Herremans; Simon Colton,,,eaim2026.txt
+1,2026,session,Organizers,,,,eaim2026.txt
+1,2026,talk,Organizing committee,Dorien Herremans (organizer); Keshav Bhandari (organizer); Abhinaba Roy (organizer); Simon Colton (organizer); Mathieu Barthet (organizer),Organizers,,eaim2026.txt

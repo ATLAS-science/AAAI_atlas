@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Solving QBF Instances with Nested SAT Solvers,Bart Bogaerts; Tomi Janhunen; Shahab Tasharrofi,,,beyondnp2016.txt
+1,2016,paper,Clauses Versus Gates in CEGAR-Based 2QBF Solving,Valeriy Balabanov; Jie-Hong Roland Jiang; Alan Mishchenko; Christoph Scholl,,,beyondnp2016.txt
+1,2016,paper,Satisfiability and Model Counting in Open Universes,Vaishak Belle,,,beyondnp2016.txt
+1,2016,paper,Extension Variables in QBF Resolution,Olaf Beyersdorff; Leroy Chew; Mikolas Janota,,,beyondnp2016.txt
+1,2016,paper,Subset Minimization in Dynamic Programming on Tree Decompositions,Bernhard Bliem; Günther Charwat; Markus Hecher; Stefan Woltran,,,beyondnp2016.txt
+1,2016,paper,SlimShot: Probabilistic Inference for Web-Scale Knowledge Bases,Eric Gribkoff; Dan Suciu,,,beyondnp2016.txt
+1,2016,paper,Non-CNF QBF Solving with QCIR,Charles Jordan; Will Klieber; Martina Seidl,,,beyondnp2016.txt
+1,2016,paper,Lazy Arithmetic Circuits,Seyed Mehran Kazemi; David Poole,,,beyondnp2016.txt
+1,2016,paper,Exploiting the Hidden Structure of Junction Trees for MPE,Batya Kenig; Avigdor Gal,,,beyondnp2016.txt
+1,2016,paper,Toward Caching Symmetrical Subtheories for Weighted Model Counting,Timothy Kopp; Parag Singla; Henry A. Kautz,,,beyondnp2016.txt
+1,2016,paper,Constrained Sampling and Counting: Universal Hashing Meets SAT Solving,Kuldeep S. Meel; Moshe Y. Vardi; Supratik Chakraborty; Daniel J. Fremont; Sanjit A. Seshia; Dror Fried; Alexander Ivrii; Sharad Malik,,,beyondnp2016.txt
+1,2016,paper,Factorized Databases: A Knowledge Compilation Perspective,Dan Olteanu,,,beyondnp2016.txt
+1,2016,paper,Knowledge Compilation and Weighted Model Counting for Inference in Probabilistic Logic Programs,Jonas Vlasselaer; Angelika Kimmig; Anton Dries; Wannes Meert; Luc De Raedt,,,beyondnp2016.txt
+1,2016,session,Organizers,,,,beyondnp2016.txt
+1,2016,talk,Organizing committee,Adnan Darwiche (organizer); João Marques-Silva (organizer); Pierre Marquis (organizer),Organizers,,beyondnp2016.txt

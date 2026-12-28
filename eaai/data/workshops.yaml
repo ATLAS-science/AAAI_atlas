@@ -1,0 +1,28 @@
+# All EAAI workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2010, dates: "July 11-15, 2010", place: "Atlanta, GA, USA", web: "https://dblp.org/rec/conf/eaai/2010", program: "eaai2010.txt", checked: true, host: aaai}
+- {n: 2, year: 2011, dates: "August 7-11, 2011", place: "San Francisco, CA, USA", web: "https://dblp.org/rec/conf/eaai/2011", program: "eaai2011.txt", checked: true, host: aaai}
+- {n: 3, year: 2012, dates: "July 22-26, 2012", place: "Toronto, Canada", web: "", program: "eaai2012.txt", checked: true, host: aaai}
+- {n: 4, year: 2013, dates: "July 14-18, 2013", place: "Bellevue, WA, USA", web: "https://doi.org/10.1609/aaai.v27i1.8514", program: "eaai2013.txt", checked: true, host: aaai}
+- {n: 5, year: 2014, dates: "July 27-31, 2014", place: "Québec City, Canada", web: "", program: "eaai2014.txt", checked: true, host: aaai}
+- {n: 6, year: 2016, dates: "February 12-17, 2016", place: "Phoenix, AZ, USA", web: "", program: "eaai2016.txt", checked: true, host: aaai}
+- {n: 7, year: 2017, dates: "February 4-9, 2017", place: "San Francisco, CA, USA", web: "", program: "eaai2017.txt", checked: true, host: aaai}
+- {n: 8, year: 2018, dates: "February 2-7, 2018", place: "New Orleans, LA, USA", web: "", program: "eaai2018.txt", checked: true, host: aaai}
+- {n: 9, year: 2019, dates: "January 27 - February 1, 2019", place: "Honolulu, HI, USA", web: "", program: "eaai2019.txt", checked: true, host: aaai}
+- {n: 10, year: 2020, dates: "February 7-12, 2020", place: "New York, NY, USA", web: "", program: "eaai2020.txt", checked: true, host: aaai}
+- {n: 11, year: 2021, dates: "February 2-9, 2021", place: "online", web: "", program: "eaai2021.txt", checked: true, host: aaai}
+- {n: 12, year: 2022, dates: "February 22 - March 1, 2022", place: "online", web: "", program: "eaai2022.txt", checked: true, host: aaai}
+- {n: 13, year: 2023, dates: "February 7-14, 2023", place: "Washington, DC, USA", web: "", program: "eaai2023.txt", checked: true, host: aaai}
+- {n: 14, year: 2024, dates: "February 20-27, 2024", place: "Vancouver, Canada", web: "", program: "eaai2024.txt", checked: true, host: aaai}
+- {n: 15, year: 2025, dates: "February 25 - March 4, 2025", place: "Philadelphia, PA, USA", web: "", program: "eaai2025.txt", checked: true, host: aaai}
+- {n: 16, year: 2026, dates: "January 20-27, 2026", place: "Singapore", web: "", program: "eaai2026.txt", checked: true, host: aaai}

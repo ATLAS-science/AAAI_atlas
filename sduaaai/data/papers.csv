@@ -1,0 +1,83 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Understood in Translation: Transformers for Domain Understanding,Dimitrios Christofidellis; Matteo Manica; Leonidas Georgopoulos; Hans Vandierendonck,,,sduaaai2021.txt
+1,2021,paper,Automatic recognition of figurative language in biomedical articles,Dina Demner-Fushman; Willie J. Rogers; James G. Mork,,,sduaaai2021.txt
+1,2021,paper,Biomedical Corpus Filtering: A Weak Supervision Paradigm With Infused Domain Expertise,Sejal Dua; Ioana Baldini; Dmitriy A. Katz-Rogozhnikov; Emily van der Veen; Allison Britt; Pradeep Mangalath; Laura B. Kleiman; Catherine Del Vecchio Fitz,,,sduaaai2021.txt
+1,2021,paper,Primer AI's Systems for Acronym Identification and Disambiguation,Nicholas Egan; John Bohannon,,,sduaaai2021.txt
+1,2021,paper,Identifying Used Methods and Datasets in Scientific Publications,Michael Färber; Alexander Albers; Felix Schüber,,,sduaaai2021.txt
+1,2021,paper,Diffusion-based Temporal Word Embeddings,Ahnaf Farhan; Roberto Camacho Barranco; Mahmud Shahriar Hossain; Monika Akbar,,,sduaaai2021.txt
+1,2021,paper,Toward A Robust Method for Understanding the Replicability of Research,Ben Gelman; Chae Clark; Scott E. Friedman; Ugur Kuter; James E. Gentile,,,sduaaai2021.txt
+1,2021,paper,Recognizing Figure Labels in Patents,Ming Gong; Xin Wei; Diane Oyen; Jian Wu; Martin Gryder; Liping Yang,,,sduaaai2021.txt
+1,2021,paper,Extraction of Formulaic Expressions from Scientific Papers,Kenichi Iwatsuki; Akiko Aizawa,,,sduaaai2021.txt
+1,2021,paper,Participation of UC3M in SDU@AAAI-21: A Hybrid Approach to Disambiguate Scientific Acronyms,Areej Jaber; Paloma Martínez,,,sduaaai2021.txt
+1,2021,paper,Improving Clinical Document Understanding on COVID-19 Research with Spark NLP,Veysel Kocaman; David Talby,,,sduaaai2021.txt
+1,2021,paper,Effective Ensembling of Transformer based Language Models for Acronyms Identification,Divesh R. Kubal; Apurva Nagvenkar,,,sduaaai2021.txt
+1,2021,paper,Data Augmentations for Document Images,Yunsung Lee; Teakgyu Hong; Seungryong Kim,,,sduaaai2021.txt
+1,2021,paper,A Paragraph-level Multi-task Learning Model for Scientific Fact-Verification,Xiangci Li; Gully A. Burns; Nanyun Peng,,,sduaaai2021.txt
+1,2021,paper,Unsupervised Key-phrase Extraction and Clustering for Classification Scheme in Scientific Publications,Xiajing Li; Marios Daoutis,,,sduaaai2021.txt
+1,2021,paper,Systems at SDU-2021 Task 1: Transformers for Sentence Level Sequence Label,Feng Li; Zhensheng Mai; Wuhe Zou; Wenjie Ou; Xiaolei Qin; Yue Lin; Weidong Zhang,,,sduaaai2021.txt
+1,2021,paper,Interaction Matching for Long-Tail Multi-Label Classification,Sean MacAvaney; Franck Dernoncourt; Walter Chang; Nazli Goharian; Ophir Frieder,,,sduaaai2021.txt
+1,2021,paper,Importance Assessment in Scholarly Networks,Saurav Manchanda; George Karypis,,,sduaaai2021.txt
+1,2021,paper,Understanding and Predicting Retractions of Published Work,Sai Ajay Modukuri; Sarah Michele Rajtmajer; Anna Cinzia Squicciarini; Jian Wu; C. Lee Giles,,,sduaaai2021.txt
+1,2021,paper,BERTKG-DDI: Towards Incorporating Entity-specific Knowledge Graph Information in Predicting Drug-Drug Interactions,Ishani Mondal,,,sduaaai2021.txt
+1,2021,paper,BERT-based Acronym Disambiguation with Multiple Training Strategies,Chunguang Pan; Bingyan Song; Shengguang Wang; Zhipeng Luo,,,sduaaai2021.txt
+1,2021,paper,Dual Reinforcement-Based Specification Generation for Image De-Rendering,Ramakanth Pasunuru; David S. Rosenberg; Gideon Mann; Mohit Bansal,,,sduaaai2021.txt
+1,2021,paper,Acronym Expander at SDU@AAAI-21: an Acronym Disambiguation Module,João L. M. Pereira; Helena Galhardas; Dennis E. Shasha,,,sduaaai2021.txt
+1,2021,paper,Towards a Virtual Librarian for Biologically Inspired Design Knowledge-Based Methods for Document Understanding,Ruth Petit-Bois; Jeffrey Jacob; Spencer Rugaber; Ashok K. Goel,,,sduaaai2021.txt
+1,2021,paper,AI-NLM exploration of the Acronym Identification Shared Task at SDU@AAAI-21,Willie Rogers; Alastair R. Rae; Dina Demner-Fushman,,,sduaaai2021.txt
+1,2021,paper,SciDr at SDU-2020 : IDEAS - Identifying and Disambiguating Everyday Acronyms for Scientific Domain,Aadarsh Singh; Priyanshu Kumar,,,sduaaai2021.txt
+1,2021,paper,On Generating Extended Summaries of Long Documents,Sajad Sotudeh; Arman Cohan; Nazli Goharian,,,sduaaai2021.txt
+1,2021,paper,Probing the SpanBERT Architecture to interpret Scientific Domain Adaptation Challenges for Coreference Resolution,Hariprasad Timmapathini; Anmol Nayak; Sarathchandra Mandadi; Siva Sangada; Vaibhav Kesri; Karthikeyan Ponnalagu; Vijendran Gopalan Venkoparao,,,sduaaai2021.txt
+1,2021,paper,Acronym Identification and Disambiguation Shared Tasks for Scientific Document Understanding,Amir Pouran Ben Veyseh; Franck Dernoncourt; Thien Huu Nguyen; Walter Chang; Leo Anthony Celi,,,sduaaai2021.txt
+1,2021,paper,Multi-span Style Extraction for Generative Reading Comprehension,Junjie Yang; Zhuosheng Zhang; Hai Zhao,,,sduaaai2021.txt
+1,2021,paper,Named Entity Recognition from Synthesis Procedural Text in Materials Science Domain with Attention-Based Approach,Huichen Yang; William H. Hsu,,,sduaaai2021.txt
+1,2021,paper,Leveraging Domain Agnostic and Specific Knowledge for Acronym Disambiguation,Qiwei Zhong; Guanxiong Zeng; Danqing Zhu; Yang Zhang; Wangli Lin; Ben Chen; Jiayu Tang,,,sduaaai2021.txt
+1,2021,paper,AT-BERT: Adversarial Training BERT for Acronym Identification Winning Solution for SDU@AAAI-21,Danqing Zhu; Wangli Lin; Yang Zhang; Qiwei Zhong; Guanxiong Zeng; Weilin Wu; Jiayu Tang,,,sduaaai2021.txt
+1,2021,session,Organizers,,,,sduaaai2021.txt
+1,2021,talk,Organizing committee,Amir Pouran Ben Veyseh (organizer); Franck Dernoncourt (organizer); Thien Huu Nguyen (organizer); Walter Chang (organizer); Leo Anthony Celi (organizer),Organizers,,sduaaai2021.txt
+2,2022,paper,When to Use Which Neural Network? Finding the Right Neural Network Architecture for a Research Problem,Michael Färber; Nicolas Weber,,,sduaaai2022.txt
+2,2022,paper,Acronym Identification using Transformers and Flair Framework,Fazlourrahman Balouchzahi; Oxana Vitman; Hosahalli Lakshmaiah Shashirekha; Grigori Sidorov; Alexander F. Gelbukh,,,sduaaai2022.txt
+2,2022,paper,Extraction of Competing Models using Distant Supervision and Graph Ranking,Swayatta Daw; Vikram Pudi,,,sduaaai2022.txt
+2,2022,paper,Coherence-based Second Chance Autoencoders for Document Understanding,Saria Goudarzvand; Gharib Gharibi; Yugyung Lee,,,sduaaai2022.txt
+2,2022,paper,BERTicsson: A Recommender System For Troubleshooting,Nuria Marzo I Grimalt; Serveh Shalmashi; Forough Yaghoubi; Leif Jonsson; Amir Hossein Payberah,,,sduaaai2022.txt
+2,2022,paper,Deeper Clinical Document Understanding using Relation Extraction,Hasham Ul Haq; Veysel Kocaman; David Talby,,,sduaaai2022.txt
+2,2022,paper,Longitudinal Citation Prediction using Temporal Graph Neural Networks,Andreas Nugaard Holm; Barbara Plank; Dustin Wright; Isabelle Augenstein,,,sduaaai2022.txt
+2,2022,paper,Segmenting Technical Drawing Figures in US Patents,Md Reshad Ul Hoque; Xin Wei; Muntabir Hasan Choudhury; Kehinde Ajayi; Martin Gryder; Jian Wu; Diane Oyen,,,sduaaai2022.txt
+2,2022,paper,A Novel Initial Reminder Framework for Acronym Extraction,Xiusheng Huang; Bin Li; Fei Xia; Yixuan Weng,,,sduaaai2022.txt
+2,2022,paper,CABACE: Injecting Character Sequence Information and Domain Knowledge for Enhanced Acronym and Long-Form Extraction,Nithish Kannen; Divyanshu Sheth; Abhranil Chandra; Shubhraneel Pal,,,sduaaai2022.txt
+2,2022,paper,A Framework for Automated Text Generation Benchmarking,Steven Layne; Sebastian Gehrmann; Franck Dernoncourt; Lidan Wang; Trung Bui; Walter Chang,,,sduaaai2022.txt
+2,2022,paper,PSG: Prompt-based Sequence Generation for Acronym Extraction,Bin Li; Fei Xia; Yixuan Weng; Bin Sun; Shutao Li; Xiusheng Huang,,,sduaaai2022.txt
+2,2022,paper,SimCLAD: A Simple Framework for Contrastive Learning of Acronym Disambiguation,Bin Li; Fei Xia; Yixuan Weng; Xiusheng Huang; Bin Sun,,,sduaaai2022.txt
+2,2022,paper,Acronym Extraction with Hybrid Strategies,Siheng Li; Cheng Yang; Tian Liang; Xinyu Zhu; Chengze Yu; Yujiu Yang,,,sduaaai2022.txt
+2,2022,paper,Zero-Shot and Few-Shot Classification of Biomedical Articles in Context of the COVID-19 Pandemic,Simon Lupart; Benoît Favre; Vassilina Nikoulina; Salah Ait-Mokhtar,,,sduaaai2022.txt
+2,2022,paper,Fine-grained Intent Classification in the Legal Domain,Ankan Mullick; Abhilash Nandy; Manav Nitin Kapadnis; Sohan Patnaik; R. Raghav,,,sduaaai2022.txt
+2,2022,paper,Neural Architectures for Biological Inter-Sentence Relation Extraction,Enrique Noriega-Atala; Peter M. Lovett; Clayton T. Morrison; Mihai Surdeanu,,,sduaaai2022.txt
+2,2022,paper,RerrFact: Reduced Evidence Retrieval Representations for Scientific Claim Verification,Ashish Rana; Deepanshu Khanna; Tirthankar Ghosal; Muskaan Singh; Harpreet Singh; Prashant Singh Rana,,,sduaaai2022.txt
+2,2022,paper,TableParser: Automatic Table Parsing with Weak Supervision from Spreadsheets,Susie Xi Rao; Johannes Rausch; Peter H. Egger; Ce Zhang,,,sduaaai2022.txt
+2,2022,paper,BAM: Benchmarking Argument Mining on Scientific Documents,Florian Ruosch; Cristina Sarasua; Abraham Bernstein,,,sduaaai2022.txt
+2,2022,paper,Sequence Labeling for Citation Field Extractionfrom Cyrillic Script References,Igor Shapiro; Tarek Saier; Michael Färber,,,sduaaai2022.txt
+2,2022,paper,T5 Encoder Based Acronym Disambiguation with Weak Supervision,Gwangho Song; Hongrae Lee; Kyuseok Shim,,,sduaaai2022.txt
+2,2022,paper,Applying Multi-Task Reading Comprehension in Acronym Disambiguation,Yunpeng Tai; Xiaoyu Zhang; Xuefeng Xi,,,sduaaai2022.txt
+2,2022,paper,Scientific Chart Summarization: Datasets and Improved Text Modeling,Hao Tan; Chen-Tse Tsai; Yujie He; Mohit Bansal,,,sduaaai2022.txt
+2,2022,paper,Acronym Extraction and Acronym Disambiguation Shared Tasks at the Scientific Document Understanding Workshop 2022,Amir Pouran Ben Veyseh; Nicole Meister; Franck Dernoncourt; Thien Huu Nguyen,,,sduaaai2022.txt
+2,2022,paper,ADBCMM : Acronym Disambiguation by Building Counterfactuals and Multilingual Mixing,Yixuan Weng; Fei Xia; Bin Li; Xiusheng Huang; Shizhu He,,,sduaaai2022.txt
+2,2022,paper,Prompt-based Model for Acronym Disambiguation via Negative Sampling,Taiqiang Wu; Xingyu Bai; Yujiu Yang,,,sduaaai2022.txt
+2,2022,paper,ANACONDA: Adversarial training with iNtrust loss in ACrONym DisambiguAtion,Fei Xia; Bin Li; Yixuan Weng; Xiusheng Huang; Shizhu He,,,sduaaai2022.txt
+2,2022,paper,Domain Adaptive Pretraining for Multilingual Acronym Extraction,Usama Yaseen; Stefan Langer,,,sduaaai2022.txt
+2,2022,session,Organizers,,,,sduaaai2022.txt
+2,2022,talk,Organizing committee,Amir Pouran Ben Veyseh (organizer); Franck Dernoncourt (organizer); Thien Huu Nguyen (organizer); Walter Chang (organizer); Viet Dac Lai (organizer),Organizers,,sduaaai2022.txt
+3,2023,paper,BERT-based Models for Arabic Long Document Classification,Muhammad Al-Qurishi; Riad Souissi,,,sduaaai2023.txt
+3,2023,paper,"ARDIAS: AI-Enhanced Research Management, Discovery, and Advisory System",Debayan Banerjee; Seid Muhie Yimam; Sushil Awale; Chris Biemann,,,sduaaai2023.txt
+3,2023,paper,Citation Intent Classification Through Weakly Supervised Knowledge Graphs,Xinwei Du; Kian Ahrabian; Arun Baalaaji Sankar Ananthan; Richard Delwin Myloth; Jay Pujara,,,sduaaai2023.txt
+3,2023,paper,Exploiting Contextual Embeddings to Extract Topic Genealogy from Scientific Literature,Alfio Ferrara; Stefano Montanelli; Sergio Picascia; Davide Riva,,,sduaaai2023.txt
+3,2023,paper,Using a Novel Capsule Network For an Innovative Approach to Image Captioning,Shima Javanmardi; Mehrdad Jahanbanifard; Marcello M. Bonsangue; Fons J. Verbeek,,,sduaaai2023.txt
+3,2023,paper,ACL-Fig: A Dataset for Scientific Figure Classification,Zeba Karishma; Shaurya Rohatgi; Kavya Shrinivas Puranik; Jian Wu; C. Lee Giles,,,sduaaai2023.txt
+3,2023,paper,ChemProp: A Dataset with Annotations for Instructional Language in Chemical Patents,Sopan Khosla; Carolyn P. Rosé,,,sduaaai2023.txt
+3,2023,paper,ChartParser: Automatic Chart Parsing for Print-Impaired,Anukriti Kumar; Tanuja Ganu,,,sduaaai2023.txt
+3,2023,paper,"Detect, Retrieve, Comprehend: A Flexible Framework for Zero-Shot Document-Level Question Answering",Tavish McDonald; Brian Tsan; Amar Saini; Juanita Ordonez; Luis Gutierrez; Phan Nguyen; Blake Mason; Brenda Ng,,,sduaaai2023.txt
+3,2023,paper,A Practical Entity Linking System for Tables in Scientific Literature,Varish Mulwad; Tim Finin; Vijay S. Kumar; Jenny Weisenberg Williams; Sharad Dixit; Anupam Joshi,,,sduaaai2023.txt
+3,2023,paper,Is Dynamicity All You Need?,Richard Delwin Myloth; Kian Ahrabian; Arun Baalaaji Sankar Ananthan; Xinwei Du; Jay Pujara,,,sduaaai2023.txt
+3,2023,paper,Investigating Scientific Misinformation Using Different Modes of Learning,Autumn Toney-Wails; Kornraphop Kawintiranon; Lisa Singh; Paul-Emmanuel Courtines; Alexander Lin; Haofei Zhang,,,sduaaai2023.txt
+3,2023,paper,SciCap+: A Knowledge Augmented Dataset to Study the Challenges of Scientific Figure Captioning,Zhishen Yang; Raj Dabre; Hideki Tanaka; Naoaki Okazaki,,,sduaaai2023.txt
+3,2023,paper,Envisioning the Next-Gen Document Reader,Catherine Yeh; Nedim Lipka; Franck Dernoncourt,,,sduaaai2023.txt
+3,2023,session,Organizers,,,,sduaaai2023.txt
+3,2023,talk,Organizing committee,Amir Pouran Ben Veyseh (organizer); Franck Dernoncourt (organizer); Thien Huu Nguyen (organizer); Viet Dac Lai (organizer),Organizers,,sduaaai2023.txt

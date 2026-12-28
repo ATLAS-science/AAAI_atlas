@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,On the Cooling-Aware Workload Placement Problem,Paolo Cremonesi; Andrea Sansottera; Stefano Gualandi,,,cloudai2011.txt
+1,2011,paper,Reliability of Computational Experiments on Virtualised Hardware,Ian P. Gent; Lars Kotthoff,,,cloudai2011.txt
+1,2011,paper,Position Paper: Embracing Heterogeneity - Improving Energy Efficiency for Interactive Services on Heterogeneous Data Center Hardware,Yuxiong He; Sameh Elnikety,,,cloudai2011.txt
+1,2011,paper,Cloud Resource Management Using Constraints Acquisition and Planning,Yannick Le Nir; Florent Devin; Peio Loubière,,,cloudai2011.txt
+1,2011,paper,Discussion about Constraint Programming Bin Packing Models,Jean-Charles Régin; Mohamed Rezgui,,,cloudai2011.txt
+1,2011,paper,Load Balancing for Hypertable,Gordon Rios; Doug Judd,,,cloudai2011.txt
+1,2011,paper,An Intelligent Load Balancing Algorithm Towards Efficient Cloud Computing,Yang Xu; Lei Wu; Liying Guo; Zheng Chen; Lai Yang; Zhongzhi Shi,,,cloudai2011.txt
+1,2011,session,Organizers,,,,cloudai2011.txt
+1,2011,talk,Organizing committee,Donagh Buckley (organizer); Burt Kaliski (organizer); Barry O'Sullivan (organizer),Organizers,,cloudai2011.txt

@@ -1,0 +1,5 @@
+# Assistive Technologies 2014, held with AAAI 2014
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2575 (read 2026-12-28)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Bruno Bouchard {Bruno Bouchard Dblpgdxcbiayb} [organizer]; Sylvain Giroux {Sylvain Giroux Dblpdixedei} [organizer]; Abdenour Bouzouane {Abdenour Bouzouane Dblpbaxchfd} [organizer]; Alex Mihailidis {Alex Mihailidis Dblpjdxbggi} [organizer]; Sébastien Guillet {Sébastien Guillet Dblpicxjigb} [organizer]

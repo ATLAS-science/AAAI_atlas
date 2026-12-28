@@ -1,0 +1,33 @@
+# Beyond NP 2016, held with AAAI 2016
+# source: https://aaai.org/papers/aaaiw-ws0152-16-12562/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0153-16-12563/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0165-16-12576/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0186-16-12601/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0188-16-12603/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0190-16-12605/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0197-16-12612/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0203-16-12618/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0215-16-12631/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0222-16-12638/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0241-16-12658/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0243-16-12660/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0265-16-12684/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0266-16-13235/ (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2680 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# front matter or no authors, left out: Preface: The Beyond NP Workshop
+Solving QBF Instances with Nested SAT Solvers | Bart Bogaerts {Bart Bogaerts Dblpagxhfafyb}; Tomi Janhunen {Tomi Janhunen Dblpjxtomijanhunen}; Shahab Tasharrofi {Shahab Tasharrofi Dblpbgxgdie}
+Clauses Versus Gates in CEGAR-Based 2QBF Solving | Valeriy Balabanov {Valeriy Balabanov Dblpabxjigc}; Jie-Hong Roland Jiang {Jie-Hong Roland Jiang Dblpbdxcgcc}; Alan Mishchenko {Alan Mishchenko Dblpfaxjhg}; Christoph Scholl {Christoph Scholl Dblpsxchristophscholl}
+Satisfiability and Model Counting in Open Universes | Vaishak Belle {Vaishak Belle Dblpfcxfha}
+Extension Variables in QBF Resolution | Olaf Beyersdorff {Olaf Beyersdorff Dblpjbxccjc}; Leroy Chew {Leroy Chew Dblpbebxhhfd}; Mikolas Janota {Mikolas Janota Dblpfgxcece}
+Subset Minimization in Dynamic Programming on Tree Decompositions | Bernhard Bliem {Bernhard Bliem Dblpbbixeghi}; Günther Charwat {Günther Charwat Dblpbbixchdi}; Markus Hecher {Markus Hecher Dblpbfaxibch}; Stefan Woltran {Stefan Woltran Dblpdjxgbda}
+SlimShot: Probabilistic Inference for Web-Scale Knowledge Bases | Eric Gribkoff {Eric Gribkoff Dblpbchxgdhg}; Dan Suciu {Dan Suciu Dblpsxdansuciu}
+Non-CNF QBF Solving with QCIR | Charles Jordan {Charles Jordan Dblpdjxhecc}; Will Klieber {Will Klieber Dblpcbxicjg}; Martina Seidl {Martina Seidl Dblphfxcjdf}
+Lazy Arithmetic Circuits | Seyed Mehran Kazemi {Seyed Mehran Kazemi Dblpbejxbcid}; David Poole {David Poole Dblppxdavidpoole}
+Exploiting the Hidden Structure of Junction Trees for MPE | Batya Kenig {Batya Kenig Dblpidxbbbei}; Avigdor Gal {Avigdor Gal Dblpgxavigdorgal}
+Toward Caching Symmetrical Subtheories for Weighted Model Counting | Timothy Kopp {Timothy Kopp Dblpbhcxjjhb}; Parag Singla {Parag Singla Dblpbexbgh}; Henry A. Kautz {Henry A. Kautz Dblpkxhenryakautz}
+Constrained Sampling and Counting: Universal Hashing Meets SAT Solving | Kuldeep S. Meel {Kuldeep S. Meel Dblpbcjxbgcd}; Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}; Supratik Chakraborty {Supratik Chakraborty Dblpdexefcf}; Daniel J. Fremont {Daniel J. Fremont Dblpbeexhgac}; Sanjit A. Seshia {Sanjit A. Seshia Dblpsxsanjitaseshia}; Dror Fried {Dror Fried Dblphexjifd}; Alexander Ivrii {Alexander Ivrii Dblpbbfxedie}; Sharad Malik {Sharad Malik Dblphjxgjde}
+Factorized Databases: A Knowledge Compilation Perspective | Dan Olteanu {Dan Olteanu Dblpoxdanolteanu}
+Knowledge Compilation and Weighted Model Counting for Inference in Probabilistic Logic Programs | Jonas Vlasselaer {Jonas Vlasselaer Dblpbfaxfjac}; Angelika Kimmig {Angelika Kimmig Dblpbhxdiib}; Anton Dries {Anton Dries Dblpahxhaei}; Wannes Meert {Wannes Meert Dblpicxdde}; Luc De Raedt {Luc De Raedt Dblprxlucderaedt}
+@session Organizers |
+@talk Organizing committee | Adnan Darwiche {Adnan Darwiche Dblppxadarwiche} [organizer]; João Marques-Silva {João Marques-Silva Dblpdeaxggieyb} [organizer]; Pierre Marquis {Pierre Marquis Dblpdhxgbhh} [organizer]

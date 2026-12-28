@@ -1,0 +1,23 @@
+# Scholarly Big Data 2016, held with AAAI 2016
+# source: https://aaai.org/papers/aaaiw-ws0149-16-12557/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0166-16-12578/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0167-16-12579/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0184-16-12598/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0219-16-12635/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0232-16-12648/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0238-16-12654/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0244-16-12661/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0258-16-12676/ (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2680 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Automatic Summary Generation for Scientific Data Charts | Rabah A. Al-Zaidy {Rabah A. Al-Zaidy Dblpbhaxbcic}; Sagnik Ray Choudhury {Sagnik Ray Choudhury Dblpbdcxfdhe}; C. Lee Giles {C. Lee Giles Dblpgxcleegiles}
+Enabling Public Access to Non-Open Access Biomedical Literature via Idea-Expression Dichotomy and Fact Extraction | Xiaocheng Huang {Xiaocheng Huang Dblpbdaxdhhh}; Pauline C. Ng {Pauline C. Ng Dblpfbxbdif}
+Automatic Construction of Evaluation Sets and Evaluation of Document Similarity Models in Large Scholarly Retrieval Systems | Kriste Krstovski {Kriste Krstovski Dblpafxccgj}; David A. Smith {David A. Smith Dblpefxdbfj}; Michael J. Kurtz {Michael J. Kurtz Dblpfhxbijf}
+Encoding Lineage in Scholarly Articles | Sheikh Motahar Naim {Sheikh Motahar Naim Dblpjjxbadji}; Md. Abdul Kader {Md. Abdul Kader Dblpbcjxbfga}; Arnold P. Boedihardjo {Arnold P. Boedihardjo Dblpbixbbij}; Mahmud Shahriar Hossain {Mahmud Shahriar Hossain Dblphixffhd}
+A Feasibility Study of an Approach to Extend Research Footprints | Francisco Osuna {Francisco Osuna Dblpbigxaagg}; Bhanukiran Gurijala {Bhanukiran Gurijala Dblpbifxjjdh}; Patricia Esparza {Patricia Esparza Dblpbigxabij}; Monika Akbar {Monika Akbar Dblphdxcdig}; Ann Q. Gates {Ann Q. Gates Dblpgxannqgates}
+Automatically Augmenting Titles of Research Papers for Better Discovery | Madhavan Pallan {Madhavan Pallan Dblpbehxcdbg}; Biplav Srivastava {Biplav Srivastava Dblpddxeebb}
+Analyzing NIH Funding Patterns over Time with Statistical Text Analysis | Jihyun Park {Jihyun Park Dblpghxfffj}; Margaret Blume-Kohout {Margaret Blume-Kohout Dblpbigxaccf}; Ralf Krestel {Ralf Krestel Dblpgaxddaj}; Eric T. Nalisnick {Eric T. Nalisnick Dblpbdgxeafh}; Padhraic Smyth {Padhraic Smyth Dblpsxpadhraicsmyth}
+From a Scholarly Big Dataset to a Test Collection for Bibliographic Citation Recommendation | Dwaipayan Roy {Dwaipayan Roy Dblpbfbxcaji}; Kunal Ray {Kunal Ray Dblpfixjedi}; Mandar Mitra {Mandar Mitra Dblpifxcaac}
+Modeling Topic-Level Academic Influence in Scientific Literatures | Jiaming Shen {Jiaming Shen Dblpbhixdgch}; Zhenyu Song {Zhenyu Song Dblpbhhxjajc}; Shitao Li {Shitao Li Dblpbigxaabd}; Zhaowei Tan {Zhaowei Tan Dblpbhhxhabb}; Yuning Mao {Yuning Mao Dblpbhixdgjc}; Luoyi Fu {Luoyi Fu Dblpeexhcah}; Li Song {Li Song Dblpcaxihcyb}; Xinbing Wang {Xinbing Wang Dblpjgxbbej}
+@session Organizers |
+@talk Organizing committee | Cornelia Caragea {Cornelia Caragea Dblpgjxggia} [organizer]; C. Lee Giles {C. Lee Giles Dblpgxcleegiles} [organizer]; Alex D. Wade {Alex D. Wade Dblpbhfxeiai} [organizer]; Irwin King {Irwin King Dblpkxirwinking} [organizer]; Madian Khabsa {Madian Khabsa Dblpihxbbaih} [organizer]

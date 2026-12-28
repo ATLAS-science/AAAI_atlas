@@ -1,0 +1,21 @@
+# AI and Smarter Living 2011, held with AAAI 2011
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3809 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3837 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3886 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3889 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3890 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3924 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3943 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3945 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2390 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Making Cities Smarter than Their Bankers | Bruce Cahan {Bruce Cahan Dblpjdxbajbj}
+Energy Outlier Detection in Smart Environments | Chao Chen {Chao Chen Dblpggxdabjyca}; Diane J. Cook {Diane J. Cook Dblpcxdianejcook}
+When Did You Start Doing that Thing that You Do? Interactive Activity Recognition and Prompting | Yi Chu {Yi Chu Dblpigxgfhd}; Young Chol Song {Young Chol Song Dblpjfxihdc}; Henry A. Kautz {Henry A. Kautz Dblpkxhenryakautz}; Richard Levinson {Richard Levinson Dblpacxgfhh}
+A Network View of Human Ingestion and Health: Instrumental Artificial Intelligence | Robert Anthony Edgell {Robert Anthony Edgell Dblpffxbajbj}; Roland Vogl {Roland Vogl Dblpbgxiiif}
+Interactive Bootstrapped Learning for End-User Programming | Michael Freed {Michael Freed Dblpjfxfcaj}; Daniel Bryce {Daniel Bryce Dblpbexdadh}; Jiaying Shen {Jiaying Shen Dblpacxfieg}; Ciaran O'Reilly {Ciaran O'Reilly Dblpbcxcjji}
+Detecting Anomalous Sensor Events in Smart Home Data for Enhancing the Living Experience | Vikramaditya R. Jakkula {Vikramaditya R. Jakkula Dblpfaxdfjd}; Diane J. Cook {Diane J. Cook Dblpcxdianejcook}
+Mechanism Design for Aggregated Demand Prediction in the Smart Grid | Harry Thomas Rose {Harry Thomas Rose Dblpfgxbajbj}; Alex Rogers {Alex Rogers Dblpdhxeiej}; Enrico H. Gerding {Enrico H. Gerding Dblpgxenricogerding}
+Adaptable Fault Identification for Smart Buildings | Anika Schumann {Anika Schumann Dblpeaxdaih}; Jer Hayes {Jer Hayes Dblpbdxfja}; Pascal Pompey {Pascal Pompey Dblphixbajbj}; Olivier Verscheure {Olivier Verscheure Dblpidxdbbj}
+@session Organizers |
+@talk Organizing committee | Benjamin Johnston {Benjamin Johnston Dblpihxbdhd} [organizer]; Mary-Anne Williams {Mary-Anne Williams Dblpiexgbid} [organizer]

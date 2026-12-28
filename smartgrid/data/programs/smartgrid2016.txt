@@ -1,0 +1,25 @@
+# AI for Smart Grids 2016, held with AAAI 2016
+# source: http://www.aaai.org/Library/Workshops/ws16-04.php (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW16/paper/view/12572 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW16/paper/view/12593 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW16/paper/view/12600 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW16/paper/view/12636 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW16/paper/view/12641 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW16/paper/view/12665 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW16/paper/view/12666 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW16/paper/view/12675 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW16/paper/view/12680 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW16/paper/view/12682 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Learning to REDUCE: A Reduced Electricity Consumption Prediction Ensemble | Saima Aman {Saima Aman Dblpebxgbai}; Charalampos Chelmis {Charalampos Chelmis Dblphcxhgji}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
+Scalable Causal Learning for Predicting Adverse Events in Smart Buildings | Aniruddha Basak {Aniruddha Basak Dblpagxifgj}; Ole J. Mengshoel {Ole J. Mengshoel Dblpfixciab}; Stefan Hosein {Stefan Hosein Dblpbicxcbhe}; Rodney Martin {Rodney Martin Dblpacxbajai}
+Identifying Contributing Factors of Occupant Thermal Discomfort in a Smart Building | Aniruddha Basak {Aniruddha Basak Dblpagxifgj}; Ole J. Mengshoel {Ole J. Mengshoel Dblpfixciab}; Stefan Hosein {Stefan Hosein Dblpbicxcbhe}; Rodney Martin {Rodney Martin Dblpacxbajai}; Jayasudha Jayakumaran {Jayasudha Jayakumaran Dblpbiexcebf}; Mario Gurrola Morga {Mario Gurrola Morga Dblpbiexceaj}; Ishwari Aghav {Ishwari Aghav Dblpbiexcedj}
+Cost-Effective Feature Selection and Ordering for Personalized Energy Estimates | Kirstin Early {Kirstin Early Dblpbiexcedg}; Stephen E. Fienberg {Stephen E. Fienberg Dblpfxstephenefienberg}; Jennifer Mankoff {Jennifer Mankoff Dblpiexghcb}
+Proactive Dynamic DCOPs | Khoi D. Hoang {Khoi D. Hoang Dblpbiaxbead}; Ferdinando Fioretto {Ferdinando Fioretto Dblpbbjxgeae}; Ping Hou {Ping Hou Dblpcdxbjeg}; Makoto Yokoo {Makoto Yokoo Dblpdcxcebg}; William Yeoh {William Yeoh Dblpjhxecidyb}; Roie Zivan {Roie Zivan Dblpdixcaeb}
+Active Inference and Dynamic Gaussian Bayesian Networks for Battery Optimization in Wireless Sensor Networks | Caner Komurlu {Caner Komurlu Dblpbfbxejch}; Mustafa Bilgic {Mustafa Bilgic Dblpghxfaa}
+Efficient Inference in Dual-Emission FHMM for Energy Disaggregation | Henning Lange {Henning Lange Dblpbiexcech}; Mario Berges {Mario Berges Dblpicxiaha}
+An MDP-Based Winning Approach to Autonomous Power Trading: Formalization and Empirical Analysis | Daniel Urieli {Daniel Urieli Dblpjfxggjj}; Peter Stone {Peter Stone Dblpsxpeterstone}
+Automatic Label Correction and Appliance Prioritization in Single Household Electricity Disaggregation | Mark Valovage {Mark Valovage Dblpbiexcdic}; Maria L. Gini {Maria L. Gini Dblpgxmarialgini}
+Planning under Uncertainty for Aggregated Electric Vehicle Charging Using Markov Decision Processes | Erwin Walraven {Erwin Walraven Dblpbhfxbahh}; Matthijs T. J. Spaan {Matthijs T. J. Spaan Dblpchxgedb}
+@session Organizers |
+@talk Organizing committee | Enrico Pontelli {Enrico Pontelli Dblppxenricopontelli} [organizer]; Alex Rogers {Alex Rogers Dblpdhxeiej} [organizer]; Sylvie Thiébaux {Sylvie Thiébaux Dblpgexdbac} [organizer]; Tran Cao Son {Tran Cao Son Dblpsxtrancaoson} [organizer]

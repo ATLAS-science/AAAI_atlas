@@ -1,0 +1,42 @@
+# EIM 2010, held with AAAI 2010
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2262 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2328 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2329 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2330 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2332 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2334 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2335 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2336 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2337 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2338 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2339 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2340 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2341 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2342 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2343 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2345 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2346 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2347 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2348 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/ROBOT10/paper/view/2374 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Spectrum Curricula: Design and Initial Results | Jacob Beal {Jacob Beal Dblpecxbjfd}; Alice Leung {Alice Leung Dblpehxffi}; Robert Laddaga {Robert Laddaga Dblpbbxdhig}
+Interactive Learning by Demonstration with the Simon Robot | Crystal Chao {Crystal Chao Dblphfxgbee}; Michael J. Gielniak {Michael J. Gielniak Dblpdhxcgjd}; Jae Wook Yoo {Jae Wook Yoo Dblphaxidgj}; Andrea Lockerd Thomaz {Andrea Lockerd Thomaz Dblplxandrealockerd}
+Lego Mindstorms Programming via PREOP | James Davis {James Davis Dblpdexgdde}; Monica Anderson {Monica Anderson Dblpcexfbha}
+Using Commodity Parts to Build a Low-Cost Autonomous Robot | James E. Davis {James E. Davis Dblpjixbjee}; Jerrad Funderburk {Jerrad Funderburk Dblpbhxbbaee}; Daniel Gay {Daniel Gay Dblpacxbaaaj}; Revarr Johnson {Revarr Johnson Dblpacxbbaee}; Robert Phares {Robert Phares Dblpjjxbaiha}; Daniel Thompson {Daniel Thompson Dblpefxiieb}; Andrew McKenzie {Andrew McKenzie Dblpigxhhei}; Monica Anderson {Monica Anderson Dblpcexfbha}
+YARP, a Thin Middleware for (Humanoid) Robots | Paul M. Fitzpatrick {Paul M. Fitzpatrick Dblpgbxhdic}; Lorenzo Natale {Lorenzo Natale Dblpbhxeggh}; Giorgio Metta {Giorgio Metta Dblpddxfdec}
+CAST: Middleware for Memory-Based Architectures | Nick Hawes {Nick Hawes Dblpdfxbbja}; Marc Hanheide {Marc Hanheide Dblpfaxdhcf}
+Enabling Citizen Roboticists | Dustin Heaton {Dustin Heaton Dblpccxjjbf}; Jeffrey C. Carver {Jeffrey C. Carver Dblpcxjeffreyccarver}; Monica Anderson {Monica Anderson Dblpcexfbha}
+Organizers | Ayanna M. Howard {Ayanna M. Howard Dblpbbxdjj}
+PixelLaser: Learning Range via Texture | Michael Leece {Michael Leece Dblphaxihdi}; Nicole Lesperance {Nicole Lesperance Dblpjgxihdh}; Steve Matsumoto {Steve Matsumoto Dblpdgxbbaee}; Max Korbel {Max Korbel Dblpaexihdj}; Kenny Lei {Kenny Lei Dblpeaxbbaed}; Zachary Dodds {Zachary Dodds Dblpejxhee}
+An Intensive Introductory Robotics Course Without Prerequisites | Julian Mason {Julian Mason Dblpjexehig}; Gavin Taylor {Gavin Taylor Dblpdhxbec}
+Increasing Biped Walk Robustness Through Playback and Corrective Demonstration | Çetin Meriçli {Çetin Meriçli Dblpfaxcjci}; Manuela M. Veloso {Manuela M. Veloso Dblpvxmanuelamveloso}
+Brown ROS Package: Reproducibility for Shared Experimentation and Learning from Demonstration | Sarah Osentoski {Sarah Osentoski Dblpcixcjbi}; Graylin Jay {Graylin Jay Dblpahxjcff}; Christopher Crick {Christopher Crick Dblpcexbadb}; Odest Chadwicke Jenkins {Odest Chadwicke Jenkins Dblpjjxeeej}
+Low-Cost Manipulation Powered by ROS | Morgan Quigley {Morgan Quigley Dblphixbbjh}; Alan T. Asbeck {Alan T. Asbeck Dblpecxgbca}; Andrew Y. Ng {Andrew Y. Ng Dblpnxandrewyng}
+Developing a Framework for Team-Based Robotics Research | Elizabeth Sklar {Elizabeth Sklar Dblpsxelizabethsklar}; Simon Parsons {Simon Parsons Dblpgfxbebg}; Susan L. Epstein {Susan L. Epstein Dblphjxedfd}; Arif Tuna Ozgelen {Arif Tuna Ozgelen Dblpcfxjjcd}; George Rabanca {George Rabanca Dblpdjxjija}; Sam Anzaroot {Sam Anzaroot Dblpiixbaeea}; Joel Gonzalez {Joel Gonzalez Dblpdixbeji}; Jesse Lopez {Jesse Lopez Dblpcdxbbaed}; Mitch Lustig {Mitch Lustig Dblpegxbbaed}; Linda Ma {Linda Ma Dblpcbxbdgc}; Mark Manashirov {Mark Manashirov Dblpddxbahbj}; Juan Pablo Muñoz {Juan Pablo Muñoz Dblpbhexdgib}; S. Bruno Salazar {S. Bruno Salazar Dblpdexbbaed}; Miriam Schwartz {Miriam Schwartz Dblpfcxbbaed}
+The IMP: An Intelligent Mobile Projector | Aaron Strauss {Aaron Strauss Dblpiexfbgi}; Anis Zaman {Anis Zaman Dblpgaxbbaed}; Keith J. O'Hara {Keith J. O'Hara Dblpebxdejg}
+Efficient Apprenticeship Learning with Smart Humans | Kaushik Subramanian {Kaushik Subramanian Dblpbjxidjj}; Michael L. Littman {Michael L. Littman Dblplxmllittman}
+Calliope: Mobile Manipulation From Commodity Components | David S. Touretzky {David S. Touretzky Dblpefxeceg}; Owen Paul Watson {Owen Paul Watson Dblpjbxjhji}; Clement S. Allen {Clement S. Allen Dblpggxbbeg}; Ray Russell {Ray Russell Dblpjbxbbaed}
+ShakeTime! A Persuasive Robotic Game | Marynel Vázquez {Marynel Vázquez Dblpjgxjcff}; Alexander May {Alexander May Dblpgcxbijiyc}; Wei-Hsuan Chen {Wei-Hsuan Chen Dblpjfxjcfe}
+BotSense: An Open-Source Middleware Framework for Unifying and Enabling Intelligent Robotic Systems | Kim Wheeler {Kim Wheeler Dblpjixjjcd}; Jerry B. Weinberg {Jerry B. Weinberg Dblpecxffbh}; Robin Knight {Robin Knight Dblpgixegic}; William Yu {William Yu Dblpihxbbaec}; Collin Horvat {Collin Horvat Dblpcjxjjcc}; Jason Tennyson {Jason Tennyson Dblpggxbbaec}; Casey Kuhns {Casey Kuhns Dblpgixjjcd}; Aaron Parker {Aaron Parker Dblpcfxbbaed}; Jeffrey R. Croxell {Jeffrey R. Croxell Dblpjbxghae}
+Golem Chesster: Autonomous Manipulation for Human-Robot Chess | Hyun-Soo Yi {Hyun-Soo Yi Dblpdaxbbaee}; Tobias Kunz {Tobias Kunz Dblpbhxidha}; Pushkar Kolhe {Pushkar Kolhe Dblphjxidgj}; Evan Seguin {Evan Seguin Dblpedxbbaec}; Mike Stilman {Mike Stilman Dblpihxhaaa}

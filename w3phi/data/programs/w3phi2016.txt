@@ -1,0 +1,15 @@
+# W3PHI 2016, held with AAAI 2016
+# source: http://www.aaai.org/Library/Workshops/ws16-15.php (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0176-16-12588/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0202-16-12617/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0204-16-12619/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0214-16-12630/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0223-16-12639/ (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Studying Anonymous Health Issues and Substance Use on College Campuses with Yik Yak | Animesh Koratana {Animesh Koratana Dblpbigxabda}; Mark Dredze {Mark Dredze Dblpdbxfegi}; Margaret S. Chisolm {Margaret S. Chisolm Dblpbifxjjch}; Matthew W. Johnson {Matthew W. Johnson Dblpbibxcejdyc}; Michael J. Paul {Michael J. Paul Dblpaaxjhbe}
+Discovering Relevant Hashtags for Health Concepts: A Case Study of Twitter | Quanzhi Li {Quanzhi Li Dblpcgxdhfg}; Sameena Shah {Sameena Shah Dblphixdahi}; Rui Fang {Rui Fang Dblpbjxfjbe}; Armineh Nourbakhsh {Armineh Nourbakhsh Dblpbcbxigge}; Xiaomo Liu {Xiaomo Liu Dblpcaxbagfg}
+Venting Weight: Analyzing the Discourse of an Online Weight Loss Forum | Lydia Manikonda {Lydia Manikonda Dblpifxbaiah}; Heather Pon-Barry {Heather Pon-Barry Dblpaexggjf}; Subbarao Kambhampati {Subbarao Kambhampati Dblpkxskambhampati}; Eric B. Hekler {Eric B. Hekler Dblpbcjxbjje}; David W. McDonald {David W. McDonald Dblpcexbfeh}
+Discourse, Health and Well-Being of Military Populations Through the Social Media Lens | Umashanthi Pavalanathan {Umashanthi Pavalanathan Dblpbdaxcdfb}; Vivek V. Datla {Vivek V. Datla Dblpeexihdg}; Svitlana Volkova {Svitlana Volkova Dblpbjxigaj}; Lauren Charles-Smith {Lauren Charles-Smith Dblpbigxacci}; Meg Pirrung {Meg Pirrung Dblpjcxbadgh}; Joshua J. Harrison {Joshua J. Harrison Dblpbgfxjcbh}; Alan R. Chappell {Alan R. Chappell Dblphhxbbbjd}; Courtney D. Corley {Courtney D. Corley Dblpchxbcgc}
+Monitoring Discussion of Vaccine Adverse Events in the Media: Opportunities from the Vaccine Sentimeter | Guido Powell {Guido Powell Dblpbigxabah}; Kate Zinszer {Kate Zinszer Dblpbifxjjci}; Jahnavi Dhananjay {Jahnavi Dhananjay Dblpbigxabja}; Chi Bahk {Chi Bahk Dblpbifxjjfa}; Lawrence C. Madoff {Lawrence C. Madoff Dblpbgaxabgj}; John S. Brownstein {John S. Brownstein Dblpjhxiceh}; Sabine Bergler {Sabine Bergler Dblpbxsabinebergler}; David L. Buckeridge {David L. Buckeridge Dblphexdadb}
+@session Organizers |
+@talk Organizing committee | Arash Shaban-Nejad {Arash Shaban-Nejad Dblpjhxbdjh} [organizer]; David L. Buckeridge {David L. Buckeridge Dblphexdadb} [organizer]; Byron C. Wallace {Byron C. Wallace Dblpaaxiceh} [organizer]; John S. Brownstein {John S. Brownstein Dblpjhxiceh} [organizer]

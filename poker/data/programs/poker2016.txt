@@ -1,0 +1,13 @@
+# Computer Poker 2016, held with AAAI 2016
+# source: http://www.aaai.org/Library/Workshops/ws16-06.php (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0216-16-12632/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0231-16-12647/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0240-16-12657/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0242-16-12659/ (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Compact CFR | Eric Griffin Jackson {Eric Griffin Jackson Dblpbiexcebj}
+Protecting Wildlife under Imperfect Observation | Thanh Hong Nguyen {Thanh Hong Nguyen Dblpbbhxejdf}; Arunesh Sinha {Arunesh Sinha Dblpcgxjaij}; Shahrzad Gholami {Shahrzad Gholami Dblpbiaxbebg}; Andrew J. Plumptre {Andrew J. Plumptre Dblpbhaxffhg}; Lucas Joppa {Lucas Joppa Dblpbgaxbahj}; Milind Tambe {Milind Tambe Dblpghxcggh}; Margaret Driciru {Margaret Driciru Dblpbhaxfghe}; Fred Wanyama {Fred Wanyama Dblpbhaxffjb}; Aggrey Rwetsiba {Aggrey Rwetsiba Dblpbhaxfgdc}; Rob Critchlow {Rob Critchlow Dblpbiaxbeci}; Colin M. Beale {Colin M. Beale Dblpigxigdi}
+The Scalability of the HyperPlay Technique for Imperfect-Information Games | Michael John Schofield {Michael John Schofield Dblpbbhxeigb}; Michael Thielscher {Michael Thielscher Dblptxmichaelthielscher}
+Evaluating the Performance of Presumed Payoff Perfect Information Monte Carlo Sampling Against Optimal Strategies | Florian Wisser {Florian Wisser Dblpiaxiihf}
+@session Organizers |
+@talk Organizing committee | Viliam Lisý {Viliam Lisý Dblphgxfbba} [organizer]; Michael Thielscher {Michael Thielscher Dblptxmichaelthielscher} [organizer]; Thanh Nguyen {Thanh Nguyen Dblpahxgghe} [organizer]

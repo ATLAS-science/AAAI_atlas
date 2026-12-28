@@ -1,0 +1,5 @@
+# AffCon 2018, held with AAAI 2018
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2823 (read 2026-12-28)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Niyati Chhaya {Niyati Chhaya Dblpidxjjcd} [organizer]; Kokil Jaidka {Kokil Jaidka Dblpgcxicbc} [organizer]; Lyle H. Ungar {Lyle H. Ungar Dblpuxlylehungar} [organizer]; P. Anandan {P. Anandan Dblpdexgfjyb} [organizer]

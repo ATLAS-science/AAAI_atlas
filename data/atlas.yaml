@@ -1,0 +1,27 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: aaai                       # short id, lower case; ids of papers start with it ("aaai2025:004")
+short: AAAI
+name: "AAAI Conference on Artificial Intelligence (National Conference on Artificial Intelligence until 2006)"
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/AAAI_atlas
+site: https://atlas-science.github.io/AAAI_atlas/
+intro: >-
+  Every circle is a person who took part in AAAI (the Conference on Artificial Intelligence of the Association for the
+  Advancement of Artificial Intelligence), one of the oldest and largest conferences on artificial intelligence: how to
+  make a computer do what people need their mind for. For example, plan a journey, answer a question, or find a face in a picture.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at AAAI.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles; the sections of the
+  proceedings come from the publisher, AAAI Press.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Missing: the keynotes and most invited talks, the tutorials, panels and session chairs of most years (the proceedings list
+  the papers only), and the sections of 1980-2008. The papers of the workshops before 2010 are shown only for the few
+  workshops that dblp lists.
+talks_note: >-
+  Student abstracts, demonstrations, journal papers and invited talks are shown with a label and counted apart from the papers; choose what
+  to see in the list “Show”.

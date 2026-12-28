@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Organizers,,,,etrust2014.txt
+1,2014,talk,Organizing committee,Jie Zhang (organizer); Zeinab Noorian (organizer); Stephen Marsh (organizer); Christian Damsgaard Jensen (organizer),Organizers,,etrust2014.txt
+2,2015,paper,A Trust Establishment Model in Multi-Agent Systems,Abdullah Aref; Thomas T. Tran,,,etrust2015.txt
+2,2015,paper,Strategyproof Mechanisms for One-Dimensional Hybrid and Obnoxious Facility Location Models,Itai Feigenbaum; Jay Sethuraman,,,etrust2015.txt
+2,2015,paper,Recognizing Intent and Trust of a Facebook Friend to Facilitate Autonomous Conversation,Boris A. Galitsky,,,etrust2015.txt
+2,2015,paper,"Trust, Influence and Reputation Management Based on Human Reasoning",Mehrdad Nojoumian,,,etrust2015.txt
+2,2015,paper,A New Perspective of Trust Through Multi-Attribute Auctions,Ferran Torrent-Fontbona; Albert Pla; Beatriz López,,,etrust2015.txt
+2,2015,session,Organizers,,,,etrust2015.txt
+2,2015,talk,Organizing committee,Zeinab Noorian (organizer); Jie Zhang (organizer); Stephen Marsh (organizer); Christian Damsgaard Jensen (organizer),Organizers,,etrust2015.txt
+3,2016,paper,Modeling Trust Evaluating Agents: Towards a Comprehensive Trust Management for Multi-agent Systems,Abdullah Aref; Thomas T. Tran,,,etrust2016.txt
+3,2016,paper,User Participation and Honesty in Online Rating Systems: What a Social Network Can Do,Alan Davoust; Babak Esfandiari,,,etrust2016.txt
+3,2016,paper,An Analysis of Trimming in Digital Social Networks,Renita Margaret Murimi,,,etrust2016.txt
+3,2016,paper,TRM: Computing Reputation Score by Mining Reviews,Guangquan Xu; Yan Cao; Yao Zhang; Gaoxu Zhang; Xiaohong Li; Zhiyong Feng,,,etrust2016.txt
+3,2016,session,Organizers,,,,etrust2016.txt
+3,2016,talk,Organizing committee,Jie Zhang (organizer); Zeinab Noorian (organizer); Stephen Marsh (organizer),Organizers,,etrust2016.txt

@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Electrophysiologically Informed Neuromorphic Spiking Networks for Spatial Navigation,Lear Cohen; Hadar Cohen Duwek; Elishai Ezra Tsur,,,neuroaimm2026.txt
+1,2026,paper,Out-of-Distribution Generalization under Augmented Stimuli Reveals the Inductive Bias of Visual Cortex Digital Twins,Ayumi Kasagi; Takemi Hieda; Yuki Hosaka; Ruixiang Li; Masato Taki; Teppei Matsui,,,neuroaimm2026.txt
+1,2026,paper,Multi-Modal Natural Intelligence through Active Predictive Coding,Jeffrey Duan; Vishwas Sathish; Crimson Stambaugh; Rajesh P. N. Rao,,,neuroaimm2026.txt
+1,2026,paper,DynaTab: Dynamic Feature Ordering as Neural Rewiring for High-Dimensional Tabular Data,Al Zadid Sultan Bin Habib; Gianfranco Doretto; Donald A. Adjeroh,,,neuroaimm2026.txt
+1,2026,paper,Developing Autoencoder: Incremental Bottleneck Expansion Leads to an Informed Latent Space,Deyue Kong; Jonas Elpelt; David Vogenauer; Markos Genios; Matthias Kaschube,,,neuroaimm2026.txt
+1,2026,paper,A Biologically Interpretable Cognitive Architecture for Online Structuring of Episodic Memories into Cognitive Maps,Evgenii Dzhivelikian; Nikita Bainaev-Mangilev; Aleksandr Panov,,,neuroaimm2026.txt
+1,2026,paper,Hierarchical Predictive Processing for Uncertainty-Aware Multimodal Transformers,Namita Achyuthan; Bhaskarjyoti Das,,,neuroaimm2026.txt
+1,2026,paper,CATFormer: When Continual Learning Meets Spiking Transformers With Dynamic Thresholds,Vaishnavi Nagabhushana; Kartikay Agrawal; Ayon Borthakur,,,neuroaimm2026.txt
+1,2026,paper,Masked Autoencoders Learn Perception-Relevant Representations from Resting State Neural Data,Aleksandr Kovalev; Antonio Lozano; Fabrizio Grani; Cristina Soto Sanchez; Leili Soo; Rocío López-Peco; Adrian Villamarin-Ortiz; Roberto Morollón Ruiz; María del Mar Ayuso Arroyave; Alfonso Rodil; Eduardo Fernández,,,neuroaimm2026.txt
+1,2026,paper,Play the (Mis)Match: Using fMRI-Aligned Feature Fine-Tuning to Reveal Shortcut Bias in Deep Neural Networks,Yang Chen Lin; Chiayun Lee; Po-Chih Kuo,,,neuroaimm2026.txt
+1,2026,paper,Similar Accuracy but Different Topographies under Cross-Entropy and Contrastive Learning,Gerrit Sander; Uri Hasson,,,neuroaimm2026.txt
+1,2026,paper,Decoding Cortical Microcircuits: A Generative Model for Latent Space Exploration and Controlled Synthesis,Xingyu Liu; Yubin Li; Guozhang Chen,,,neuroaimm2026.txt
+1,2026,paper,Building Emotional Intelligence into Digital Therapy AI Agents through Neurofeedback,Sam Nallaperuma-Herzberg; Rishabh Balse; Sonia Koszut; Lilith Stenhouse; Anna Bevan; Tristan Bekinschtein; Pietro Lio,,,neuroaimm2026.txt
+1,2026,paper,MultiDiffNet: A Multi-Objective Diffusion Framework for Generalizable Brain Decoding,Meng-Chun Zhang; Kateryna Shapovalenko; Yucheng Shao; Eddie Guo; Parusha Pradhan,,,neuroaimm2026.txt
+1,2026,paper,Neural Attention Maps Alignment in Vision Transformers and Mammalian Visual Cortex,Hamd Jalil; Ahmed Rashid Qazi; Asim Iqbal,,,neuroaimm2026.txt
+1,2026,paper,G-LaD: Graph-Language alignment for few-shot Diagnosis from fMRI,Abhishek Gupta; Vipul Kumar Singh; Jyotismita Barman; Sandeep Kumar; Anish Arora,,,neuroaimm2026.txt
+1,2026,paper,BRAINS: Building Representations with Autoencoders for Individualized Neuroimaging Spaces,Kajal Singla; Pierre-Louis Bazin; Nico Scherf,,,neuroaimm2026.txt
+1,2026,paper,Steering Transformer Attention with Human EEG,Claire Short; Steven Basart; Sinem Erisken,,,neuroaimm2026.txt
+1,2026,paper,Shared Latent Coordinates and Multi-Observable Phase-Diagram Placement Yield Directly Comparable Mechanistic Fingerprints of Whole-Brain Dynamics,Julian Kedys; Cezary Mazurek,,,neuroaimm2026.txt
+1,2026,session,Organizers,,,,neuroaimm2026.txt
+1,2026,talk,Organizing committee,Reza Abbasi-Asl (organizer); Asim Iqbal (organizer); Shinya Ito (organizer); Anton Arkhipov (organizer); Sophia Sanborn (organizer),Organizers,,neuroaimm2026.txt

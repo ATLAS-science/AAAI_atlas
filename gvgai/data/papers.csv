@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,Deep Apprenticeship Learning for Playing Video Games,Miroslav Bogdanovic; Dejan Markovikj; Misha Denil; Nando de Freitas,,,gvgai2015.txt
+1,2015,paper,Frame Skip Is a Powerful Parameter for Learning to Play Atari,Alexander Braylan; Mark Hollenbeck; Elliot Meyerson; Risto Miikkulainen,,,gvgai2015.txt
+1,2015,paper,Generating Real-Time Crowd Advice to Improve Reinforcement Learning Agents,Gabriel Victor de la Cruz; Bei Peng; Walter Stephen Lasecki; Matthew Edmund Taylor,,,gvgai2015.txt
+1,2015,paper,The Impact of Determinism on Learning Atari 2600 Games,Matthew J. Hausknecht; Peter Stone,,,gvgai2015.txt
+1,2015,paper,Classical Planning Algorithms on the Atari Video Games,Nir Lipovetzky; Miquel Ramírez; Hector Geffner,,,gvgai2015.txt
+1,2015,paper,Domain-Independent Optimistic Initialization for Reinforcement Learning,Marlos C. Machado; Sriram Srinivasan; Michael H. Bowling,,,gvgai2015.txt
+1,2015,paper,Learning When to Switch between Skills in a High Dimensional Domain,Timothy A. Mann; Daniel J. Mankowitz; Shie Mannor,,,gvgai2015.txt
+1,2015,paper,Every Team Makes Mistakes: An Initial Report on Predicting Failure in Teamwork,Vaishnavh Nagarajan; Leandro Soriano Marcolino; Milind Tambe,,,gvgai2015.txt
+1,2015,paper,Pathological Effects of Variance on Classification-Based Policy Iteration,Bernardo Ávila Pires; Csaba Szepesvári,,,gvgai2015.txt
+1,2015,paper,Pairwise Relative Offset Features for Atari 2600 Games,Erik Talvitie; Michael H. Bowling,,,gvgai2015.txt
+1,2015,session,Organizers,,,,gvgai2015.txt
+1,2015,talk,Organizing committee,Michael H. Bowling (organizer); Marc G. Bellemare (organizer); Erik Talvitie (organizer); Joel Veness (organizer); Marlos C. Machado (organizer),Organizers,,gvgai2015.txt

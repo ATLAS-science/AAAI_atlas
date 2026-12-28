@@ -1,0 +1,22 @@
+# AffCon 2020, held with AAAI 2020
+# source: https://ceur-ws.org/Vol-2614 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# front matter or no authors, left out: Editorial for the 3rd Workshop on Affective Content Analysis (AffCon) at AAAI 2020
+Reinforcement learning from Affective Cues in Dialogue | Natasha Jaques {Natasha Jaques Dblpbefxhhdc}
+Context-Dependent Models for Predicting and Characterizing Facial Expressiveness | Victoria Lin {Victoria Lin Dblpbiexdhdc}; Jeffrey M. Girard {Jeffrey M. Girard Dblpaaxbahib}; Louis-Philippe Morency {Louis-Philippe Morency Dblpdbxhdj}
+A Siamese Neural Network with Modified Distance Loss For Transfer Learning in Speech Emotion Recognition Kexin Feng | Kexin Feng {Kexin Feng Dblpcejxddab}; Theodora Chaspari {Theodora Chaspari Dblpfjxbagej}
+Attentive RNNs for Continuous-time Emotion Prediction in Music Clips | Sanga Chaki {Sanga Chaki Dblpbbgxehaf}; Pranjal Doshi {Pranjal Doshi Dblpcghxgdjh}; Priyadarshi Patnaik {Priyadarshi Patnaik Dblpbcixdbfh}; Sourangshu Bhattacharya {Sourangshu Bhattacharya Dblpgexgcej}
+Automatic Aspect-Based Sentiment Analysis (AABSA) from Customer Reviews | Jiaming Xu {Jiaming Xu Dblpdhxifec}; Bo Tang {Bo Tang Dblpedxcehe}; Xiao Liu {Xiao Liu Dblpicxbdge}; Feiyu Xiong {Feiyu Xiong Dblpffxeehh}
+A Deep Learning Approach Towards Multimodal Stress Detection | Cristian-Paul Bara {Cristian-Paul Bara Dblpcdixajjj}; Michalis Papakostas {Michalis Papakostas Dblpbfgxghde}; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}
+Complementary Fusion of Multi-Features and Multi-Modalities in Sentiment Analysis | Feiyang Chen {Feiyang Chen Dblpebxbagja}; Ziqian Luo {Ziqian Luo Dblpcdaxeeib}; Yanyan Xu {Yanyan Xu Dblpdjxhagyb}; Dengfeng Ke {Dengfeng Ke Dblpgcxiafb}
+Bidirectional Dilated LSTM with Attention for Fine-grained Emotion Classification in Tweets | Annika Marie Schoene {Annika Marie Schoene Dblpbifxgegj}; Alexander P. Turner {Alexander P. Turner Dblpihxbbbcc}; Nina Dethlefs {Nina Dethlefs Dblpgdxideb}
+A report of the CL-Aff OffMyChest Shared Task: Modeling Supportiveness and Disclosure | Kokil Jaidka {Kokil Jaidka Dblpgcxicbc}; Iknoor Singh {Iknoor Singh Dblpcedxfhai}; Jiahui Liu {Jiahui Liu Dblpchxjgh}; Niyati Chhaya {Niyati Chhaya Dblpidxjjcd}; Lyle H. Ungar {Lyle H. Ungar Dblpuxlylehungar}
+BERT-based Ensembles for Modeling Disclosure and Support in Conversational Social Media Text | Kartikey Pant {Kartikey Pant Dblpcfaxjgji}; Tanvi Dadu {Tanvi Dadu Dblpcfjxbhbd}; Radhika Mamidi {Radhika Mamidi Dblpbdexghhj}
+Detecting Disclosure and Support via Deep Multi-Task Learning | Weizhao Xin {Weizhao Xin Dblpcdixcdhi}; Diana Inkpen {Diana Inkpen Dblpixdianainkpen}
+Using Domain Knowledge to Enhance Deep Learning for Emotional Intelligence | Hortense Fong {Hortense Fong Dblpcghxgdji}; Vineet Kumar {Vineet Kumar Dblpiixfbagyg}
+Semi-supervised Models via Data Augmentation for Classifying Interactive Affective Responses | Jiaao Chen {Jiaao Chen Dblpcdaxdggd}; Yuwei Wu {Yuwei Wu Dblpgdxfcjiyd}; Diyi Yang {Diyi Yang Dblphaxbbbef}
+Multi-modal Sentiment Analysis using Super Characters Method on Low-power CNN Accelerator Device | Baohua Sun {Baohua Sun Dblpbccxiada}; Lin Yang {Lin Yang Dblpcaxcjhaybf}; Hao Sha {Hao Sha Dblpcabxcdgg}; Michael Lin {Michael Lin Dblpdixbgif}
+[CL-AFF Shared Task] Multi-label Text Classification Using an Emotion Embedding Model | Jiwung Hyun {Jiwung Hyun Dblpcghxgdjg}; Byung-Chull Bae {Byung-Chull Bae Dblpfixcfgj}; Yun-Gyung Cheong {Yun-Gyung Cheong Dblphdxfgha}
+Contextual representation of self-disclosure and supportiveness in short text | Chandan Akiti {Chandan Akiti Dblpcghxgdjf}; Sarah Michele Rajtmajer {Sarah Michele Rajtmajer Dblpecxihbh}; Anna Cinzia Squicciarini {Anna Cinzia Squicciarini Dblpsxannacinziasquicciarini}
+@session Organizers |
+@talk Organizing committee | Niyati Chhaya {Niyati Chhaya Dblpidxjjcd} [organizer]; Kokil Jaidka {Kokil Jaidka Dblpgcxicbc} [organizer]; Jennifer Healey {Jennifer Healey Dblpcdxgdjc} [organizer]; Lyle H. Ungar {Lyle H. Ungar Dblpuxlylehungar} [organizer]; Atanu R. Sinha {Atanu R. Sinha Dblpbcaxcahg} [organizer]

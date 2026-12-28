@@ -1,0 +1,31 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adam-lally-dblpbbxebfh, dblp: "11/4157"}
+  - {id: name:amitabha-mukerjee-dblpmxamitabhamukerjee, dblp: "m/AmitabhaMukerjee"}
+  - {id: name:amol-dattatraya-mali-dblpmxadmali, dblp: "m/ADMali"}
+  - {id: name:carl-w-turner-dblpfdxehgh, dblp: "53/4767"}
+  - {id: name:cyrus-f-nournai-dblpcdxcifh, dblp: "23/2857"}
+  - {id: name:david-heath-dblpbjxhc, dblp: "19/72"}
+  - {id: name:dennis-decoste-dblpgaxdieg, dblp: "60/3846"}
+  - {id: name:derek-allum-dblpiixcajj, dblp: "88/2099"}
+  - {id: name:fernand-gobet-dblpcaxgdia, dblp: "20/6380"}
+  - {id: name:franz-gunter-winkler-dblpahxdajj, dblp: "07/3099"}
+  - {id: name:jeff-wilkinson-dblpehxbbbj, dblp: "47/1119"}
+  - {id: name:johannes-furnkranz-dblpfxjohannesfurnkranz, dblp: "f/JohannesFurnkranz"}
+  - {id: name:kenneth-m-ford-dblpgaxfhah, dblp: "60/5707"}
+  - {id: name:patrick-j-hayes-dblpbbxhbj, dblp: "11/719"}
+  - {id: name:richard-e-korf-dblpbixcbci, dblp: "18/2128"}
+  - {id: name:robert-levinson-dblplxrobertlevinson, dblp: "l/RobertLevinson"}
+  - {id: name:selmer-bringsjord-dblpjjxdjde, dblp: "99/3934"}
+  - {id: name:t-anthony-marsland-dblpefxecjb, dblp: "45/4291"}
+  - {id: name:yngvi-bjornsson-dblpbxyngvibjornsson, dblp: "b/YngviBjornsson"}

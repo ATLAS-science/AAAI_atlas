@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Learning to REDUCE: A Reduced Electricity Consumption Prediction Ensemble,Saima Aman; Charalampos Chelmis; Viktor K. Prasanna,,,smartgrid2016.txt
+1,2016,paper,Scalable Causal Learning for Predicting Adverse Events in Smart Buildings,Aniruddha Basak; Ole J. Mengshoel; Stefan Hosein; Rodney Martin,,,smartgrid2016.txt
+1,2016,paper,Identifying Contributing Factors of Occupant Thermal Discomfort in a Smart Building,Aniruddha Basak; Ole J. Mengshoel; Stefan Hosein; Rodney Martin; Jayasudha Jayakumaran; Mario Gurrola Morga; Ishwari Aghav,,,smartgrid2016.txt
+1,2016,paper,Cost-Effective Feature Selection and Ordering for Personalized Energy Estimates,Kirstin Early; Stephen E. Fienberg; Jennifer Mankoff,,,smartgrid2016.txt
+1,2016,paper,Proactive Dynamic DCOPs,Khoi D. Hoang; Ferdinando Fioretto; Ping Hou; Makoto Yokoo; William Yeoh; Roie Zivan,,,smartgrid2016.txt
+1,2016,paper,Active Inference and Dynamic Gaussian Bayesian Networks for Battery Optimization in Wireless Sensor Networks,Caner Komurlu; Mustafa Bilgic,,,smartgrid2016.txt
+1,2016,paper,Efficient Inference in Dual-Emission FHMM for Energy Disaggregation,Henning Lange; Mario Berges,,,smartgrid2016.txt
+1,2016,paper,An MDP-Based Winning Approach to Autonomous Power Trading: Formalization and Empirical Analysis,Daniel Urieli; Peter Stone,,,smartgrid2016.txt
+1,2016,paper,Automatic Label Correction and Appliance Prioritization in Single Household Electricity Disaggregation,Mark Valovage; Maria L. Gini,,,smartgrid2016.txt
+1,2016,paper,Planning under Uncertainty for Aggregated Electric Vehicle Charging Using Markov Decision Processes,Erwin Walraven; Matthijs T. J. Spaan,,,smartgrid2016.txt
+1,2016,session,Organizers,,,,smartgrid2016.txt
+1,2016,talk,Organizing committee,Enrico Pontelli (organizer); Alex Rogers (organizer); Sylvie Thiébaux (organizer); Tran Cao Son (organizer),Organizers,,smartgrid2016.txt
+2,2017,session,Organizers,,,,smartgrid2017.txt
+2,2017,talk,Organizing committee,Rodney Martin (organizer); Enrico Pontelli (organizer); Son Cao Tran (organizer); Long Tran-Thanh (organizer),Organizers,,smartgrid2017.txt

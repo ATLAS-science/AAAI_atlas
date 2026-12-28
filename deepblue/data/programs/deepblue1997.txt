@@ -1,0 +1,15 @@
+# Deep Blue vs Kasparov 1997, held with AAAI 1997
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Does Deep Blue use AI? | Richard E. Korf {Richard E. Korf Dblpbixcbci}
+Deep Blue is Still an Infant | Robert Levinson {Robert Levinson Dblplxrobertlevinson}; Jeff Wilkinson {Jeff Wilkinson Dblpehxbbbj}
+The Future of Chess-Playing Technologies and the Significance of Kasparov Versus deep Blue | Dennis DeCoste {Dennis DeCoste Dblpgaxdieg}
+Chess Isn't Tough Enough: Better Games for Mind-Machine Competition | Selmer Bringsjord {Selmer Bringsjord Dblpjjxdjde}; Adam Lally {Adam Lally Dblpbbxebfh}
+Can Deep BlueTM Make Us Happy? Reflections on Human and Artificial Expertise | Fernand Gobet {Fernand Gobet Dblpcaxgdia}
+The Anatomy of Chess Programs | T. Anthony Marsland {T. Anthony Marsland Dblpefxecjb}
+Attributing Intelligence to Humans and Machines: Between the Devil and the Deep Blue, See? | Carl W. Turner {Carl W. Turner Dblpfdxehgh}
+From MiniMax to Manhattan | T. Anthony Marsland {T. Anthony Marsland Dblpefxecjb}; Yngvi Björnsson {Yngvi Björnsson Dblpbxyngvibjornsson}
+Modularity Assumptions in Situated Agency | Amol Dattatraya Mali {Amol Dattatraya Mali Dblpmxadmali}; Amitabha Mukerjee {Amitabha Mukerjee Dblpmxamitabhamukerjee}
+Multiagent Chess Games | Cyrus F. Nournai {Cyrus F. Nournai Dblpcdxcifh}
+What's Wrong With Hal? | Kenneth M. Ford {Kenneth M. Ford Dblpgaxfhah}; Patrick J. Hayes {Patrick J. Hayes Dblpbbxhbj}
+On Effort in AI Research: A Description Along Two Dimensions | Franz-Günter Winkler {Franz-Günter Winkler Dblpahxdajj}; Johannes Fürnkranz {Johannes Fürnkranz Dblpfxjohannesfurnkranz}
+The Historical Development of Computer Chess and its Impact on Artificial Intelligence | David Heath {David Heath Dblpbjxhc}; Derek Allum {Derek Allum Dblpiixcajj}

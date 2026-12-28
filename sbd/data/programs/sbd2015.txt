@@ -1,0 +1,15 @@
+# Scholarly Big Data 2015, held with AAAI 2015
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10087 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10092 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10177 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10185 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10190 (read 2026-12-28)
+# source: http://www.aaai.org/Library/Workshops/ws15-13.php (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Looking Beyond Text: Extracting Figures, Tables and Captions from Computer Science Papers | Christopher Andreas Clark {Christopher Andreas Clark Dblpbijxaegj}; Santosh Kumar Divvala {Santosh Kumar Divvala Dblpidxhgfi}
+What Women Want: Analyzing Research Publications to Understand Gender Preferences in Computer Science | Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}; Charles Welch {Charles Welch Dblpbdcxbahg}
+Leveraging Multiple Networks for Author Personalization | Rohit Parimi {Rohit Parimi Dblpedxjgih}; Doina Caragea {Doina Caragea Dblpeaxcaji}
+Identifying Meaningful Citations | Marco Valenzuela {Marco Valenzuela Dblpbijxaehb}; Vu Ha {Vu Ha Dblpejxdejj}; Oren Etzioni {Oren Etzioni Dblpexoetzioni}
+Cyc and the Big C: Reading that Produces and Uses Hypotheses about Complex Molecular Biology Mechanisms | Michael Witbrock {Michael Witbrock Dblpwxmichaeljwitbrock}; Karen Pittman {Karen Pittman Dblphdxdacj}; Jessica Moszkowicz {Jessica Moszkowicz Dblpcbxhjch}; Andrew Beck {Andrew Beck Dblpefxbbbc}; Dave Schneider {Dave Schneider Dblpaixiiif}; Douglas B. Lenat {Douglas B. Lenat Dblpgixfffa}
+@session Organizers |
+@talk Organizing committee | Cornelia Caragea {Cornelia Caragea Dblpgjxggia} [organizer]; C. Lee Giles {C. Lee Giles Dblpgxcleegiles} [organizer]; Narayan L. Bhamidipati {Narayan L. Bhamidipati Dblpbbxje} [organizer]; Doina Caragea {Doina Caragea Dblpeaxcaji} [organizer]; Sujatha Das Gollapalli {Sujatha Das Gollapalli Dblpadxghac} [organizer]; Saurabh Kataria {Saurabh Kataria Dblpccxgejbyd} [organizer]; Huan Liu {Huan Liu Dblpjcxdajyb} [organizer]; Feng Xia {Feng Xia Dblpgcxdbeh} [organizer]

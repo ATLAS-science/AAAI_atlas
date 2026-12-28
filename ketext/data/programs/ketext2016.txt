@@ -1,0 +1,21 @@
+# Knowledge Extraction from Text 2016, held with AAAI 2016
+# source: http://www.aaai.org/Library/Workshops/ws16-10.php (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0183-16-12597/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0189-16-12604/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0193-16-12608/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0200-16-12615/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0213-16-12629/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0224-16-12640/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0246-16-12663/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0260-16-12678/ (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Effect of Part-of-Speech and Lemmatization Filtering in Email Classification for Automatic Reply | Rogerio Bonatti {Rogerio Bonatti Dblpbiexegdb}; Arthur G. de Paula {Arthur G. de Paula Dblpbiexegde}; Victor S. Lamarca {Victor S. Lamarca Dblpbiexegdc}; Fábio Gagliardi Cozman {Fábio Gagliardi Cozman Dblpgxfabiogagliardicozman}
+Chinese Relation Extraction by Multiple Instance Learning | Yu-Ju Chen {Yu-Ju Chen Dblpghxgiga}; Jane Yung-jen Hsu {Jane Yung-jen Hsu Dblpffxigg}
+Automatic Scoring for Innovativeness of Textual Ideas | Tirthankar Dasgupta {Tirthankar Dasgupta Dblphcxdg}; Lipika Dey {Lipika Dey Dblpajxdhdh}
+EmoGram: An Open-Source Time Sequence-Based Emotion Tracker and Its Innovative Applications | Aditya Joshi {Aditya Joshi Dblpidxjhgjyb}; Vaibhav Tripathi {Vaibhav Tripathi Dblpbdhxbefd}; Ravindra Soni {Ravindra Soni Dblpbiexegdd}; Pushpak Bhattacharyya {Pushpak Bhattacharyya Dblppxpushpakbhattacharyya}; Mark James Carman {Mark James Carman Dblpdixdihe}
+Coupled Semi-Supervised Learning for Chinese Knowledge Extraction | Leeheng Ma {Leeheng Ma Dblpbiexegcj}; Yi-Ting Tsao {Yi-Ting Tsao Dblpgfxfjgb}; Yen-Ling Kuo {Yen-Ling Kuo Dblpbcaxdbhc}; Jane Yung-jen Hsu {Jane Yung-jen Hsu Dblpffxigg}
+Extending Biology Models with Deep NLP over Scientific Articles | David D. McDonald {David D. McDonald Dblpecxdjedyc}; Scott E. Friedman {Scott E. Friedman Dblpfhxjjce}; Amandalynne Paullada {Amandalynne Paullada Dblpbicxgcji}; Rusty Bobrow {Rusty Bobrow Dblpebxefbj}; Mark H. Burstein {Mark H. Burstein Dblpbcxhdh}
+Automatic Extraction of Events-Based Conditional Commonsense Knowledge | Arpit Sharma {Arpit Sharma Dblpgixbbafeyb}; Chitta Baral {Chitta Baral Dblpbxchittabaral}
+Creating a Mars Target Encyclopedia by Extracting Information from the Planetary Science Literature | Kiri L. Wagstaff {Kiri L. Wagstaff Dblphfxedgg}; Ellen Riloff {Ellen Riloff Dblprxeriloff}; Nina L. Lanza {Nina L. Lanza Dblpbddxbhhi}; Chris A. Mattmann {Chris A. Mattmann Dblpmxchrismattmann}; Paul M. Ramirez {Paul M. Ramirez Dblpjbxdijd}
+@session Organizers |
+@talk Organizing committee | Blaz Fortuna {Blaz Fortuna Dblpjixfjaj} [organizer]; Marko Grobelnik {Marko Grobelnik Dblpdgxghfh} [organizer]; Estevam R. Hruschka Jr. {Estevam R. Hruschka Jr. Dblpcjexbfji} [organizer]; Michael Witbrock {Michael Witbrock Dblpwxmichaeljwitbrock} [organizer]

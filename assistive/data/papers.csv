@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Organizers,,,,assistive2014.txt
+1,2014,talk,Organizing committee,Bruno Bouchard (organizer); Sylvain Giroux (organizer); Abdenour Bouzouane (organizer); Alex Mihailidis (organizer); Sébastien Guillet (organizer),Organizers,,assistive2014.txt
+2,2015,paper,I Prefer to Eat ...,Thomas E. Allen,,,assistive2015.txt
+2,2015,paper,Identifying Hearing Deficiencies from Statistically Learned Speech Features for Personalized Tuning of Cochlear Implants,Bonny Banerjee; Lisa Lucks Mendel; Jayanta Kumar Dutta; Hasti Shabani; Shamima Najnin,,,assistive2015.txt
+2,2015,paper,A Minimax Robust Approach for Learning to Assist Users with Pointing Tasks,Sima Behpour; Brian D. Ziebart,,,assistive2015.txt
+2,2015,paper,Companion-Based Ambient Robust Intelligence (CARING),Bonnie J. Dorr; Lucian Galescu; Edward J. Golob; K. Brent Venable; Yorick Wilks,,,assistive2015.txt
+2,2015,paper,Deterioration of Speech as an Indicator of Physiological Degeneration (DESIPHER),Bonnie J. Dorr; Ian Perera; Samuel Phillips; Jan M. Jasiewicz,,,assistive2015.txt
+2,2015,paper,Evaluating Assistance to Individuals with Autism in Reasoning about Mental World,Boris A. Galitsky; Igor Spitsberg,,,assistive2015.txt
+2,2015,paper,"Reconfiguration Control and Decision, Application to Smart Environments",Sébastien Guillet; Bruno Bouchard; Abdenour Bouzouane,,,assistive2015.txt
+2,2015,paper,"Efficient Appliances Recognition in Smart Homes Based on Active and Reactive Power, Fast Fourier Transform and Decision Trees",Julien Maitre; Guillaume Glon; Sébastien Gaboury; Bruno Bouchard; Abdenour Bouzouane,,,assistive2015.txt
+2,2015,paper,An Exploratory Study into the Use of an Emotionally Aware Cognitive Assistant,Aarti Malhotra; Lifei Yu; Tobias Schröder; Jesse Hoey,,,assistive2015.txt
+2,2015,paper,Robotic Crawling Assistance for Infants with Cerebral Palsy,David P. Miller; Andrew H. Fagg; Lei Ding; Thubi H. A. Kolobe; Mustafa A. Ghazi,,,assistive2015.txt
+2,2015,paper,Robotic Framework for Music-Based Emotional and Social Engagement with Children with Autism,Chung Hyuk Park; Neetha Pai; Jayahasan Bakthachalam; Yaojie Li; Myounghoon Jeon; Ayanna M. Howard,,,assistive2015.txt
+2,2015,paper,Exploiting Environmental Sounds for Activity Recognition in Smart Homes,Sébastien Tremblay; Dany Fortin-Simard; Erika Blackburn-Verreault; Sébastien Gaboury; Bruno Bouchard; Abdenour Bouzouane,,,assistive2015.txt
+2,2015,paper,The Implementation of a Planning and Scheduling Architecture for Multiple Robots Assisting Multiple Users in a Retirement Home Setting,Tiago Stegun Vaquero; Sharaf Christopher Mohamed; Goldie Nejat; J. Christopher Beck,,,assistive2015.txt
+2,2015,session,Organizers,,,,assistive2015.txt
+2,2015,talk,Organizing committee,Bruno Bouchard (organizer); Sylvain Giroux (organizer); Abdenour Bouzouane (organizer); Sébastien Guillet (organizer),Organizers,,assistive2015.txt
+3,2016,paper,A Real-Time Technique for Positioning a Wheelchair-Mounted Robotic Arm for Household Manipulation Tasks,Pooya Abolghasemi; Rouhollah Rahmatizadeh; Aman Behal; Ladislau Bölöni,,,assistive2016.txt
+3,2016,paper,Deep Activity Recognition Models with Triaxial Accelerometers,Mohammad Abu Alsheikh; Ahmed Selim; Dusit Niyato; Linda Doyle; Shaowei Lin; Hwee-Pink Tan,,,assistive2016.txt
+3,2016,paper,Ensuring Ethical Behavior from Autonomous Systems,Michael Anderson; Susan Leigh Anderson; Vincent Berenz,,,assistive2016.txt
+3,2016,paper,Qualitative RFID Tracking for ADL Recognition,Frédéric Bergéron; Kevin Bouchard; Sylvain Giroux; Sébastien Gaboury; Bruno Bouchard,,,assistive2016.txt
+3,2016,paper,Extracting Generalizable Spatial Features from Smart Phones Datasets,Kevin Bouchard; Lawrence B. Holder; Diane J. Cook,,,assistive2016.txt
+3,2016,paper,A Prototype Intelligent Assistant to Help Dysphagia Patients Eat Safely At Home,Michael Freed; Brian Burns; Aaron Heller; Daniel Sánchez; Sharon Beaumont-Bowman,,,assistive2016.txt
+3,2016,paper,Activity Recognition Through Complex Event Processing: First Findings,Sylvain Hallé; Sébastien Gaboury; Bruno Bouchard,,,assistive2016.txt
+3,2016,paper,An Intelligent Dialogue Agent for the IoT Home,Heesik Jeon; Hyung Rai Oh; Inchul Hwang; Jihie Kim,,,assistive2016.txt
+3,2016,paper,Proposal of an Adaptive Service Providing System for a Multi-User Smart Home,Nicola Kuijpers; Sylvain Giroux; Florent de Lamotte; Jean Luc Philippe,,,assistive2016.txt
+3,2016,paper,Child-Centred Motion-Based Age and Gender Estimation with Neural Network Learning,Anara Sandygulova; Yerdaulet Absattar; Damir Doszhan; German Ignacio Parisi,,,assistive2016.txt
+3,2016,session,Organizers,,,,assistive2016.txt
+3,2016,talk,Organizing committee,Bruno Bouchard (organizer); Sylvain Giroux (organizer); Abdenour Bouzouane (organizer); Sébastien Gaboury (organizer),Organizers,,assistive2016.txt
+4,2018,session,Organizers,,,,assistive2018.txt
+4,2018,talk,Organizing committee,Bruno Bouchard (organizer); Sébastien Gaboury (organizer); Kevin Bouchard (organizer),Organizers,,assistive2018.txt

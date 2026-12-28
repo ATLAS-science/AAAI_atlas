@@ -1,0 +1,15 @@
+# HIAI 2016, held with AAAI 2016
+# source: https://aaai.org/papers/aaaiw-ws0173-16-12585/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0174-16-12586/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0178-16-12590/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0210-16-12626/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0251-16-12669/ (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2680 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Combining Multiple Concurrent Physiological Streams to Assessing Patients Condition | Shenda Hong {Shenda Hong Dblpbegxicgc}; Zhen Qiu {Zhen Qiu Dblpbfxchh}; Jinbo Zhang {Jinbo Zhang Dblpdgxibbj}; Hongyan Li {Hongyan Li Dblpgcxfjajyc}
+Simultaneous Influencing and Mapping for Health Interventions | Leandro Soriano Marcolino {Leandro Soriano Marcolino Dblpdfxbbcg}; Aravind S. Lakshminarayanan {Aravind S. Lakshminarayanan Dblpbhaxfgeb}; Amulya Yadav {Amulya Yadav Dblpbcbxdfbb}; Milind Tambe {Milind Tambe Dblpghxcggh}
+A Novel Method for Mining Semantics from Patterns over ECG Data | Zhen Qiu {Zhen Qiu Dblpbfxchh}; Feifei Li {Feifei Li Dblpbbxhhfcyd}; Shenda Hong {Shenda Hong Dblpbegxicgc}; Hongyan Li {Hongyan Li Dblpgcxfjajyc}
+Predicting 30-Day Risk and Cost of "All-Cause" Hospital Readmissions | Shanu Sushmita {Shanu Sushmita Dblpgexdbgh}; Garima Khulbe {Garima Khulbe Dblpbiexegda}; Aftab Hasan {Aftab Hasan Dblpbgaxfjic}; Stacey Newman {Stacey Newman Dblpbgaxgacd}; Padmashree Ravindra {Padmashree Ravindra Dblpddxhfcc}; Senjuti Basu Roy {Senjuti Basu Roy Dblpjhxddab}; Martine De Cock {Martine De Cock Dblphjxecej}; Ankur Teredesai {Ankur Teredesai Dblptxankurteredesai}
+Adaptive Ensemble Learning with Confidence Bounds for Personalized Diagnosis | Cem Tekin {Cem Tekin Dblpjixhgfj}; Jinsung Yoon {Jinsung Yoon Dblpbhdxfeaj}; Mihaela van der Schaar {Mihaela van der Schaar Dblpsxmihaelavanderschaar}
+@session Organizers |
+@talk Organizing committee | Martin Michalowski {Martin Michalowski Dblpiaxdgfa} [organizer]; Szymon Wilk {Szymon Wilk Dblphhxedaf} [organizer]; Jay M. Tenenbaum {Jay M. Tenenbaum Dblpibxghd} [organizer]

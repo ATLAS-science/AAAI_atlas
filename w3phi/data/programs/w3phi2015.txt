@@ -1,0 +1,19 @@
+# W3PHI 2015, held with AAAI 2015
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10078 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10079 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10102 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10125 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10161 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10166 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10175 (read 2026-12-28)
+# source: http://www.aaai.org/Library/Workshops/ws15-15.php (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Online Transfer Learning for Differential Diagnosis Determination | Jie Xu {Jie Xu Dblpdhxfbcgyb}; Daby M. Sow {Daby M. Sow Dblpjaxeace}; Deepak S. Turaga {Deepak S. Turaga Dblptxdsturaga}; Mihaela van der Schaar {Mihaela van der Schaar Dblpsxmihaelavanderschaar}
+Graphical View of Blog Content Using B2G | Sabine Bergler {Sabine Bergler Dblpbxsabinebergler}; Jahnavi Dhananjay {Jahnavi Dhananjay Dblpbigxabja}
+The Surveillance Window Application (SWAP): A Web-Hosted Tool to Facilitate Situational Awareness during Outbreaks | Alina Deshpande {Alina Deshpande Dblpicxhefg}; Esteban Abeyta {Esteban Abeyta Dblpbigxichb}; Lauren A. Castro {Lauren A. Castro Dblpdfjxjcej}; Ashlynn R. Daughton {Ashlynn R. Daughton Dblpbigxibcb}; Geoffrey Fairchild {Geoffrey Fairchild Dblpbegxaggj}; Nicholas Generous {Nicholas Generous Dblpbegxafib}; Reid Priedhorsky {Reid Priedhorsky Dblphfxbcia}; Kirsten Taylor-McCabe {Kirsten Taylor-McCabe Dblpbijxaehc}; Nileena Velappan {Nileena Velappan Dblpbigxhhfb}
+Worldwide Influenza Surveillance through Twitter | Michael J. Paul {Michael J. Paul Dblpaaxjhbe}; Mark Dredze {Mark Dredze Dblpdbxfegi}; David A. Broniatowski {David A. Broniatowski Dblpadxiihi}; Nicholas Generous {Nicholas Generous Dblpbegxafib}
+What Predicts Media Coverage of Health Science Articles? | Byron C. Wallace {Byron C. Wallace Dblpaaxiceh}; Michael J. Paul {Michael J. Paul Dblpaaxjhbe}; Noémie Elhadad {Noémie Elhadad Dblpjcxgcab}
+Effects of the Implementation of Electronic Medical Records in Small Internal Medicine Practices on Healthcare Objectives in the United States | David J. Wallach {David J. Wallach Dblpbijxaehe}
+The Hurricane Sandy Twitter Corpus | Haoyu Wang {Haoyu Wang Dblpfaxiejjyc}; Eduard H. Hovy {Eduard H. Hovy Dblpehxcefe}; Mark Dredze {Mark Dredze Dblpdbxfegi}
+@session Organizers |
+@talk Organizing committee | Arash Shaban-Nejad {Arash Shaban-Nejad Dblpjhxbdjh} [organizer]; David L. Buckeridge {David L. Buckeridge Dblphexdadb} [organizer]; John S. Brownstein {John S. Brownstein Dblpjhxiceh} [organizer]

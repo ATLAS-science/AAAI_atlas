@@ -1,0 +1,19 @@
+# EAIM 2026, held with AAAI 2026
+# source: https://proceedings.mlr.press/v303/ (read 2026-12-28)
+Prevailing Research Areas for Music AI in the Era of Foundation Models | Megan Wei {Megan Wei Dblpdcaxefbi}; Mateusz Modrzejewski {Mateusz Modrzejewski Dblpcbjxideh}; Aswin Sivaraman {Aswin Sivaraman Dblpcbdxicad}; Dorien Herremans {Dorien Herremans Dblpbdcxbgjb}
+Low-Resource Rhythm Learning of South Asian Beat Structures: Machine Learning Approaches to Nattuvangam | Ankitha Sudarshan {Ankitha Sudarshan Dblpdfjxbagb}; Atharva Vikas Jadhav {Atharva Vikas Jadhav Dblpecixeeah}; Rohini Srihari {Rohini Srihari Dblpfjxgihh}
+Artificial Dancing Intelligence: Neural Cellular Automata for Visual Performance of Music | Carlos Mariano Salcedo {Carlos Mariano Salcedo Dblpecixeeag}; Eran Egozy {Eran Egozy Dblpibxeajh}
+The Circle of Fifths as Latent Geometry in Bach’s Well-Tempered Clavier | Najla Sadek; Joseph Bakarji {Joseph Bakarji Dblpbjgxcied}
+Silence as Music: Controllable and Interpretable AI for Strategic Silence Placement | Gokul Srinath Seetha Ram {Gokul Srinath Seetha Ram Dblpeefxiafg}
+Neural Codec Language Model for Controllable Timbre Transfer in Music Synthesis | Sheldon Liu; Tianyu Liu {Tianyu Liu Dblpbdexbajjyb}; Deepak Dalakoti; Adithya Suresh {Adithya Suresh Dblpedgxjaej}; Yueying Teng; Xuefeng Liu; Atanu Roy {Atanu Roy Dblpfaxjace}; Randeep Bhatia {Randeep Bhatia Dblpfdxffhf}; Daniel Hatadi; Prabhjeet Ghuman
+TS-RaMIA: Membership Inference Attacks for Symbolic Music Generation Models | Yuxuan Liu; Rui Sang {Rui Sang Dblpdgfxafhh}; Peihong Zhang {Peihong Zhang Dblpbjhxbfbg}; Zhixin Li; Kunyang Zhang {Kunyang Zhang Dblpdeixhdhh}; Shengyuan He {Shengyuan He Dblpedfxiibf}; Ye Li; Kaiyi Xu {Kaiyi Xu Dblpdjbxabdf}; Shengchen Li {Shengchen Li Dblpejxbaifh}
+Encoder-Only Transformers for Melodic Harmonization: Representation Emergence and Inference Strategies | Maximos Kaliakatsos-Papakostas {Maximos Kaliakatsos-Papakostas Dblpdfxhjgg}; Dimos Makris {Dimos Makris Dblpbfaxheab}; Konstantinos Soiledis {Konstantinos Soiledis Dblpebhxgaif}; Konstantinos-Theodoros Tsamis {Konstantinos-Theodoros Tsamis Dblpebhxgcag}
+Conditional Vocal Timbral Technique Conversion via Embedding-Guided Dual Attribute Modulation | Ting-Chao Hsu {Ting-Chao Hsu Dblpajxfdba}; Yi-Hsuan Yang {Yi-Hsuan Yang Dblpgexggbb}
+A Novel Diffusion Model Based Approach for Sleep Therapeutic Music Generation | Timo Hromadka {Timo Hromadka Dblpdefxidbe}; Kevin Monteiro {Kevin Monteiro Dblpebdxjbgg}; Sam Nallaperuma {Sam Nallaperuma Dblpcjixdjdg}
+Investigating Timbre Representations in CLAP Across Modalities via Perturbations | Devyani Hebbar; Brian McFee
+SingingSDS: A Singing-Capable Spoken Dialogue System for Conversational Roleplay Applications | Jionghao Han {Jionghao Han Dblpdhixeggc}; Jiatong Shi {Jiatong Shi Dblpccjxdfcj}; Masao Someki {Masao Someki Dblpceixjbca}; Yuxun Tang {Yuxun Tang Dblpdfixjchb}; Lan Liu; Yiwen Zhao {Yiwen Zhao Dblpbccxdhga}; Wenhao Feng {Wenhao Feng Dblpfaxjjfj}; Shinji Watanabe {Shinji Watanabe Dblpdjxdcefyb}
+Postscript on the Musics of Control | Yinuo Chen {Yinuo Chen Dblpdaaxjjbj}
+LLMs can read music, but struggle to hear it. An evaluation of core music perception tasks | Brandon James Carone {Brandon James Carone Dblpdihxhahd}; Iran R. Roman; Pablo Ripollés {Pablo Ripollés Dblpicxbbcbj}
+Emerging AI Technologies for Music: Towards Controllable, Collaborative, and Creative Systems | Keshav Bhandari {Keshav Bhandari Dblpchgxhbgh}; Abhinaba Roy {Abhinaba Roy Dblpbjjxjdhd}; Dorien Herremans {Dorien Herremans Dblpbdcxbgjb}; Simon Colton {Simon Colton Dblpjcxgdie}
+@session Organizers |
+@talk Organizing committee | Dorien Herremans {Dorien Herremans Dblpbdcxbgjb} [organizer]; Keshav Bhandari {Keshav Bhandari Dblpchgxhbgh} [organizer]; Abhinaba Roy {Abhinaba Roy Dblpbjjxjdhd} [organizer]; Simon Colton {Simon Colton Dblpjcxgdie} [organizer]; Mathieu Barthet {Mathieu Barthet Dblpaexfcdb} [organizer]

@@ -1,0 +1,25 @@
+# Assistive Technologies 2016, held with AAAI 2016
+# source: http://www.aaai.org/Library/Workshops/ws16-01.php (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW16/paper/view/12575 (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0147-16-12555/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0151-16-12561/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0158-16-12569/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0159-16-12570/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0182-16-12596/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0205-16-12620/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0211-16-12627/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0233-16-12649/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0259-16-12677/ (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+A Real-Time Technique for Positioning a Wheelchair-Mounted Robotic Arm for Household Manipulation Tasks | Pooya Abolghasemi {Pooya Abolghasemi Dblpbhhxjbdd}; Rouhollah Rahmatizadeh {Rouhollah Rahmatizadeh Dblpbfaxfhde}; Aman Behal {Aman Behal Dblpbaxgbea}; Ladislau Bölöni {Ladislau Bölöni Dblpbxladislauboloni}
+Deep Activity Recognition Models with Triaxial Accelerometers | Mohammad Abu Alsheikh {Mohammad Abu Alsheikh Dblpbegxaihi}; Ahmed Selim {Ahmed Selim Dblpcixebaj}; Dusit Niyato {Dusit Niyato Dblphgxeea}; Linda Doyle {Linda Doyle Dblpdxlindadoyle}; Shaowei Lin {Shaowei Lin Dblpaaxbaag}; Hwee-Pink Tan {Hwee-Pink Tan Dblpedxegaa}
+Ensuring Ethical Behavior from Autonomous Systems | Michael Anderson {Michael Anderson Dblpfjxeajfyb}; Susan Leigh Anderson {Susan Leigh Anderson Dblpcaxdfch}; Vincent Berenz {Vincent Berenz Dblpghxhcdb}
+Qualitative RFID Tracking for ADL Recognition | Frédéric Bergéron {Frédéric Bergéron Dblpfgxdcaa}; Kevin Bouchard {Kevin Bouchard Dblpbexidee}; Sylvain Giroux {Sylvain Giroux Dblpdixedei}; Sébastien Gaboury {Sébastien Gaboury Dblpbbhxbhcj}; Bruno Bouchard {Bruno Bouchard Dblpgdxcbiayb}
+Extracting Generalizable Spatial Features from Smart Phones Datasets | Kevin Bouchard {Kevin Bouchard Dblpbexidee}; Lawrence B. Holder {Lawrence B. Holder Dblphxlawrencebholder}; Diane J. Cook {Diane J. Cook Dblpcxdianejcook}
+A Prototype Intelligent Assistant to Help Dysphagia Patients Eat Safely At Home | Michael Freed {Michael Freed Dblpjfxfcaj}; Brian Burns {Brian Burns Dblpbdfxbbhg}; Aaron Heller {Aaron Heller Dblpfhxcgfi}; Daniel Sánchez {Daniel Sánchez Dblpghxcadayg}; Sharon Beaumont-Bowman {Sharon Beaumont-Bowman Dblpbidxajei}
+Activity Recognition Through Complex Event Processing: First Findings | Sylvain Hallé {Sylvain Hallé Dblpibxhbf}; Sébastien Gaboury {Sébastien Gaboury Dblpbbhxbhcj}; Bruno Bouchard {Bruno Bouchard Dblpgdxcbiayb}
+An Intelligent Dialogue Agent for the IoT Home | Heesik Jeon {Heesik Jeon Dblpbhgxafgj}; Hyung Rai Oh {Hyung Rai Oh Dblpaaxddfj}; Inchul Hwang {Inchul Hwang Dblpbfbxeade}; Jihie Kim {Jihie Kim Dblpaixech}
+Proposal of an Adaptive Service Providing System for a Multi-User Smart Home | Nicola Kuijpers {Nicola Kuijpers Dblpbiexcdhg}; Sylvain Giroux {Sylvain Giroux Dblpdixedei}; Florent de Lamotte {Florent de Lamotte Dblpicxedce}; Jean Luc Philippe {Jean Luc Philippe Dblpghxbcee}
+Child-Centred Motion-Based Age and Gender Estimation with Neural Network Learning | Anara Sandygulova {Anara Sandygulova Dblpfdxbbafa}; Yerdaulet Absattar {Yerdaulet Absattar Dblpbiexcecc}; Damir Doszhan {Damir Doszhan Dblpbiexcdjg}; German Ignacio Parisi {German Ignacio Parisi Dblpbdjxfidd}
+@session Organizers |
+@talk Organizing committee | Bruno Bouchard {Bruno Bouchard Dblpgdxcbiayb} [organizer]; Sylvain Giroux {Sylvain Giroux Dblpdixedei} [organizer]; Abdenour Bouzouane {Abdenour Bouzouane Dblpbaxchfd} [organizer]; Sébastien Gaboury {Sébastien Gaboury Dblpbbhxbhcj} [organizer]

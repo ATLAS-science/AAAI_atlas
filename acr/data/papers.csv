@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,The Activity-Based Computing Project,Jakob E. Bardram,,,acr2011.txt
+1,2011,paper,Defining and Representing Activity Context for Systems Analysis,Dan Diaper,,,acr2011.txt
+1,2011,paper,"A Formal Systems Approach to Machine Capture, Representation and Use of Activity Context",Dan Diaper,,,acr2011.txt
+1,2011,paper,Representing Context Using the Context for Human and Automation Teams Model,Gabriel Ganberg; Jeanine Ayers; Nathan Schurr; Michael Therrien; Jeff Rousseau,,,acr2011.txt
+1,2011,paper,Context Representation and Reasoning with Formal Ontologies,Juan Gómez-Romero; Fernando Bobillo; Miguel Delgado,,,acr2011.txt
+1,2011,paper,"Mobile, Collaborative, Context-Aware Systems",Laura Zavala; Radhika Dharurkar; Pramod Jagtap; Tim Finin; Anupam Joshi,,,acr2011.txt
+1,2011,paper,A Rich Context Model for Knowledge-Works,Arijit Laha,,,acr2011.txt
+1,2011,paper,Incorporating Unsupervised Learning in Activity Recognition,Fei Li; Schahram Dustdar,,,acr2011.txt
+1,2011,paper,Context Transitions: User Identification and Comparison of Mobile Device Motion Data,Tom Lovett; Eamonn O'Neill,,,acr2011.txt
+1,2011,paper,InSitu: An Approach for Dynamic Context Labeling Based on Product Usage and Sound Analysis,Fernando Lyardet; Aristotelis Hadjakos; Diego Wong Szeto,,,acr2011.txt
+1,2011,paper,Context Management Framework and Context Representation for MNO,Boris Moltchanov; Cristina Frà; Massimo Valla; Carlo Alberto Licciardi,,,acr2011.txt
+1,2011,paper,CARe: An Ontology for Representing Context of Activity-Aware Healthcare Environments,Marcela D. Rodríguez; Monica Tentori; Jesús Favela; Diana Saldaña-Jimenez; Juan-Pablo García-Vázquez,,,acr2011.txt
+1,2011,paper,Defining the Complexity of an Activity,Yasamin Sahaf; Narayanan Chatapuram Krishnan; Diane J. Cook,,,acr2011.txt
+1,2011,paper,Enabling Semantic Understanding of Situations from Contextual Data In A Privacy-Sensitive Manner,Fuming Shih; Vidya Narayanan; Lukas Kuhn,,,acr2011.txt
+1,2011,paper,Personal Activity Logger with Hierarchical Activity Representation,Yi-Ting Tsao; Jane Yung-jen Hsu,,,acr2011.txt
+1,2011,paper,"Capturing, Analyzing and Utilizing Context-Based Information About User Activities on Smartphones",Wolfgang Woerndl; Florian Schulze,,,acr2011.txt
+1,2011,session,Organizers,,,,acr2011.txt
+1,2011,talk,Organizing committee,Lokendra Shastri (organizer); Tim Finin (organizer); Henry Kautz (organizer); Bo Begole (organizer); Matthai Philipose (organizer); Vikas Agrawal (organizer),Organizers,,acr2011.txt
+2,2012,session,Organizers,,,,acr2012.txt
+2,2012,talk,Organizing committee,Lokendra Shastri (organizer); Tim Finin (organizer); Henry Kautz (organizer); Bo Begole (organizer); Munindar P. Singh (organizer); Vikas Agrawal (organizer),Organizers,,acr2012.txt
+3,2013,session,Organizers,,,,acr2013.txt
+3,2013,talk,Organizing committee,Pankaj Mehra (organizer); Lokendra Shastri (organizer); Vikas Agrawal (organizer),Organizers,,acr2013.txt

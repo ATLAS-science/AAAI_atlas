@@ -1,0 +1,5 @@
+# HIAI 2013, held with AAAI 2013
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2511 (read 2026-12-28)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Martin Michalowski {Martin Michalowski Dblpiaxdgfa} [organizer]; Wojtek Michalowski {Wojtek Michalowski Dblpbexebee} [organizer]; Dympna O'Sullivan {Dympna O'Sullivan Dblpfgxfjhb} [organizer]; Szymon Wilk {Szymon Wilk Dblphhxedaf} [organizer]

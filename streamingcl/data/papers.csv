@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Towards Streaming Continual Learning for Earth Observation Multimodal Foundation Models,Marcello Matteo Declich,,,streamingcl2026.txt
+1,2026,paper,Online Learning for Energy Consumption Forecasting in Heavy-Duty Electric Vehicles,Yuantao Fan; Zhenkan Wang; Slawomir Nowaczyk,,,streamingcl2026.txt
+1,2026,paper,Tracking Adaptation Time: Metrics for Temporal Distribution Shift,Lorenzo Iovine; Giacomo Ziffer; Emanuele Della Valle,,,streamingcl2026.txt
+1,2026,paper,Bridging Streaming Continual Learning via In-Context Large Tabular Models,Afonso Lourenço; João Gama; Eric P. Xing; Goreti Marreiros,,,streamingcl2026.txt
+1,2026,paper,Online Learning Supported by Foundation Models for Anomaly Detection in Industrial Settings,Aurora Esteban Toscano; Sepideh Pashami; Felix Nilsson; Luka Smeets; Slawomir Nowaczyk,,,streamingcl2026.txt
+1,2026,paper,Human-Pedagogy Inspired LLM Fine-Tuning Paradigm for Lifelong Leaning and Continual Adaptation,Nitin Vetcha,,,streamingcl2026.txt
+1,2026,paper,SOLAR : A Self-Optimizing Open-Ended Autonomous Agent for Lifelong Learning and Continual Adaptation,Nitin Vetcha; Dianbo Liu,,,streamingcl2026.txt
+1,2026,session,Organizers,,,,streamingcl2026.txt
+1,2026,talk,Organizing committee,Heitor Murilo Gomes (organizer); Andrea Cossu (organizer); Federico Giannini (organizer); Anton Lee (organizer); Nuwan Gunasekara (organizer); Emanuele Della Valle (organizer),Organizers,,streamingcl2026.txt

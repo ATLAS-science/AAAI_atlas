@@ -1,0 +1,19 @@
+# Continual Causality 2023, held with AAAI 2023
+# source: https://proceedings.mlr.press/v208/ (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Continual Causality: A Retrospective of the Inaugural AAAI-23 Bridge Program | Martin Mundt {Martin Mundt Dblpcaaxibeg}; Keiland W. Cooper {Keiland W. Cooper Dblpcijxgade}; Devendra Singh Dhami {Devendra Singh Dhami Dblpcabxcbda}; Adèle H. Ribeiro {Adèle H. Ribeiro Dblpdacxebbg}; James Seale Smith {James Seale Smith Dblpdbhxfaed}; Alexis Bellot {Alexis Bellot Dblpcbhxeddj}; Tyler L. Hayes {Tyler L. Hayes Dblpbjcxbfii}
+Continual Treatment Effect Estimation: Challenges and Opportunities | Zhixuan Chu {Zhixuan Chu Dblpcfixbcdd}; Sheng Li {Sheng Li Dblpcdxdedjyb}
+Prospects of Continual Causality for Industrial Applications | Daigo Fujiwara {Daigo Fujiwara Dblpgdxdbji}; Kazuki Koyama {Kazuki Koyama Dblpcfgxgfee}; Keisuke Kiritoshi {Keisuke Kiritoshi Dblpbfaxejhj}; Tomomi Okawachi {Tomomi Okawachi Dblpdcaxgjdf}; Tomonori Izumitani {Tomonori Izumitani Dblpgixeiec}; Shohei Shimizu {Shohei Shimizu Dblpahxeffc}
+From IID to the Independent Mechanisms assumption in continual learning | Oleksiy Ostapenko {Oleksiy Ostapenko Dblpcdaxiafg}; Pau Rodríguez {Pau Rodríguez Dblpbjaxhhdf}; Alexandre Lacoste {Alexandre Lacoste Dblpfjxgcdj}; Laurent Charlin {Laurent Charlin Dblpeixfhbh}
+Continually Updating Neural Causal Models | Florian Peter Busch {Florian Peter Busch Dblpdbhxehfj}; Jonas Seng {Jonas Seng Dblpdccxfaja}; Moritz Willig {Moritz Willig Dblpcehxgcgh}; Matej Zecevic {Matej Zecevic Dblpcigxbieh}
+Treatment Effect Estimation to Guide Model Optimization in Continual Learning | Jonas Seng {Jonas Seng Dblpdccxfaja}; Florian Peter Busch {Florian Peter Busch Dblpdbhxehfj}; Matej Zecevic {Matej Zecevic Dblpcigxbieh}; Moritz Willig {Moritz Willig Dblpcehxgcgh}
+Continual Causal Abstractions | Matej Zecevic {Matej Zecevic Dblpcigxbieh}; Moritz Willig {Moritz Willig Dblpcehxgcgh}; Florian Peter Busch {Florian Peter Busch Dblpdbhxehfj}; Jonas Seng {Jonas Seng Dblpdccxfaja}
+Causal Concept Identification in Open World Environments | Moritz Willig {Moritz Willig Dblpcehxgcgh}; Matej Zecevic {Matej Zecevic Dblpcigxbieh}; Jonas Seng {Jonas Seng Dblpdccxfaja}; Florian Peter Busch {Florian Peter Busch Dblpdbhxehfj}
+Spurious Features in Continual Learning | Timothée Lesort {Timothée Lesort Dblpcagxgggh}
+Towards Causal Replay for Knowledge Rehearsal in Continual Learning | Nikhil Churamani {Nikhil Churamani Dblpcacxgcbf}; Jiaee Cheong {Jiaee Cheong Dblpdafxacea}; Sinan Kalkan {Sinan Kalkan Dblpgcxchbe}; Hatice Gunes {Hatice Gunes Dblpdixbhed}
+Never Ending Reasoning and Learning: Opportunities and Challenges | Sriraam Natarajan {Sriraam Natarajan Dblpbjxbadi}; Kristian Kersting {Kristian Kersting Dblpeaxdhjd}
+Modeling Uplift from Observational Time-Series in Continual Scenarios | Sanghyun Kim {Sanghyun Kim Dblpbidxbehg}; Jungwon Choi {Jungwon Choi Dblpbfixdfbg}; NamHee Kim {NamHee Kim Dblpdffxghjd}; Jaesung Ryu {Jaesung Ryu Dblpdffxgfef}; Juho Lee {Juho Lee Dblpffxdebayb}
+From Continual Learning to Causal Discovery in Robotics | Luca Castri {Luca Castri Dblpddcxbafe}; Sariah Mghames {Sariah Mghames Dblpcaixbgec}; Nicola Bellotto {Nicola Bellotto Dblpbfxgbjj}
+Issues for Continual Learning in the Presence of Dataset Bias | Donggyu Lee {Donggyu Lee Dblpbecxddag}; Sangwon Jung {Sangwon Jung Dblpcdgxdgji}; Taesup Moon {Taesup Moon Dblpafxeaie}
+@session Organizers |
+@talk Organizing committee | Martin Mundt {Martin Mundt Dblpcaaxibeg} [organizer]; Keiland W. Cooper {Keiland W. Cooper Dblpcijxgade} [organizer]; Devendra Singh Dhami {Devendra Singh Dhami Dblpcabxcbda} [organizer]; Adèle H. Ribeiro {Adèle H. Ribeiro Dblpdacxebbg} [organizer]; James Seale Smith {James Seale Smith Dblpdbhxfaed} [organizer]; Alexis Bellot {Alexis Bellot Dblpcbhxeddj} [organizer]; Tyler L. Hayes {Tyler L. Hayes Dblpbjcxbfii} [organizer]

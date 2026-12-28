@@ -1,0 +1,5 @@
+# Assistive Technologies 2018, held with AAAI 2018
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2823 (read 2026-12-28)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Bruno Bouchard {Bruno Bouchard Dblpgdxcbiayb} [organizer]; Sébastien Gaboury {Sébastien Gaboury Dblpbbhxbhcj} [organizer]; Kevin Bouchard {Kevin Bouchard Dblpbexidee} [organizer]

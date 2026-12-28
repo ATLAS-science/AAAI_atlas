@@ -1,0 +1,46 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Current Evaluation Methods are a Bottleneck in Automatic Question Generation,Guher Gorgun; Okan Bulut,,,iraise2024.txt
+1,2024,paper,Challenges and Opportunities of Moderating Usage of Large Language Models in Education,Lars Krupp; Steffen Steinert; Maximilian Kiefer-Emmanouilidis; Karina E Avila; Paul Lukowicz; Jochen Kuhn; Stefan Küchemann; Jakob Karolus,,,iraise2024.txt
+1,2024,paper,Evaluation of the Instance Weighting Strategy for Transfer Learning of Educational Predictive Models,Mariia Luzan; Christopher Brooks,,,iraise2024.txt
+1,2024,paper,Exploring the Relationship Between Feature Attribution Methods and Model Performance,Priscylla Silva; Claudio Silva; Luis Gustavo Nonato,,,iraise2024.txt
+1,2024,paper,Concept Prerequisite Relation Prediction by Using Permutation-Equivariant Directed Graph Neural Networks,Xiran Qu; Xuequn Shang; Yupei Zhang,,,iraise2024.txt
+1,2024,paper,Problem-Solving Guide (PSG): Predicting the Algorithm Tags and Difficulty for Competitive Programming Problems,Juntae Kim; Eunjung Cho; Dongbin Na,,,iraise2024.txt
+1,2024,paper,LogicPrpBank: A Corpus for Logical Implication and Equivalence,Zhexiong Liu; Jing Zhang; Jiaying Lu; Wenjing Ma; Joyce C. Ho,,,iraise2024.txt
+1,2024,paper,Improving Assessment of Tutoring Practices using Retrieval-Augmented Generation,Zifei F. Han; Jionghao Lin; Ashish Gurung; Danielle R Thomas; Eason Chen; Conrad Borchers; Shivang Gupta; Kenneth R Koedinger,,,iraise2024.txt
+1,2024,paper,Using Large Language Models to Assess Tutors’ Performance in Reacting to Students Making Math Errors,Sanjit Kakarla; Danielle R Thomas; Jionghao Lin; Shivang Gupta; Kenneth R Koedinger,,,iraise2024.txt
+1,2024,paper,AI-Augmented Advising: A Comparative Study of GPT-4 and Advisor-based Major Recommendations,Kasra Lekan; Zachary A. Pardos,,,iraise2024.txt
+1,2024,paper,Automatic Scoring of Students’ Science Writing Using Hybrid Neural Network,Ehsan Latif; Xiaoming Zhai,,,iraise2024.txt
+1,2024,paper,Explaining code examples in introductory programming courses: Llm vs humans,Arun-Balajiee Lekshmi-Narayanan; Priti Oli; Jeevan Chapagain; Mohammad Hassany; Rabin Banjade; Peter Brusilovsky; Vasile Rus,,,iraise2024.txt
+1,2024,paper,Automated Assessment of Students’ Code Comprehension using LLM,Priti Oli; Rabin Banjade; Jeevan Chapagain; Vasile Rus,,,iraise2024.txt
+1,2024,paper,Synthesizing a Progression of Subtasks for Block-Based Visual Programming Tasks,Alperen Tercan; Ahana Ghosh; Hasan Ferit Eniser; Maria Christakis; Adish Singla,,,iraise2024.txt
+1,2024,paper,Augmented Debate-Centered Instruction: A Novel Research Agenda for Responsible AI Integration in Education,Stefan Bauschard; Alan Coverstone; Devin Gonier; John Hines; Anand Rao,,,iraise2024.txt
+1,2024,paper,Generating Piano Practice Policy with a Gaussian Process,Alexandra Moringen; Elad Vromen; Helge Ritter; Jason Friedman,,,iraise2024.txt
+1,2024,paper,Learning to Compare Hints: Combining Insights from Student Logs and Large Language Models,Ted Zhang; Harshith Arun Kumar; Robin Schmucker; Amos Azaria; Tom Mitchell,,,iraise2024.txt
+1,2024,paper,Using Large Language Models for Student-Code Guided Test Case Generation in Computer Science Education,Nischal Ashok Kumar; Andrew S. Lan,,,iraise2024.txt
+1,2024,session,Organizers,,,,iraise2024.txt
+1,2024,talk,Organizing committee,Muktha Ananda (organizer); Debshila Basu Mallick (organizer); Jill Burstein (organizer); Lydia Liu (organizer); Zitao Liu (organizer); James Sharpnack (organizer); Zichao Wang (organizer); Serena Wang (organizer),Organizers,,iraise2024.txt
+2,2025,paper,Scribbles That Speak: AI and Handwriting Analysis to Address Pathological Challenges,Venu Govindaraju,,,iraise2025.txt
+2,2025,paper,AI Mentors for Student Projects: Spotting Early Issues in Computer Science Proposals,Gati Aher; Robin Schmucker; Tom Mitchell; Zachary C. Lipton,,,iraise2025.txt
+2,2025,paper,Improving LLM-based Automatic Essay Scoring with Linguistic Features,Zhaoyi Hou; Alejandro Ciuba; Xiang Li,,,iraise2025.txt
+2,2025,paper,Rethinking Math Benchmarks: Implications for AI in Education,Jane Castleman; Nimra Nadeem; Tanvi Namjoshi; Lydia Liu,,,iraise2025.txt
+2,2025,paper,Classroom Observation Evaluation with Large Language Models,Jiani Wang; Kamil Hankour; Yuqi Zhang; Jennifer LoCasale-Crouch; Jacob Whitehill,,,iraise2025.txt
+2,2025,paper,"ARCHED: A Human-Centered Framework for Transparent, Responsible, and Collaborative AI Assisted Instructional Design",Hongming Li; Yizirui Fang; Shan Zhang; Seiyong M. Lee; Yiming Wang; Mark Trexler; Anthony F. Botelho,,,iraise2025.txt
+2,2025,paper,BIBLIOSMIA: Hyper-Personalized Consistent Stories for Enhanced Social Emotional Learning,Akib Shahriyar; Radwa Hamed; E. Margaret Perkoff; Mostafa Aboelnaga; Alya Azab,,,iraise2025.txt
+2,2025,paper,Assessing Large Language Models for Automated Feedback Generation in Learning Programming Problem Solving,Priscylla Silva; Evandro Costa,,,iraise2025.txt
+2,2025,paper,Evaluating Fairness in AI-Assisted Remote Proctoring,William Belzak; Jill Burstein; Alina A. von Davier,,,iraise2025.txt
+2,2025,paper,Comparing Few-Shot Prompting of GPT-4 LLMs with BERT Classifiers for Open-Response Assessment in Tutor Equity Training,Sanjit Kakarla; Conrad Borchers; Danielle R Thomas; Shambhavi Bhushan; Kenneth R Koedinger,,,iraise2025.txt
+2,2025,demo,M2LADS Demo: A System for Generating Multimodal Learning Analytics Dashboards,Alvaro Becerra; Roberto Daza; Ruth Cobos; Aythami Morales; Julian Fierrez,,,iraise2025.txt
+2,2025,paper,Representational Alignment Supports Effective Teaching,Ilia Sucholutsky; Katherine M. Collins; Maya Malaviya; Nori Jacoby; Weiyang Liu; Theodore R. Sumers; Michalis Korakakis; Umang Bhatt; Mark Ho; Joshua B. Tenenbaum; Zachary A. Pardos; Adrian Weller; Thomas L. Griffiths,,,iraise2025.txt
+2,2025,paper,MultiTutor: Collaborative LLM Agents for Multimodal Student Support,Edward Sun; LeAnn Tai,,,iraise2025.txt
+2,2025,paper,Can LLMs Teach Human Learners to Understand Concepts Through Analogies?,Patrick Peixuan Ye; Shirley Wu,,,iraise2025.txt
+2,2025,paper,The LEVI training Hub: Evidence-Based Evaluation for AI in Education,J. M. Alexandra L. Andres; John Whitmer,,,iraise2025.txt
+2,2025,paper,Efficient Multi-Task Inference with a Shared Backbone and Lightweight Task-Specific Adapters for Automatic Scoring,Ehsan Latif; Yifan Zhou; Luyan Fang; Xiaoming Zhai,,,iraise2025.txt
+2,2025,paper,A Personalized AI Coach to Assist in Self-Directed Learning,Stephen Buckley; John Kos; Rahul Dass; Cathy Teng; Kenneth Eaton; Sareen Zhang; Ashok Goel,,,iraise2025.txt
+2,2025,paper,"Stay Hungry, Stay Foolish: On the Extended Reading Articles Generation with LLMs",Yow-Fu Liou; Yu-Chien Tang; An-Zi Yen,,,iraise2025.txt
+2,2025,paper,Facts Do Care About Your Language: Assessing Answer Quality of Multilingual LLMs,Shmuel Berman; Yuval Kansal; Lydia Liu,,,iraise2025.txt
+2,2025,paper,AI Awareness Survey of Educators,Ashley Heady; Savannah Thais,,,iraise2025.txt
+2,2025,paper,"Towards an Efficient, Customizable, and Accessible AI Tutor",Juan Segundo Hevia; Facundo Arredondo; Vishesh Kumar,,,iraise2025.txt
+2,2025,paper,Enhancing Learning Outcomes within a Large-Scale Online Learning System through AI-Powered Feedback,Aylin Ozturk; Robin Schmucker; Tom Mitchell,,,iraise2025.txt
+2,2025,paper,Adaptive Knowledge Assessment In Simulated Coding Interviews,Michael Ion; Sumit Ashana; Fengquan Jiao; Tianyi Wang; Kevyn Collins-Thompson,,,iraise2025.txt
+2,2025,session,Organizers,,,,iraise2025.txt
+2,2025,talk,Organizing committee,Debshila Basu Mallick (organizer); Jill Burstein (organizer); Simon Woodhead (organizer); James Sharpnack (organizer); Zichao Wang (organizer),Organizers,,iraise2025.txt

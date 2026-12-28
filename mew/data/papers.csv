@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Constructive Alignment: Governing Preference Dynamics in Human-AI Interaction,Max Kanwal; Caryn Tran,,,mew2026.txt
+1,2026,paper,Bounded Morality: Defining the Space of Moral Computation,Max Kanwal; Caryn Tran; Patrick Mineault,,,mew2026.txt
+1,2026,paper,Vertical Moral Growth for Robust Alignment: Perspective-Based Fine-Tuning Reduces Deception in Large Language Models,Taichiro Endo,,,mew2026.txt
+1,2026,paper,Gender Bias in Emotion Recognition by Large Language Models,Maureen Herbert; Katie Sun; Angelica Lim; Yasaman Etesam,,,mew2026.txt
+1,2026,paper,Learning from Mistakes: Can LLM Self-Recover after Misalignment?,Olga E. Sorokoletova; Francesco Giarrusso; Vincenzo Suriani; Daniele Nardi,,,mew2026.txt
+1,2026,paper,Optimizing a Margin of Safety via Prompt Repair for Large Language Models,Jessica Tang; Silviu Pitis; Sheila A. McIlraith,,,mew2026.txt
+1,2026,paper,Core Safety Values for Provably Corrigible Agents,Aran Nayebi,,,mew2026.txt
+1,2026,paper,JETHICS: Japanese Ethics Understanding Evaluation Dataset,Masashi Takeshita; Rafal Rzepka,,,mew2026.txt
+1,2026,paper,Governance Forms in the Age of Superintelligence: An Aristotelian Analysis,Misaki Inoue,,,mew2026.txt
+1,2026,paper,Building Interpretable Models for Moral Decision-Making,Mayank Goel; Aritra Das; Paras Chopra,,,mew2026.txt
+1,2026,paper,Invited Talk: Between Rules and Reasoning: Towards Machine Morality,Elizaveta Tennant,,,mew2026.txt
+1,2026,session,Organizers,,,,mew2026.txt
+1,2026,talk,Organizing committee,Marija Slavkovik (organizer); Hiroshi Yamakawa (organizer); Rafal Rzepka (organizer); Taichiro Endo (organizer); Louise A. Dennis (organizer); Raynaldio Limarga (organizer); Michael Fisher (organizer); Ryutaro Ichise (organizer),Organizers,,mew2026.txt

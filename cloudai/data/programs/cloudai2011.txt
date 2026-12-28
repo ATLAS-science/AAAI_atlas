@@ -1,0 +1,19 @@
+# AI for Data Centers 2011, held with AAAI 2011
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3802 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3806 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3817 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3877 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3879 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3897 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3911 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2390 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+On the Cooling-Aware Workload Placement Problem | Paolo Cremonesi {Paolo Cremonesi Dblpadxdcdd}; Andrea Sansottera {Andrea Sansottera Dblpedxicbg}; Stefano Gualandi {Stefano Gualandi Dblphhxbiab}
+Reliability of Computational Experiments on Virtualised Hardware | Ian P. Gent {Ian P. Gent Dblpdaxdahg}; Lars Kotthoff {Lars Kotthoff Dblpecxhigf}
+Position Paper: Embracing Heterogeneity - Improving Energy Efficiency for Interactive Services on Heterogeneous Data Center Hardware | Yuxiong He {Yuxiong He Dblpfaxbhe}; Sameh Elnikety {Sameh Elnikety Dblpbixbjgh}
+Cloud Resource Management Using Constraints Acquisition and Planning | Yannick Le Nir {Yannick Le Nir Dblpjdxeei}; Florent Devin {Florent Devin Dblpedxbdhg}; Peio Loubière {Peio Loubière Dblphhxbajbj}
+Discussion about Constraint Programming Bin Packing Models | Jean-Charles Régin {Jean-Charles Régin Dblpcaxgjbi}; Mohamed Rezgui {Mohamed Rezgui Dblpiaxbajbj}
+Load Balancing for Hypertable | Gordon Rios {Gordon Rios Dblpebxcgba}; Doug Judd {Doug Judd Dblpicxbajbj}
+An Intelligent Load Balancing Algorithm Towards Efficient Cloud Computing | Yang Xu {Yang Xu Dblpgbxdjagyd}; Lei Wu {Lei Wu Dblpgixffjh}; Liying Guo {Liying Guo Dblphhxhgci}; Zheng Chen {Zheng Chen Dblpddxcfjcycc}; Lai Yang {Lai Yang Dblpdixidhj}; Zhongzhi Shi {Zhongzhi Shi Dblpfcxbcbd}
+@session Organizers |
+@talk Organizing committee | Donagh Buckley {Donagh Buckley Dblpfgxbbefb} [organizer]; Burt Kaliski {Burt Kaliski Dblpbcxffif} [organizer]; Barry O'Sullivan {Barry O'Sullivan Dblpoxbarryosullivan} [organizer]

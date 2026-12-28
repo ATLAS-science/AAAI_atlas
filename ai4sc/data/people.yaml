@@ -1,0 +1,33 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:allard-oelen-dblpccgxibfd, dblp: "226/8153"}
+  - {id: name:anna-jacyszyn-dblpdiixjegb, dblp: "388/9461"}
+  - {id: name:aryan-singh-dalal-dblpeafxigdf, dblp: "405/8635"}
+  - {id: name:augustus-ellerm-dblpchgxhdaa, dblp: "276/7300"}
+  - {id: name:azanzi-jiomekong-dblpbcixefji, dblp: "128/4598"}
+  - {id: name:benjamin-adams-dblpadxhea, dblp: "03/740"}
+  - {id: name:bharath-chand-dblpecdxdedb, dblp: "423/3431"}
+  - {id: name:claudia-biniossek-dblpdbdxbdge, dblp: "313/1364"}
+  - {id: name:dirk-betz-dblpdbdxbcfh, dblp: "313/1257"}
+  - {id: name:enayat-rajabi-dblpfbxjhje, dblp: "51/9794"}
+  - {id: name:gollam-rabby-dblpchbxfgec, dblp: "271/5642"}
+  - {id: name:hande-kucuk-mcginty-dblpbehxacjj, dblp: "147/0299"}
+  - {id: name:hannah-kim-dblpebhxdjcb, dblp: "417/3921"}
+  - {id: name:keith-g-mills-dblpcjjxfige, dblp: "299/5864"}
+  - {id: name:manas-gaur-dblpbbhxjefc, dblp: "117/9452"}
+  - {id: name:mark-gahegan-dblpgxmarkgahegan, dblp: "g/MarkGahegan"}
+  - {id: name:nandana-mihindukoolasuriya-dblpeehxecjb, dblp: "447/4291"}
+  - {id: name:naveen-lamba-dblpebhxfhjc, dblp: "417/5792"}
+  - {id: name:sanju-tiwari-dblpcehxeich, dblp: "247/4827"}
+  - {id: name:soren-auer-dblpafxgeag, dblp: "05/6406"}
+  - {id: name:stefan-szeider-dblpsxstefanszeider, dblp: "s/StefanSzeider"}

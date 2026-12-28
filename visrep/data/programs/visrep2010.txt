@@ -1,0 +1,35 @@
+# Visual Representations 2010, held with AAAI 2010
+# source: http://aaai.org/ocs/index.php/ROBOT/ROBOT09/paper/view/1002 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/ROBOT/ROBOT09/paper/view/1013 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/1968 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/1981 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2002 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2004 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2016 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2017 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2019 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2025 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2027 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2029 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2046 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2052 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2059 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2318 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Reasoning About Sketches Using Context, Domain Knowledge, and Interaction with the User | Aaron Daniel Adler {Aaron Daniel Adler Dblpgdxbbaed}
+Visual and Spatial Factors in a Bayesian Reasoning Framework for the Recognition of Intended Messages in Grouped Bar Charts | Richard Burns {Richard Burns Dblpicxeiej}; Sandra Carberry {Sandra Carberry Dblpiexbbga}; Stephanie Elzer {Stephanie Elzer Dblpjhxcdee}
+Interactive Task Learning with Discrete and Continuous Features | Crystal Chao {Crystal Chao Dblphfxgbee}; Maya Cakmak {Maya Cakmak Dblpgfxgajc}; Andrea Lockerd Thomaz {Andrea Lockerd Thomaz Dblplxandrealockerd}
+Accelerometer Based Self-Discovery of Multiple Link Kinematics | Jeffrey R. Croxell {Jeffrey R. Croxell Dblpjbxghae}; Ryan W. Krauss {Ryan W. Krauss Dblpdixhfif}; Jerry B. Weinberg {Jerry B. Weinberg Dblpecxffbh}; Scott R. Smith {Scott R. Smith Dblpeexecbc}
+Estimating Quantitative Magnitudes Using Semantic Similarity | Jim Davies {Jim Davies Dblpggxeddg}; Jonathan Gagné {Jonathan Gagné Dblpfixbafda}
+Design Concerns of Persuasive Feedback System | Wen-Chieh Fang {Wen-Chieh Fang Dblpjgxbbaec}; Jane Yung-jen Hsu {Jane Yung-jen Hsu Dblpffxigg}
+Re-Examining the Mental Imagery Debate with Neuropsychological Data from the Clock Drawing Test | Anupam Guha {Anupam Guha Dblpdbxihfe}; Hyungsin Kim {Hyungsin Kim Dblphfxfdhe}; Ellen Yi-Luen Do {Ellen Yi-Luen Do Dblpdxellenyiluendo}
+Verbal Assistance in Tactile-Map Explorations: A Case for Visual Representations and Reasoning | Christopher Habel {Christopher Habel Dblphxchristopherhabel}; Matthias Kerzel {Matthias Kerzel Dblphaxbbaed}; Kris Lohmann {Kris Lohmann Dblpeixbaaie}
+Diagrams as Scaffolds for Abductive Insights | Michael H. G. Hoffmann {Michael H. G. Hoffmann Dblpadxbgbc}
+Designing a Visual Analytic System to Represent Bookmark Sharing Data | Jee Yeon Hwang {Jee Yeon Hwang Dblpbixhfaj}; Jaeeun Shim-Lee {Jaeeun Shim-Lee Dblpeexbbaec}; Heerin Lee {Heerin Lee Dblpejxbbaed}
+Context-Bounded Refinement Filter Algorithm: Improving Recognizer Accuracy of Handwriting in Clock Drawing Test | Hyungsin Kim {Hyungsin Kim Dblphfxfdhe}; Young Suk Cho {Young Suk Cho Dblpecxjbbg}; Ellen Yi-Luen Do {Ellen Yi-Luen Do Dblpdxellenyiluendo}
+Visualization for Structured Constraint Satisfaction Problems | Xingjian Li {Xingjian Li Dblphjxiagbyd}; Susan L. Epstein {Susan L. Epstein Dblphjxedfd}
+A Fractal Analogy Approach to the Raven's Test of Intelligence | Keith McGreggor {Keith McGreggor Dblpefxjhjh}; Maithilee Kunda {Maithilee Kunda Dblpjbxdidj}; Ashok K. Goel {Ashok K. Goel Dblpgxashokkgoel}
+Speculations on Leveraging Graphical Models for Architectural Integration of Visual Representation and Reasoning | Paul S. Rosenbloom {Paul S. Rosenbloom Dblphfxbjf}
+EMPATHICA: A Computer Support System with Visual Representations for Cognitive-Affective Mapping | Paul Thagard {Paul Thagard Dblpfdxdjgf}
+@session Organizers |
+@talk Organizing committee | Keith McGreggor {Keith McGreggor Dblpefxjhjh} [organizer]; Maithilee Kunda {Maithilee Kunda Dblpjbxdidj} [organizer]

@@ -1,0 +1,42 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,GPTs at Factify 2022: Prompt Aided Fact-Verification (short paper),Saksham Aggarwal; Pawan Kumar Sahu; Taneesh Gupta; Gyanendra Das,,,defactify2022.txt
+1,2022,paper,Greeny at Factify 2022: Ensemble Model with Optimized RoBERTa for Multi-Modal Fact Verification (short paper),Wei Bai,,,defactify2022.txt
+1,2022,paper,"BLUE at Memotion 2.0 2022: You have my Image, my Text and my Transformer",Ana-Maria Bucur; Adrian Cosma; Ioan-Bogdan Iordache,,,defactify2022.txt
+1,2022,paper,UofA-Truth at Factify 2022 : A Simple Approach to Multi-Modal Fact-Checking,Abhishek Dhankar; Osmar Zaïane; François Bolduc,,,defactify2022.txt
+1,2022,paper,BROWALLIA at Memotion 2.0 2022 : Multimodal Memotion Analysis with Modified OGB Strategies (short paper),Baishan Duan; Yuesheng Zhu,,,defactify2022.txt
+1,2022,paper,Can a Pretrained Language Model Make Sense with Pretrained Neural Extractors? An Application to Multimodal Classification (short paper),Bhagyashree Gaikwad; Bhargav Kurma; Manasi Patwardhan; Shirish Karande; Niranjan Pedanekar,,,defactify2022.txt
+1,2022,paper,Logically at Factify 2022: Multimodal Fact Verfication,Jie Gao; Hella-Franziska Hoffmann; Stylianos Oikonomou; David Kiskovski; Anil Bandhakavi,,,defactify2022.txt
+1,2022,paper,Matching Tweets with Applicable Fact-Checks Across Languages,Ashkan Kazemi; Zehua Li; Verónica Pérez-Rosas; Scott A. Hale; Rada Mihalcea,,,defactify2022.txt
+1,2022,paper,Amazon PARS at Memotion 2.0 2022: Multi-modal Multi-task Learning for Memotion 2.0 Challenge (short paper),Gwang-Gook Lee; Mingwei Shen,,,defactify2022.txt
+1,2022,paper,FACTIFY: A Multi-Modal Fact Verification Dataset,Shreyash Mishra; Suryavardan S; Amrit Bhaskar; Parul Chopra; Aishwarya Naresh Reganti; Parth Patwa; Amitava Das; Tanmoy Chakraborty; Amit P. Sheth; Asif Ekbal,,,defactify2022.txt
+1,2022,paper,"HCILab at Memotion 2.0 2022: Analysis of Sentiment, Emotion and Intensity of Emotion Classes from Meme Images using Single and Multi Modalities (short paper)",Thanh Tin Nguyen; Nhat Truong Pham; Ngoc Duy Nguyen; Hai Nguyen; Long H. Nguyen; Yong-Guk Kim,,,defactify2022.txt
+1,2022,paper,Benchmarking Multi-Modal Entailment for Fact Verification (short paper),Parth Patwa; Shreyash Mishra; Suryavardan S; Amrit Bhaskar; Parul Chopra; Aishwarya Naresh Reganti; Amitava Das; Tanmoy Chakraborty; Amit P. Sheth; Asif Ekbal; Chaitanya Ahuja,,,defactify2022.txt
+1,2022,paper,Findings of Memotion 2: Sentiment and Emotion Analysis of Memes (short paper),Parth Patwa; Sathyanarayanan Ramamoorthy; Nethra Gunti; Shreyash Mishra; Suryavardan S; Aishwarya Naresh Reganti; Amitava Das; Tanmoy Chakraborty; Amit P. Sheth; Asif Ekbal; Chaitanya Ahuja,,,defactify2022.txt
+1,2022,paper,Little Flower at Memotion 2.0 2022 : Ensemble of Multi-Modal Model using Attention Mechanism in MEMOTION Analysis (short paper),Kim Ngan Phan; Guee-Sang Lee; Hyung-Jeong Yang; Soo-Hyung Kim,,,defactify2022.txt
+1,2022,paper,Tyche at Factify 2022: Fusion Networks for Multi-Modal Fact-Checking (short paper),Ankesh Raj; Nainesh Hulke; Ali Asgar Saifee; Bharath Raj Siv,,,defactify2022.txt
+1,2022,paper,Memotion 2: Dataset on Sentiment and Emotion Analysis of Memes (short paper),Sathyanarayanan Ramamoorthy; Nethra Gunti; Shreyash Mishra; Suryavardan S; Aishwarya Naresh Reganti; Parth Patwa; Amitava Das; Tanmoy Chakraborty; Amit P. Sheth; Asif Ekbal; Chaitanya Ahuja,,,defactify2022.txt
+1,2022,paper,Truthformers at Factify 2022 : Evidence aware Transformer based Model for Multimodal Fact Checking (short paper),Chaitanya B. S. N. V; Prathyush Potluri; Rutvik Vijjali,,,defactify2022.txt
+1,2022,paper,Team Yao at Factify 2022: Utilizing Pre-trained Models and Co-attention Networks for Multi-Modal Fact Verification (short paper),Wei-Yao Wang; Wen-Chih Peng,,,defactify2022.txt
+1,2022,paper,LAHM : Large Annotated Dataset for Multilingual & Multi-Domain Hate Speech Identification,Ankit Yadav; Shubham Chandel; Sushant Chatufale; Anil Bandhakavi,,,defactify2022.txt
+1,2022,paper,Yet at Memotion 2.0 2022 : Hate Speech Detection Combining BiLSTM and Fully Connected Layers (short paper),Yan Zhuang; Yanru Zhang,,,defactify2022.txt
+1,2022,paper,Yet at Factify 2022 : Unimodal and Bimodal RoBERTa-based models for Fact Checking (short paper),Yan Zhuang; Yanru Zhang,,,defactify2022.txt
+1,2022,session,Organizers,,,,defactify2022.txt
+1,2022,talk,Organizing committee,Amitava Das (organizer); Tanmay Chakraborty (organizer); Asif Ekbal (organizer); Amit P. Sheth (organizer),Organizers,,defactify2022.txt
+2,2023,paper,Fine-grained Czech News Article Dataset: An Interdisciplinary Approach to Trustworthiness Analysis,Matyás Bohácek; Michal Bravansky; Filip Trhlík; Václav Moravec,,,defactify2023.txt
+2,2023,paper,Team Triple-Check at Factify 2: Parameter-Efficient Large Foundation Models with Feature Representations for Multi-Modal Fact Verification,Wei-Wei Du; Hong-Wei Wu; Wei-Yao Wang; Wen-Chih Peng,,,defactify2023.txt
+2,2023,paper,Team gzw at Factify 2: Multimodal Attention and Fusion Networks for Multi-Modal Fact Verification,Zhenwei Gao; Tong Chen; Zheng Wang,,,defactify2023.txt
+2,2023,paper,Team coco at Factify 2: Optimizing Modality Representation and Multimodal Fusion for Multimodal Fact Verification,Kangshuai Guo; Shichao Luo; Ruipeng Ma; Yan Wang; Yanru Zhang,,,defactify2023.txt
+2,2023,paper,NUAA-QMUL-AIIT at Memotion 3: Multi-modal Fusion with Squeeze-and-Excitation for Internet Meme Emotion Analysis,Xiaoyu Guo; Jing Ma; Arkaitz Zubiaga,,,defactify2023.txt
+2,2023,paper,Multi-Modal Personalized Hate Speech Analysis using Differential Dataset Cartography,Jan Kocon; Joanna Baran; Kamil Kanclerz,,,defactify2023.txt
+2,2023,paper,Overview of Memotion 3: Sentiment and Emotion Analysis of Codemixed Hinglish Memes,Shreyash Mishra; Suryavardan S; Megha Chakraborty; Parth Patwa; Anku Rani; Aman Chadha; Aishwarya Naresh Reganti; Amitava Das; Amit P. Sheth; Manoj Chinnakotla; Asif Ekbal; Srijan Kumar,,,defactify2023.txt
+2,2023,paper,Memotion 3: Dataset on sentiment and emotion analysis of codemixed Hindi-English Memes,Shreyash Mishra; Suryavardan S; Parth Patwa; Megha Chakraborty; Anku Rani; Aishwarya Naresh Reganti; Aman Chadha; Amitava Das; Amit P. Sheth; Manoj Chinnakotla; Asif Ekbal; Srijan Kumar,,,defactify2023.txt
+2,2023,paper,Findings of factify 2: multimodal fake news detection,Suryavardan S; Shreyash Mishra; Megha Chakraborty; Parth Patwa; Anku Rani; Aman Chadha; Aishwarya Naresh Reganti; Amitava Das; Amit P. Sheth; Manoj Chinnakotla; Asif Ekbal; Srijan Kumar,,,defactify2023.txt
+2,2023,paper,Factify 2: A multimodal fake news and satire news dataset,Suryavardan S; Shreyash Mishra; Parth Patwa; Megha Chakraborty; Anku Rani; Aishwarya Naresh Reganti; Aman Chadha; Amitava Das; Amit P. Sheth; Manoj Chinnakotla; Asif Ekbal; Srijan Kumar,,,defactify2023.txt
+2,2023,paper,"NYCU-TWO at Memotion 3: Good Foundation, Good Teacher, then you have Good Meme Analysis",Yu-Chien Tang; Kuang-Da Wang; Ting-Yun Ou; Wen-Chih Peng,,,defactify2023.txt
+2,2023,paper,Logically at Factify 2: A Multi-Modal Fact Checking System Based on Evidence Retrieval techniques and Transformer Encoder Architecture,Pim Jordi Verschuuren; Jie Gao; Adelize van Eeden; Stylianos Oikonomou; Anil Bandhakavi,,,defactify2023.txt
+2,2023,paper,wentaorub at Memotion 3: Ensemble learning for Multi-modal MEME classification (short paper),Wentao Yu; Dorothea Kolossa,,,defactify2023.txt
+2,2023,paper,INO at Factify 2: Structure Coherence based Multi-Modal Fact Verification,Yinuo Zhang; Zhulin Tao; Xi Wang; Tongyue Wang,,,defactify2023.txt
+2,2023,paper,Team Noir at Factify 2: Multimodal Fake News Detection with Pre-trained CLIP and Fusion Network,Zhongjian Zhang; Huabin Yang; Chenghao Huang; Yanru Zhang,,,defactify2023.txt
+2,2023,paper,Team Zhang at Factify 2: Unimodal Feature-enhanced and Cross-modal Correlation learning for Multi-Modal Fact Verification,Fanrui Zhang; Qiang Zhang; Jiawei Liu; Esther Sun,,,defactify2023.txt
+2,2023,session,Organizers,,,,defactify2023.txt
+2,2023,talk,Organizing committee,Amitava Das (organizer); Amit P. Sheth (organizer); Asif Ekbal (organizer),Organizers,,defactify2023.txt

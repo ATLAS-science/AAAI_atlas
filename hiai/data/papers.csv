@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,session,Organizers,,,,hiai2013.txt
+1,2013,talk,Organizing committee,Martin Michalowski (organizer); Wojtek Michalowski (organizer); Dympna O'Sullivan (organizer); Szymon Wilk (organizer),Organizers,,hiai2013.txt
+2,2016,paper,Combining Multiple Concurrent Physiological Streams to Assessing Patients Condition,Shenda Hong; Zhen Qiu; Jinbo Zhang; Hongyan Li,,,hiai2016.txt
+2,2016,paper,Simultaneous Influencing and Mapping for Health Interventions,Leandro Soriano Marcolino; Aravind S. Lakshminarayanan; Amulya Yadav; Milind Tambe,,,hiai2016.txt
+2,2016,paper,A Novel Method for Mining Semantics from Patterns over ECG Data,Zhen Qiu; Feifei Li; Shenda Hong; Hongyan Li,,,hiai2016.txt
+2,2016,paper,"Predicting 30-Day Risk and Cost of ""All-Cause"" Hospital Readmissions",Shanu Sushmita; Garima Khulbe; Aftab Hasan; Stacey Newman; Padmashree Ravindra; Senjuti Basu Roy; Martine De Cock; Ankur Teredesai,,,hiai2016.txt
+2,2016,paper,Adaptive Ensemble Learning with Confidence Bounds for Personalized Diagnosis,Cem Tekin; Jinsung Yoon; Mihaela van der Schaar,,,hiai2016.txt
+2,2016,session,Organizers,,,,hiai2016.txt
+2,2016,talk,Organizing committee,Martin Michalowski (organizer); Szymon Wilk (organizer); Jay M. Tenenbaum (organizer),Organizers,,hiai2016.txt

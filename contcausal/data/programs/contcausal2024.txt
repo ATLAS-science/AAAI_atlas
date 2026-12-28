@@ -1,0 +1,7 @@
+# Continual Causality 2024, held with AAAI 2024
+# source: https://proceedings.mlr.press/v268/ (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+An Information Theoretic Framework for Continual Learning of Causal Networks | Osman Mian {Osman Mian Dblpcjexaibf}; Sarah Mameche {Sarah Mameche Dblpdcgxeced}
+Causality in Flux: Continual Adaptation of Causal Knowledge via Evidence Matching | Jonas Seng {Jonas Seng Dblpdccxfaja}; Florian Peter Busch {Florian Peter Busch Dblpdbhxehfj}; Kristian Kersting {Kristian Kersting Dblpeaxdhjd}
+@session Organizers |
+@talk Organizing committee | Martin Mundt {Martin Mundt Dblpcaaxibeg} [organizer]; Keiland W. Cooper {Keiland W. Cooper Dblpcijxgade} [organizer]; Devendra Singh Dhami {Devendra Singh Dhami Dblpcabxcbda} [organizer]; Tyler L. Hayes {Tyler L. Hayes Dblpbjcxbfii} [organizer]; Rebecca Herman {Rebecca Herman Dblpecxjddg} [organizer]; Adéle Ribeiro {Adéle Ribeiro Dblpebdxfgbb} [organizer]; James Seale Smith {James Seale Smith Dblpdbhxfaed} [organizer]

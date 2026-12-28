@@ -1,0 +1,27 @@
+# MAIHA 2014, held with AAAI 2014
+# source: http://www.aaai.org/Library/Workshops/ws14-08.php (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW14/paper/view/8718 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW14/paper/view/8730 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW14/paper/view/8737 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW14/paper/view/8754 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW14/paper/view/8777 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW14/paper/view/8806 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW14/paper/view/8850 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW14/paper/view/8874 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW14/paper/view/8875 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW14/paper/view/8893 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW14/paper/view/8894 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# front matter or no authors, left out: Preface
+Classification of Resting State fMRI Datasets Using Dynamic Network Clusters | Hyo Yul Byun {Hyo Yul Byun Dblpbjaxahif}; James J. Lu {James J. Lu Dblpdfxejic}; Helen S. Mayberg {Helen S. Mayberg Dblpbfcxhadf}; Cengiz Günay {Cengiz Günay Dblpcbxebbb}
+Balancing Efficiency and Fairness in Dynamic Kidney Exchange | John Paul Dickerson {John Paul Dickerson Dblphfxiehj}; Tuomas Sandholm {Tuomas Sandholm Dblpsxtuomassandholm}
+Detection of Behavior Change in People with Depression | Afsaneh Doryab {Afsaneh Doryab Dblpjbxhceg}; Jun-Ki Min {Jun-Ki Min Dblpgcxfgji}; Jason Wiese {Jason Wiese Dblpadxijci}; John Zimmerman {John Zimmerman Dblpdfxecih}; Jason I. Hong {Jason I. Hong Dblphxjasonihong}
+The Budgeted Biomarker Discovery Problem: A Variant of Association Studies | Sheehan Khan {Sheehan Khan Dblpgaxdebd}; Russell Greiner {Russell Greiner Dblpgxrussellgreiner}
+Transformed Representations for Convolutional Neural Networks in Diabetic Retinopathy Screening | Gilbert Lim {Gilbert Lim Dblpbhexccde}; Mong-Li Lee {Mong-Li Lee Dblplxmonglilee}; Wynne Hsu {Wynne Hsu Dblphxwynnehsu}; Tien Yin Wong {Tien Yin Wong Dblpgjxghah}
+Quantifying Uncertainty in Batch Personalized Sequential Decision Making | Vukosi Marivate {Vukosi Marivate Dblphdxbdad}; Jessica Chemali {Jessica Chemali Dblpbgfxdbde}; Emma Brunskill {Emma Brunskill Dblpchxbchh}; Michael L. Littman {Michael L. Littman Dblplxmllittman}
+Learning a Cost Function for Interactive Microscope Image Segmentation | Sharmin Nilufar {Sharmin Nilufar Dblpfixgffj}; Theodore J. Perkins {Theodore J. Perkins Dblpgbxbfaa}
+A Machine Learning Approach to Predicting Blood Glucose Levels for Diabetes Management | Kevin Plis {Kevin Plis Dblpbcbxjcfj}; Razvan C. Bunescu {Razvan C. Bunescu Dblpbbxjdg}; Cindy Marling {Cindy Marling Dblpmxcynthiarmarling}; Jay Shubrook {Jay Shubrook Dblpgexcifd}; Frank Schwartz {Frank Schwartz Dblpdhxfbfi}
+Crowdsourcing a Comprehensive Clinical Trial Repository | Gert van Valkenhoef {Gert van Valkenhoef Dblpbgxibce}; Joël Kuiper {Joël Kuiper Dblpbdaxbhga}
+Organizers | Byron C. Wallace {Byron C. Wallace Dblpaaxiceh}
+@session Organizers |
+@talk Organizing committee | Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg} [organizer]; David C. Kale {David C. Kale Dblpdbxidhc} [organizer]; Byron C. Wallace {Byron C. Wallace Dblpaaxiceh} [organizer]; Jenna Wiens {Jenna Wiens Dblpgdxbaefb} [organizer]

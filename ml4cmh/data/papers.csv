@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Knowledge-enhanced Memory Model for Emotional Support Conversation,Mengzhao Jia; Qianglong Chen; Liqiang Jing; Dawei Fu; Renyu Li,,,ml4cmh2024.txt
+1,2024,paper,Learning to Generate Context-Sensitive Backchannel Smiles for Embodied AI Agents with Applications in Mental Health Dialogues,Maneesh Bilalpur; Mert Inan; Dorsa Zeinali; Jeffrey F. Cohn; Malihe Alikhani,,,ml4cmh2024.txt
+1,2024,paper,A Pretrained Language Model for Mental Health Risk Detection (short paper),Diego Maupomé; Fanny Rancourt; Raouf Moncef Belbahar; Marie-Jean Meurs,,,ml4cmh2024.txt
+1,2024,paper,PMC: Paired Multi-Contrast MRI Dataset at 1.5T and 3T for Supervised Image2Image Translation (short paper),Fatemeh Bagheri; Kâmil Uludag,,,ml4cmh2024.txt
+1,2024,paper,Dance of the Neurons: Unraveling Sex from Brain Signals (short paper),Mohammad-Javad Darvishi Bayazi; Mohammad Sajjad Ghaemi; Jocelyn Faubert; Irina Rish,,,ml4cmh2024.txt
+1,2024,paper,Mental Health Stigma across Diverse Genders in Generative Large Language Models - Abstract (abstract),Lucille Njoo; Lee Janzen-Morel; Inna Wanyin Lin; Yulia Tsvetkov,,,ml4cmh2024.txt
+1,2024,paper,ConversationMoC: Encoding Conversational Dynamics using Multiplex Network for Identifying Moment of Change in Mood and Mental Health Classification,Loitongbam Gyanendro Singh; Stuart E. Middleton; Tayyaba Azim; Elena Nichele; Pinyi Lyu; Santiago De Ossorno Garcia,,,ml4cmh2024.txt
+1,2024,paper,A Privacy-preserving Unsupervised Speaker Disentanglement Method for Depression Detection from Speech (short paper),Vijay Ravi; Jinhan Wang; Jonathan Flint; Abeer Alwan,,,ml4cmh2024.txt
+1,2024,paper,Ordinal Scale Evaluation of Smiling Intensity using Comparison-Based Network,Kei Shimonishi; Kazuaki Kondo; Hirotada Ueda; Yuichi Nakamura,,,ml4cmh2024.txt
+1,2024,paper,Natural Language Explanations for Suicide Risk Classification Using Large Language Models,William Stern; Seng Jhing Goh; Nasheen Nur; Patrick J. Aragon; Thomas Mercer; Siddhartha Bhattacharyya; Chiradeep Sen; Van Minh Nguyen,,,ml4cmh2024.txt
+1,2024,paper,Deploying AI Methods for Mental Health in Singapore: From Mental Wellness to Serious Mental Health Conditions,Creighton Heaukulani; Ye Sheng Phang; Janice Huiqin Weng; Jimmy Lee; Robert J. T. Morris,,,ml4cmh2024.txt
+1,2024,paper,Investigating Bias in Affective State Detection Using Eye Biometrics (short paper),Yuxin Zhi; Bilal Taha; Dimitrios Hatzinakos,,,ml4cmh2024.txt
+1,2024,paper,Towards remote differential diagnosis of mental and neurological disorders using automatically extracted speech and facial features,Vanessa Richter; Michael Neumann; Vikram Ramanarayanan,,,ml4cmh2024.txt
+1,2024,paper,Prediction of Relapse in Adolescent Depression using Fusion of Video and Speech Data (short paper),Christopher Lucasius; Mai Ali; Deepa Kundur; Marco Battaglia; Peter Szatmari; John Strauss,,,ml4cmh2024.txt
+1,2024,paper,Toward A Reinforcement-Learning-Based System for Adjusting Medication to Minimize Speech Disfluency,Pavlos Constas; Vikram Rawal; Matthew Honorio Oliveira; Andreas Constas; Aditya Khan; Kaison Cheung; Najma Sultani; Carrie Chen; Micol Altomare; Michael Akzam; Jiacheng Chen; Vhea He; Lauren Altomare; Heraa Murqi; Asad Khan; Nimit Amikumar Bhanshali; Youssef Rachad; Michael Guerzhoy,,,ml4cmh2024.txt
+1,2024,session,Organizers,,,,ml4cmh2024.txt
+1,2024,talk,Organizing committee,Marija Stanojevic (organizer),Organizers,,ml4cmh2024.txt

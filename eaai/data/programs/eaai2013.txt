@@ -1,0 +1,9 @@
+# EAAI 2013, held with AAAI 2013
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+SEPIA: A Scalable Game Environment for Artificial Intelligence Teaching and Research | Scott Sosnowski {Scott Sosnowski Dblpdfgxgbdi}; Tim Ernsberger {Tim Ernsberger Dblpdfgxfjah}; Feng Cao {Feng Cao Dblpabxbigh}; Soumya Ray {Soumya Ray Dblpafxegce}
+Learning about Representational Modality: Design and Programming Projects for Knowledge-Based AI | Ashok K. Goel {Ashok K. Goel Dblpgxashokkgoel}; Maithilee Kunda {Maithilee Kunda Dblpjbxdidj}; David A. Joyner {David A. Joyner Dblpcdxjjib}; Swaroop Vattam {Swaroop Vattam Dblpedxbafh}
+"Paradigms of AI Programming" in Python | Daniel Connelly {Daniel Connelly Dblpchexgghi}; Ashok K. Goel {Ashok K. Goel Dblpgxashokkgoel}
+Student-Friendly Java-Based Multiagent Event Handling | Dan Tappan {Dan Tappan Dblpjcxebfj}
+Model AI Assignments 2013 | Todd W. Neller {Todd W. Neller Dblpabxfhaj}; Marc Lanctot {Marc Lanctot Dblpgexbaaje}; Devika Subramanian {Devika Subramanian Dblpjjxffah}; Stephanie E. August {Stephanie E. August Dblpiaxheh}
+@session Organizers |
+@talk Organizing committee | Laura E. Brown {Laura E. Brown Dblpgexgjhi} [organizer]; David Kauchak {David Kauchak Dblphbxghec} [organizer]

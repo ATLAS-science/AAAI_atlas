@@ -1,0 +1,31 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:bruce-a-macdonald-dblpfcxcghj, dblp: "52/2679"}
+  - {id: name:chandimal-jayawardena-dblpiaxgecb, dblp: "80/6421"}
+  - {id: name:christopher-james-calo-dblpijxbajbj, dblp: "89/10919"}
+  - {id: name:elizabeth-broadbent-dblpfdxebie, dblp: "53/4184"}
+  - {id: name:jared-miller-dblpgbxbajbj, dblp: "61/10919"}
+  - {id: name:laura-a-carlson-dblpghxgdae, dblp: "67/6304"}
+  - {id: name:lundy-lewis-dblpafxdbja, dblp: "05/3190"}
+  - {id: name:marjorie-skubic-dblpidxjf, dblp: "83/95"}
+  - {id: name:michael-anderson-dblpfjxeajfyb, dblp: "59/4095-1"}
+  - {id: name:ngaire-kerse-dblpchxhdaj, dblp: "27/7309"}
+  - {id: name:nicholas-hunt-bull-dblphbxbajbj, dblp: "71/10919"}
+  - {id: name:rebecca-q-stafford-dblphbxhgbg, dblp: "71/7616"}
+  - {id: name:saori-takeuchi-dblpeixhaej, dblp: "48/7049"}
+  - {id: name:susan-leigh-anderson-dblpcaxdfch, dblp: "20/3527"}
+  - {id: name:tatsuya-nomura-dblpgfxfgeb, dblp: "65/5641"}
+  - {id: name:ted-metzler-dblphjxghhg, dblp: "79/6776"}
+  - {id: name:timothy-james-becker-dblpebxbajbj, dblp: "41/10919"}
+  - {id: name:xiao-ou-li-dblpgaxbajbj, dblp: "60/10919"}
+  - {id: name:zhiyu-huo-dblpehxbajbj, dblp: "47/10919"}

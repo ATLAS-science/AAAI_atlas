@@ -1,0 +1,37 @@
+# ACR 2011, held with AAAI 2011
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3823 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3865 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3872 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3876 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3881 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3882 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3899 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3901 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3915 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3920 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3922 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3925 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3926 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3933 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3946 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3986 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2390 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+The Activity-Based Computing Project | Jakob E. Bardram {Jakob E. Bardram Dblpbxjakobebardram}
+Defining and Representing Activity Context for Systems Analysis | Dan Diaper {Dan Diaper Dblpbjxfija}
+A Formal Systems Approach to Machine Capture, Representation and Use of Activity Context | Dan Diaper {Dan Diaper Dblpbjxfija}
+Representing Context Using the Context for Human and Automation Teams Model | Gabriel Ganberg {Gabriel Ganberg Dblpjhxjjcc}; Jeanine Ayers {Jeanine Ayers Dblpicxifcd}; Nathan Schurr {Nathan Schurr Dblpbjxghid}; Michael Therrien {Michael Therrien Dblpaixjjcd}; Jeff Rousseau {Jeff Rousseau Dblpfgxifce}
+Context Representation and Reasoning with Formal Ontologies | Juan Gómez-Romero {Juan Gómez-Romero Dblpjfxecij}; Fernando Bobillo {Fernando Bobillo Dblpcfxgjdj}; Miguel Delgado {Miguel Delgado Dblpjdxeagc}
+Mobile, Collaborative, Context-Aware Systems | Laura Zavala {Laura Zavala Dblphhxbaab}; Radhika Dharurkar {Radhika Dharurkar Dblpjcxbajbj}; Pramod Jagtap {Pramod Jagtap Dblpjcxbaach}; Tim Finin {Tim Finin Dblpfxtwfinin}; Anupam Joshi {Anupam Joshi Dblpjxanupamjoshi}
+A Rich Context Model for Knowledge-Works | Arijit Laha {Arijit Laha Dblpeexfbb}
+Incorporating Unsupervised Learning in Activity Recognition | Fei Li {Fei Li Dblpihxdfdeyc}; Schahram Dustdar {Schahram Dustdar Dblpdxsdustdar}
+Context Transitions: User Identification and Comparison of Mobile Device Motion Data | Tom Lovett {Tom Lovett Dblpcdxggac}; Eamonn O'Neill {Eamonn O'Neill Dblpahxdida}
+InSitu: An Approach for Dynamic Context Labeling Based on Product Usage and Sound Analysis | Fernando Lyardet {Fernando Lyardet Dblpcgxccge}; Aristotelis Hadjakos {Aristotelis Hadjakos Dblpbcxcgab}; Diego Wong Szeto {Diego Wong Szeto Dblpbaxbidc}
+Context Management Framework and Context Representation for MNO | Boris Moltchanov {Boris Moltchanov Dblpibxicia}; Cristina Frà {Cristina Frà Dblphcxcad}; Massimo Valla {Massimo Valla Dblpjcxfdjg}; Carlo Alberto Licciardi {Carlo Alberto Licciardi Dblpcbxcbfa}
+CARe: An Ontology for Representing Context of Activity-Aware Healthcare Environments | Marcela D. Rodríguez {Marcela D. Rodríguez Dblprxmarceladrodriguez}; Monica Tentori {Monica Tentori Dblpagxfi}; Jesús Favela {Jesús Favela Dblpfxjesusfavela}; Diana Saldaña-Jimenez {Diana Saldaña-Jimenez Dblpeixhfbe}; Juan-Pablo García-Vázquez {Juan-Pablo García-Vázquez Dblpgixhaeh}
+Defining the Complexity of an Activity | Yasamin Sahaf {Yasamin Sahaf Dblphjxbajbj}; Narayanan Chatapuram Krishnan {Narayanan Chatapuram Krishnan Dblpfixdhed}; Diane J. Cook {Diane J. Cook Dblpcxdianejcook}
+Enabling Semantic Understanding of Situations from Contextual Data In A Privacy-Sensitive Manner | Fuming Shih {Fuming Shih Dblpchxbaibh}; Vidya Narayanan {Vidya Narayanan Dblpiexdghjyd}; Lukas Kuhn {Lukas Kuhn Dblpedxcjji}
+Personal Activity Logger with Hierarchical Activity Representation | Yi-Ting Tsao {Yi-Ting Tsao Dblpgfxfjgb}; Jane Yung-jen Hsu {Jane Yung-jen Hsu Dblpffxigg}
+Capturing, Analyzing and Utilizing Context-Based Information About User Activities on Smartphones | Wolfgang Woerndl {Wolfgang Woerndl Dblpwxwolfgangworndl}; Florian Schulze {Florian Schulze Dblpiaxeai}
+@session Organizers |
+@talk Organizing committee | Lokendra Shastri {Lokendra Shastri Dblpgfxbjbh} [organizer]; Tim Finin {Tim Finin Dblpfxtwfinin} [organizer]; Henry Kautz {Henry Kautz Dblpedhxijce} [organizer]; Bo Begole {Bo Begole Dblpbxjamesbegole} [organizer]; Matthai Philipose {Matthai Philipose Dblppxmphilipose} [organizer]; Vikas Agrawal {Vikas Agrawal Dblpcexfie} [organizer]

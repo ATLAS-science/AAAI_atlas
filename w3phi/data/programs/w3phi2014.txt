@@ -1,0 +1,5 @@
+# W3PHI 2014, held with AAAI 2014
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2575 (read 2026-12-28)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Arash Shaban-Nejad {Arash Shaban-Nejad Dblpjhxbdjh} [organizer]; David L. Buckeridge {David L. Buckeridge Dblphexdadb} [organizer]; John S. Brownstein {John S. Brownstein Dblpjhxiceh} [organizer]

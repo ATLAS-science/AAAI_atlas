@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:achille-fokoue-dblpbdxcbfa, dblp: "13/2150"}
+  - {id: name:andrea-britto-mattos-dblpddxbabjh, dblp: "33/10197"}
+  - {id: name:angelina-wang-dblpcbaxbabe, dblp: "210/1014"}
+  - {id: name:annie-abay-dblpchaxjdci, dblp: "270/9328"}
+  - {id: name:armanda-lewis-dblpbjfxfdeb, dblp: "195/5341"}
+  - {id: name:chinasa-t-okolo-dblpciaxaggf, dblp: "280/0665"}
+  - {id: name:chinyere-agunwa-dblpcdjxbige, dblp: "239/1864"}
+  - {id: name:claudio-pinhanez-dblpedjxgbfi, dblp: "439/6158"}
+  - {id: name:ebube-chuba-dblpchaxicbf, dblp: "270/8215"}
+  - {id: name:geeth-de-mel-dblpagxcbbf, dblp: "06/2115"}
+  - {id: name:gwilym-newton-dblpdcgxacgc, dblp: "326/0262"}
+  - {id: name:hasan-jackson-dblpbjhxdagf, dblp: "197/3065"}
+  - {id: name:heiko-ludwig-dblplxheikoludwig, dblp: "l/HeikoLudwig"}
+  - {id: name:heloisa-candello-dblpiexhdhb, dblp: "84/7371"}
+  - {id: name:heriberto-acosta-maestre-dblpcgbxdhfh, dblp: "261/3757"}
+  - {id: name:joe-pavitt-dblpccgxbjae, dblp: "226/1904"}
+  - {id: name:kanji-uchino-dblpjgxcija, dblp: "96/2890"}
+  - {id: name:kayla-lee-dblpciixdcgg, dblp: "288/3266"}
+  - {id: name:lamogha-chiazor-dblpdgexdaea, dblp: "364/3040"}
+  - {id: name:latifa-jackson-dblpcfjxcdei, dblp: "259/2348"}
+  - {id: name:lauren-thomas-quigley-dblpdeaxiebd, dblp: "340/8413"}
+  - {id: name:marcelo-carpinete-grave-dblpchfxhbdb, dblp: "275/7131"}
+  - {id: name:marisa-affonso-vasconcelos-dblpbhxgeaf, dblp: "17/6405"}
+  - {id: name:maysa-m-g-macedo-dblpjgxigha, dblp: "96/8670"}
+  - {id: name:nathalie-baracaldo-dblpihxbaaih, dblp: "87/10087"}
+  - {id: name:richard-tomsett-dblpcccxdajj, dblp: "222/3099"}
+  - {id: name:rogerio-abreu-de-paula-dblpbdaxccgj, dblp: "130/2269"}
+  - {id: name:stacy-hobson-dblpdhxfdcc, dblp: "37/5322"}
+  - {id: name:yi-zhou-dblpabxbjabybf, dblp: "01/1901-15"}
+  - {id: name:zachary-terner-dblpbfjxaibg, dblp: "159/0816"}

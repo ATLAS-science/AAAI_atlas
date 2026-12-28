@@ -1,0 +1,16 @@
+# MEW 2026, held with AAAI 2026
+# source: https://ceur-ws.org/Vol-4189 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Constructive Alignment: Governing Preference Dynamics in Human-AI Interaction | Max Kanwal {Max Kanwal Dblpebcxcfgh}; Caryn Tran {Caryn Tran Dblpcfbxfffa}
+Bounded Morality: Defining the Space of Moral Computation | Max Kanwal {Max Kanwal Dblpebcxcfgh}; Caryn Tran {Caryn Tran Dblpcfbxfffa}; Patrick Mineault {Patrick Mineault Dblpebaxehdi}
+Vertical Moral Growth for Robust Alignment: Perspective-Based Fine-Tuning Reduces Deception in Large Language Models | Taichiro Endo {Taichiro Endo Dblpeaaxieaa}
+Gender Bias in Emotion Recognition by Large Language Models | Maureen Herbert {Maureen Herbert Dblpecdxhbgj}; Katie Sun {Katie Sun Dblpecdxibeg}; Angelica Lim {Angelica Lim Dblpdbxbaaai}; Yasaman Etesam {Yasaman Etesam Dblpdcixhjdd}
+Learning from Mistakes: Can LLM Self-Recover after Misalignment? | Olga E. Sorokoletova {Olga E. Sorokoletova Dblpdiixaaee}; Francesco Giarrusso {Francesco Giarrusso Dblpecaxaffe}; Vincenzo Suriani {Vincenzo Suriani Dblpcadxiibe}; Daniele Nardi {Daniele Nardi Dblpnxdanielenardi}
+Optimizing a Margin of Safety via Prompt Repair for Large Language Models | Jessica Tang {Jessica Tang Dblpeaixeiig}; Silviu Pitis {Silviu Pitis Dblpcbcxbceb}; Sheila A. McIlraith {Sheila A. McIlraith Dblpggxdccb}
+Core Safety Values for Provably Corrigible Agents | Aran Nayebi {Aran Nayebi Dblpedxhggb}
+JETHICS: Japanese Ethics Understanding Evaluation Dataset | Masashi Takeshita {Masashi Takeshita Dblpdbfxjbea}; Rafal Rzepka {Rafal Rzepka Dblpbhxdejd}
+Governance Forms in the Age of Superintelligence: An Aristotelian Analysis | Misaki Inoue {Misaki Inoue Dblpedexgedc}
+Building Interpretable Models for Moral Decision-Making | Mayank Goel {Mayank Goel Dblphcxbbcjj}; Aritra Das {Aritra Das Dblpeexcijd}; Paras Chopra {Paras Chopra Dblpfbxjbde}
+Invited Talk: Between Rules and Reasoning: Towards Machine Morality | Elizaveta Tennant {Elizaveta Tennant Dblpddixgfjc}
+@session Organizers |
+@talk Organizing committee | Marija Slavkovik {Marija Slavkovik Dblpeaxchje} [organizer]; Hiroshi Yamakawa {Hiroshi Yamakawa Dblpcbxfaeb} [organizer]; Rafal Rzepka {Rafal Rzepka Dblpbhxdejd} [organizer]; Taichiro Endo {Taichiro Endo Dblpeaaxieaa} [organizer]; Louise A. Dennis {Louise A. Dennis Dblpfixbhfa} [organizer]; Raynaldio Limarga {Raynaldio Limarga Dblpchjxeiei} [organizer]; Michael Fisher {Michael Fisher Dblpfxmichaelfisher} [organizer]; Ryutaro Ichise {Ryutaro Ichise Dblpcexfdic} [organizer]

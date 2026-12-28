@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Spectrum Curricula: Design and Initial Results,Jacob Beal; Alice Leung; Robert Laddaga,,,eim2010.txt
+1,2010,paper,Interactive Learning by Demonstration with the Simon Robot,Crystal Chao; Michael J. Gielniak; Jae Wook Yoo; Andrea Lockerd Thomaz,,,eim2010.txt
+1,2010,paper,Lego Mindstorms Programming via PREOP,James Davis; Monica Anderson,,,eim2010.txt
+1,2010,paper,Using Commodity Parts to Build a Low-Cost Autonomous Robot,James E. Davis; Jerrad Funderburk; Daniel Gay; Revarr Johnson; Robert Phares; Daniel Thompson; Andrew McKenzie; Monica Anderson,,,eim2010.txt
+1,2010,paper,"YARP, a Thin Middleware for (Humanoid) Robots",Paul M. Fitzpatrick; Lorenzo Natale; Giorgio Metta,,,eim2010.txt
+1,2010,paper,CAST: Middleware for Memory-Based Architectures,Nick Hawes; Marc Hanheide,,,eim2010.txt
+1,2010,paper,Enabling Citizen Roboticists,Dustin Heaton; Jeffrey C. Carver; Monica Anderson,,,eim2010.txt
+1,2010,paper,Organizers,Ayanna M. Howard,,,eim2010.txt
+1,2010,paper,PixelLaser: Learning Range via Texture,Michael Leece; Nicole Lesperance; Steve Matsumoto; Max Korbel; Kenny Lei; Zachary Dodds,,,eim2010.txt
+1,2010,paper,An Intensive Introductory Robotics Course Without Prerequisites,Julian Mason; Gavin Taylor,,,eim2010.txt
+1,2010,paper,Increasing Biped Walk Robustness Through Playback and Corrective Demonstration,Çetin Meriçli; Manuela M. Veloso,,,eim2010.txt
+1,2010,paper,Brown ROS Package: Reproducibility for Shared Experimentation and Learning from Demonstration,Sarah Osentoski; Graylin Jay; Christopher Crick; Odest Chadwicke Jenkins,,,eim2010.txt
+1,2010,paper,Low-Cost Manipulation Powered by ROS,Morgan Quigley; Alan T. Asbeck; Andrew Y. Ng,,,eim2010.txt
+1,2010,paper,Developing a Framework for Team-Based Robotics Research,Elizabeth Sklar; Simon Parsons; Susan L. Epstein; Arif Tuna Ozgelen; George Rabanca; Sam Anzaroot; Joel Gonzalez; Jesse Lopez; Mitch Lustig; Linda Ma; Mark Manashirov; Juan Pablo Muñoz; S. Bruno Salazar; Miriam Schwartz,,,eim2010.txt
+1,2010,paper,The IMP: An Intelligent Mobile Projector,Aaron Strauss; Anis Zaman; Keith J. O'Hara,,,eim2010.txt
+1,2010,paper,Efficient Apprenticeship Learning with Smart Humans,Kaushik Subramanian; Michael L. Littman,,,eim2010.txt
+1,2010,paper,Calliope: Mobile Manipulation From Commodity Components,David S. Touretzky; Owen Paul Watson; Clement S. Allen; Ray Russell,,,eim2010.txt
+1,2010,paper,ShakeTime! A Persuasive Robotic Game,Marynel Vázquez; Alexander May; Wei-Hsuan Chen,,,eim2010.txt
+1,2010,paper,BotSense: An Open-Source Middleware Framework for Unifying and Enabling Intelligent Robotic Systems,Kim Wheeler; Jerry B. Weinberg; Robin Knight; William Yu; Collin Horvat; Jason Tennyson; Casey Kuhns; Aaron Parker; Jeffrey R. Croxell,,,eim2010.txt
+1,2010,paper,Golem Chesster: Autonomous Manipulation for Human-Robot Chess,Hyun-Soo Yi; Tobias Kunz; Pushkar Kolhe; Evan Seguin; Mike Stilman,,,eim2010.txt

@@ -1,0 +1,17 @@
+# HRI in Elder Care 2011, held with AAAI 2011
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3799 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3808 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3811 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3812 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3875 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3965 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2390 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+A Prima Facie Duty Approach to Machine Ethics and Its Application to Elder Care | Susan Leigh Anderson {Susan Leigh Anderson Dblpcaxdfch}; Michael Anderson {Michael Anderson Dblpfjxeajfyb}
+A General Perceptual Model for Eldercare Robots | Timothy James Becker {Timothy James Becker Dblpebxbajbj}
+Human-Robot Interaction Research to Improve Quality of Life in Elder Care - An Approach and Issues | Elizabeth Broadbent {Elizabeth Broadbent Dblpfdxebie}; Chandimal Jayawardena {Chandimal Jayawardena Dblpiaxgecb}; Ngaire Kerse {Ngaire Kerse Dblpchxhdaj}; Rebecca Q. Stafford {Rebecca Q. Stafford Dblphbxhgbg}; Bruce A. MacDonald {Bruce A. MacDonald Dblpfcxcghj}
+Ethical Implications of Using the Paro Robot, with a Focus on Dementia Patient Care | Christopher James Calo {Christopher James Calo Dblpijxbajbj}; Nicholas Hunt-Bull {Nicholas Hunt-Bull Dblphbxbajbj}; Lundy Lewis {Lundy Lewis Dblpafxdbja}; Ted Metzler {Ted Metzler Dblphjxghhg}
+The Elderly and Robots: From Experiments based on Comparison with Younger People | Tatsuya Nomura {Tatsuya Nomura Dblpgfxfgeb}; Saori Takeuchi {Saori Takeuchi Dblpeixhaej}
+Human-Driven Spatial Language for Human-Robot Interaction | Marjorie Skubic {Marjorie Skubic Dblpidxjf}; Zhiyu Huo {Zhiyu Huo Dblpehxbajbj}; Laura A. Carlson {Laura A. Carlson Dblpghxgdae}; Xiao Ou Li {Xiao Ou Li Dblpgaxbajbj}; Jared Miller {Jared Miller Dblpgbxbajbj}
+@session Organizers |
+@talk Organizing committee | Lundy Lewis {Lundy Lewis Dblpafxdbja} [organizer]; Susan Barnes [organizer]; Ted Metzler {Ted Metzler Dblphjxghhg} [organizer]

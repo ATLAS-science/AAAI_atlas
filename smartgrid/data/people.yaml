@@ -1,0 +1,47 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alex-rogers-dblpdhxeiej, dblp: "37/4849"}
+  - {id: name:aniruddha-basak-dblpagxifgj, dblp: "06/8569"}
+  - {id: name:caner-komurlu-dblpbfbxejch, dblp: "151/4927"}
+  - {id: name:charalampos-chelmis-dblphcxhgji, dblp: "72/7698"}
+  - {id: name:daniel-urieli-dblpjfxggjj, dblp: "95/6699"}
+  - {id: name:enrico-pontelli-dblppxenricopontelli, dblp: "p/EnricoPontelli"}
+  - {id: name:erwin-walraven-dblpbhfxbahh, dblp: "175/1077"}
+  - {id: name:ferdinando-fioretto-dblpbbjxgeae, dblp: "119/6404"}
+  - {id: name:henning-lange-dblpbiexcech, dblp: "184/2427"}
+  - {id: name:ishwari-aghav-dblpbiexcedj, dblp: "184/2439"}
+  - {id: name:jayasudha-jayakumaran-dblpbiexcebf, dblp: "184/2415"}
+  - {id: name:jennifer-mankoff-dblpiexghcb, dblp: "84/6721"}
+  - {id: name:khoi-d-hoang-dblpbiaxbead, dblp: "180/1403"}
+  - {id: name:kirstin-early-dblpbiexcedg, dblp: "184/2436"}
+  - {id: name:long-tran-thanh-dblpegxiddd, dblp: "46/8333"}
+  - {id: name:makoto-yokoo-dblpdcxcebg, dblp: "32/2416"}
+  - {id: name:maria-l-gini-dblpgxmarialgini, dblp: "g/MariaLGini"}
+  - {id: name:mario-berges-dblpicxiaha, dblp: "82/8070"}
+  - {id: name:mario-gurrola-morga-dblpbiexceaj, dblp: "184/2409"}
+  - {id: name:mark-valovage-dblpbiexcdic, dblp: "184/2382"}
+  - {id: name:matthijs-t-j-spaan-dblpchxgedb, dblp: "27/6431"}
+  - {id: name:mustafa-bilgic-dblpghxfaa, dblp: "67/500"}
+  - {id: name:ole-j-mengshoel-dblpfixciab, dblp: "58/2801"}
+  - {id: name:peter-stone-dblpsxpeterstone, dblp: "s/PeterStone"}
+  - {id: name:ping-hou-dblpcdxbjeg, dblp: "23/1946"}
+  - {id: name:rodney-martin-dblpacxbajai, dblp: "02/10908"}
+  - {id: name:roie-zivan-dblpdixcaeb, dblp: "38/2041"}
+  - {id: name:saima-aman-dblpebxgbai, dblp: "41/6108"}
+  - {id: name:son-cao-tran-dblpcjixhgig, dblp: "298/7686"}
+  - {id: name:stefan-hosein-dblpbicxcbhe, dblp: "182/2174"}
+  - {id: name:stephen-e-fienberg-dblpfxstephenefienberg, dblp: "f/StephenEFienberg"}
+  - {id: name:sylvie-thiebaux-dblpgexdbac, dblp: "64/3102"}
+  - {id: name:tran-cao-son-dblpsxtrancaoson, dblp: "s/TranCaoSon"}
+  - {id: name:viktor-k-prasanna-dblppxviktorkprasanna, dblp: "p/ViktorKPrasanna"}
+  - {id: name:william-yeoh-dblpjhxecidyb, dblp: "97/4283-1"}

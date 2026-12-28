@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Advances in MetaDL: AAAI 2021 Challenge and Workshop,Adrian El Baz; Isabelle Guyon; Zhengying Liu; Jan N. van Rijn; Sébastien Treguer; Joaquin Vanschoren,,,metadlaaai2021.txt
+1,2021,paper,MetaDelta: A Meta-Learning System for Few-shot Image Classification,Yudong Chen; Chaoyu Guan; Zhikun Wei; Xin Wang; Wenwu Zhu,,,metadlaaai2021.txt
+1,2021,paper,Transfer learning based few-shot classification using optimal transport mapping from preprocessed latent space of backbone neural network,Tomás Chobola; Daniel Vasata; Pavel Kordík,,,metadlaaai2021.txt
+1,2021,paper,Stress Testing of Meta-learning Approaches for Few-shot Learning,Aroof Aimen; Sahil Sidheekh; Vineet Madan; Narayanan C. Krishnan,,,metadlaaai2021.txt
+1,2021,paper,Semi-Supervised Few-Shot Learning with Prototypical Random Walks,Ahmed Ayyad; Yuchen Li; Raden Muaz; Shadi Albarqouni; Mohamed Elhoseiny,,,metadlaaai2021.txt
+1,2021,paper,Is Algorithm Selection Worth It? Comparing Selecting Single Algorithms and Parallel Execution,Haniye Kashgarani; Lars Kotthoff,,,metadlaaai2021.txt
+1,2021,paper,Learning to Continually Learn Rapidly from Few and Noisy Data,Nicholas I-Hsien Kuo; Mehrtash Harandi; Nicolas Fourrier; Christian Walder; Gabriela Ferraro; Hanna Suominen,,,metadlaaai2021.txt
+1,2021,paper,Fuzzy Simplicial Networks: A Topology-Inspired Model to Improve Task Generalization in Few-shot Learning,Henry Kvinge; Zachary New; Nico Courts; Jung H. Lee; Lauren A. Phillips; Courtney D. Corley; Aaron Tuor; Andrew Avila; Nathan O. Hodas,,,metadlaaai2021.txt
+1,2021,paper,Exploiting Performance-based Similarity between Datasets in Metalearning,Rui Leite; Pavel Brazdil,,,metadlaaai2021.txt
+1,2021,paper,Asymptotic Analysis of Meta-learning as a Recommendation Problem,Zhengying Liu; Isabelle Guyon,,,metadlaaai2021.txt
+1,2021,paper,Few-Shot Learning for Road Object Detection,Anay Majee; Kshitij Agrawal; Anbumani Subramanian,,,metadlaaai2021.txt
+1,2021,paper,Learning Abstract Task Representations,Mikhail M. Meskhi; Adriano Rivolli; Rafael G. Mantovani; Ricardo Vilalta,,,metadlaaai2021.txt
+1,2021,paper,Challenges of Acquiring Compositional Inductive Biases via Meta-Learning,Eric Mitchell; Chelsea Finn; Christopher D. Manning,,,metadlaaai2021.txt
+1,2021,session,Organizers,,,,metadlaaai2021.txt
+1,2021,talk,Organizing committee,Isabelle Guyon (organizer); Jan N. van Rijn (organizer); Sébastien Treguer (organizer); Joaquin Vanschoren (organizer),Organizers,,metadlaaai2021.txt

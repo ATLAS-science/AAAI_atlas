@@ -1,0 +1,5 @@
+# W3PHI 2019, held with AAAI 2019
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/4981 (read 2026-12-28)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Martin Michalowski {Martin Michalowski Dblpiaxdgfa} [organizer]; Arash Shaban-Nejad {Arash Shaban-Nejad Dblpjhxbdjh} [organizer]

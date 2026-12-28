@@ -1,0 +1,23 @@
+# AICS 2016, held with AAAI 2016
+# source: http://www.aaai.org/Library/Workshops/ws16-03.php (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0146-16-12554/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0160-16-12571/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0162-16-12573/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0163-16-12574/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0195-16-12610/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0206-16-12621/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0234-16-12650/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0239-16-12655/ (read 2026-12-28)
+# source: https://aaai.org/papers/aaaiw-ws0254-16-12672/ (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Discovering Human and Machine Readable Descriptions of Malware Families | Blake Anderson {Blake Anderson Dblpigxjbgi}; David A. McGrew {David A. McGrew Dblpmxdavidamcgrew}; Subharthi Paul {Subharthi Paul Dblpdixbieg}
+Active Perception for Cyber Intrusion Detection and Defense | J. Benton {J. Benton Dblpgdxccdiyb}; Robert P. Goldman {Robert P. Goldman Dblpjdxcecd}; Mark H. Burstein {Mark H. Burstein Dblpbcxhdh}; Joseph Mueller {Joseph Mueller Dblpbhaxdgia}; Paul Robertson {Paul Robertson Dblpegxefehyb}; Dan Cerys {Dan Cerys Dblpbhaxdgfa}; Andreas Hoffman {Andreas Hoffman Dblpbhaxdhag}; Rusty Bobrow {Rusty Bobrow Dblpebxefbj}
+Bandits for Cybersecurity: Adaptive Intrusion Detection Using Honeypots | Marcus Paul Gutierrez {Marcus Paul Gutierrez Dblpbhixihae}; Christopher Kiekintveld {Christopher Kiekintveld Dblpjfxbgje}
+Validating an Agent-Based Model of Human Password Behavior | Bruno Korbar {Bruno Korbar Dblpbiexcdig}; Jim Blythe {Jim Blythe Dblpbxjimblythe}; Ross Koppel {Ross Koppel Dblpjbxfcfi}; Vijay H. Kothari {Vijay H. Kothari Dblpbcfxgche}; Sean W. Smith {Sean W. Smith Dblpjexcgaf}
+Inter-Temporal Incentives in Security Information Sharing Agreements | Parinaz Naghizadeh {Parinaz Naghizadeh Dblpbccxgadb}; Mingyan Liu {Mingyan Liu Dblpjhxfhcf}
+Toward Argumentation-Based Cyber Attribution | Eric Nunes {Eric Nunes Dblpbggxbcah}; Paulo Shakarian {Paulo Shakarian Dblphdxicjc}; Gerardo I. Simari {Gerardo I. Simari Dblpdaxcjbf}
+Bayesian Networks with Prior Knowledge for Malware Phylogenetics | Diane Oyen {Diane Oyen Dblpihxbaibd}; Blake Anderson {Blake Anderson Dblpigxjbgi}; Christine M. Anderson-Cook {Christine M. Anderson-Cook Dblpjfxcccd}
+Socio-Cultural Modeling for Cyber Threat Actors | Paulo Shakarian {Paulo Shakarian Dblphdxicjc}; Jana Shakarian {Jana Shakarian Dblpbdfxgadi}
+UCO: A Unified Cybersecurity Ontology | Zareen Syed {Zareen Syed Dblpjcxhihb}; Ankur Padia {Ankur Padia Dblpbchxgfhh}; Tim Finin {Tim Finin Dblpfxtwfinin}; M. Lisa Mathews {M. Lisa Mathews Dblpbcgxbbia}; Anupam Joshi {Anupam Joshi Dblpjxanupamjoshi}
+@session Organizers |
+@talk Organizing committee | David R. Martinez {David R. Martinez Dblpcbxgdec} [organizer]; William W. Streilein {William W. Streilein Dblpcbxgfje} [organizer]; Kevin M. Carter {Kevin M. Carter Dblphfxhfidyb} [organizer]; Arunesh Sinha {Arunesh Sinha Dblpcgxjaij} [organizer]
